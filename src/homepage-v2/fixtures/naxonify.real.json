@@ -1,0 +1,914 @@
+{
+ "auditId": "6b24fac4b5d66265825ec463",
+ "createdAt": "2026-12-18T09:20:04.401Z",
+ "snapshot": {
+  "url": "https://naxonify.in",
+  "score": 68,
+  "grade": "C",
+  "on_page_score": 73,
+  "technical_score": 100,
+  "ai_score": 45,
+  "performance_score": 50,
+  "security_score": 0,
+  "performance": {
+   "status": "completed",
+   "score": null,
+   "mobile": {
+    "fcp": "N/A",
+    "lcp": "N/A",
+    "tbt": "N/A",
+    "cls": "N/A"
+   },
+   "desktop": {
+    "fcp": "N/A",
+    "lcp": "N/A",
+    "tbt": "N/A",
+    "cls": "N/A"
+   },
+   "grade": null,
+   "message": "PageSpeed analysis completed"
+  },
+  "sections": {
+   "on_page": {
+    "score": 73,
+    "grade": "B",
+    "checks": [
+     {
+      "name": "Title Tag",
+      "rule_id": "title_tag",
+      "status": "fail",
+      "severity": "medium",
+      "message": "Title tag is missing or improperly formatted",
+      "category": "on_page"
+     },
+     {
+      "name": "Meta Description",
+      "rule_id": "meta_description",
+      "status": "pass",
+      "severity": "low",
+      "message": "Meta description is properly formatted",
+      "category": "on_page"
+     },
+     {
+      "name": "Hreflang",
+      "rule_id": "hreflang_missing",
+      "status": "fail",
+      "severity": "high",
+      "message": "Hreflang tags are missing for international SEO",
+      "category": "on_page"
+     },
+     {
+      "name": "Language",
+      "rule_id": "html_lang",
+      "status": "pass",
+      "severity": "low",
+      "message": "HTML lang attribute is set",
+      "category": "on_page"
+     },
+     {
+      "name": "H1 Tag",
+      "rule_id": "h1_missing",
+      "status": "pass",
+      "severity": "low",
+      "message": "H1 tag is present",
+      "category": "on_page"
+     },
+     {
+      "name": "H2–H6 Tags",
+      "rule_id": "h2_h6_structure",
+      "status": "pass",
+      "severity": "low",
+      "message": "Content has proper heading structure",
+      "category": "on_page"
+     },
+     {
+      "name": "Content Length",
+      "rule_id": "content_length",
+      "status": "pass",
+      "severity": "low",
+      "message": "Content has sufficient length for SEO",
+      "category": "on_page"
+     },
+     {
+      "name": "Image Alt",
+      "rule_id": "image_alt_text",
+      "status": "fail",
+      "severity": "medium",
+      "message": "Many images lack alt text",
+      "category": "on_page"
+     },
+     {
+      "name": "Noindex Tag",
+      "rule_id": "noindex_tag_detected",
+      "status": "pass",
+      "severity": "low",
+      "message": "No noindex tag blocking search indexing",
+      "category": "on_page"
+     },
+     {
+      "name": "Noindex Header",
+      "rule_id": "noindex_header_detected",
+      "status": "pass",
+      "severity": "low",
+      "message": "No noindex header blocking search indexing",
+      "category": "on_page"
+     },
+     {
+      "name": "Analytics",
+      "rule_id": "analytics_missing",
+      "status": "pass",
+      "severity": "low",
+      "message": "Analytics tracking is properly configured",
+      "category": "on_page"
+     }
+    ]
+   },
+   "technical": {
+    "score": 100,
+    "grade": "A",
+    "checks": [
+     {
+      "name": "Canonical",
+      "rule_id": "canonical_missing",
+      "status": "pass",
+      "severity": "low",
+      "message": "Canonical URL is properly set",
+      "category": "technical"
+     },
+     {
+      "name": "SSL",
+      "rule_id": "ssl_certificate",
+      "status": "pass",
+      "severity": "low",
+      "message": "SSL certificate is properly configured",
+      "category": "technical"
+     },
+     {
+      "name": "HTTPS Redirect",
+      "rule_id": "https_redirect",
+      "status": "pass",
+      "severity": "low",
+      "message": "HTTP properly redirects to HTTPS",
+      "category": "technical"
+     },
+     {
+      "name": "Robots.txt",
+      "rule_id": "robots_txt",
+      "status": "pass",
+      "severity": "low",
+      "message": "Robots.txt file exists and is accessible",
+      "category": "technical"
+     },
+     {
+      "name": "XML Sitemap",
+      "rule_id": "xml_sitemap",
+      "status": "pass",
+      "severity": "low",
+      "message": "XML sitemap exists and is accessible",
+      "category": "technical"
+     },
+     {
+      "name": "Schema",
+      "rule_id": "structured_data",
+      "status": "pass",
+      "severity": "low",
+      "message": "Structured data (schema) is present",
+      "category": "technical"
+     }
+    ]
+   },
+   "ai": {
+    "score": 45,
+    "grade": "F",
+    "checks": [
+     {
+      "name": "Identity Schema",
+      "rule_id": "identity_schema_missing",
+      "status": "pass",
+      "severity": "low",
+      "message": "Identity schema is present for AI understanding",
+      "category": "ai"
+     },
+     {
+      "name": "LLM Readability",
+      "rule_id": "llm_readability_poor",
+      "status": "pass",
+      "severity": "low",
+      "message": "Content structure is optimized for LLMs",
+      "category": "ai"
+     },
+     {
+      "name": "llms.txt",
+      "rule_id": "llms_txt_missing",
+      "status": "fail",
+      "severity": "high",
+      "message": "llms.txt file is missing - AI search engines can't discover your content",
+      "category": "ai"
+     },
+     {
+      "name": "Structured Data Depth",
+      "rule_id": "structured_data_limited",
+      "status": "fail",
+      "severity": "high",
+      "message": "Limited structured data - AI understanding is restricted",
+      "category": "ai"
+     },
+     {
+      "name": "FAQ Optimization",
+      "rule_id": "faq_not_optimized",
+      "status": "fail",
+      "severity": "high",
+      "message": "FAQ is not optimized for AI search engines",
+      "category": "ai"
+     },
+     {
+      "name": "Content Chunking",
+      "rule_id": "content_chunking",
+      "status": "pass",
+      "severity": "low",
+      "message": "Content is properly chunked with headings for AI understanding",
+      "category": "ai"
+     }
+    ],
+    "hidden_issues": 23
+   },
+   "performance": {
+    "score": null,
+    "grade": "C",
+    "checks": [
+     {
+      "name": "Load Time",
+      "rule_id": "load_time_slow",
+      "status": "fail",
+      "severity": "high",
+      "message": "Page load time is slow (>3 seconds)",
+      "category": "performance"
+     },
+     {
+      "name": "Mobile Viewport",
+      "rule_id": "mobile_viewport",
+      "status": "pass",
+      "severity": "low",
+      "message": "Mobile viewport meta tag is properly configured",
+      "category": "performance"
+     }
+    ]
+   },
+   "security": {
+    "score": 0,
+    "grade": "F",
+    "checks": [
+     {
+      "name": "Content Security Policy",
+      "rule_id": "csp_missing",
+      "status": "fail",
+      "severity": "high",
+      "message": "Content Security Policy header is missing.",
+      "category": "security"
+     },
+     {
+      "name": "HSTS",
+      "rule_id": "hsts_missing",
+      "status": "fail",
+      "severity": "high",
+      "message": "Strict-Transport-Security header is missing.",
+      "category": "security"
+     },
+     {
+      "name": "X-Frame-Options",
+      "rule_id": "x_frame_missing",
+      "status": "fail",
+      "severity": "high",
+      "message": "X-Frame-Options header is missing.",
+      "category": "security"
+     },
+     {
+      "name": "X-Content-Type-Options",
+      "rule_id": "x_content_type_missing",
+      "status": "fail",
+      "severity": "medium",
+      "message": "X-Content-Type-Options header is missing.",
+      "category": "security"
+     },
+     {
+      "name": "Referrer Policy",
+      "rule_id": "referrer_policy_missing",
+      "status": "fail",
+      "severity": "medium",
+      "message": "Referrer-Policy header is missing.",
+      "category": "security"
+     },
+     {
+      "name": "Permissions Policy",
+      "rule_id": "permissions_policy_missing",
+      "status": "fail",
+      "severity": "medium",
+      "message": "Permissions-Policy header is missing.",
+      "category": "security"
+     }
+    ]
+   },
+   "accessibility": {
+    "score": 100,
+    "grade": "A",
+    "checks": [
+     {
+      "name": "Axe Violations",
+      "rule_id": "axe_violations",
+      "status": "pass",
+      "severity": "low",
+      "message": "No axe-core accessibility violations detected",
+      "category": "accessibility"
+     },
+     {
+      "name": "Missing Labels",
+      "rule_id": "missing_form_labels",
+      "status": "pass",
+      "severity": "low",
+      "message": "All form elements have accessible labels",
+      "category": "accessibility"
+     },
+     {
+      "name": "Focus Issues",
+      "rule_id": "focus_issues",
+      "status": "pass",
+      "severity": "low",
+      "message": "Focus management is properly implemented",
+      "category": "accessibility"
+     },
+     {
+      "name": "Clickable Divs",
+      "rule_id": "clickable_divs",
+      "status": "pass",
+      "severity": "low",
+      "message": "All clickable elements use proper semantic HTML",
+      "category": "accessibility"
+     },
+     {
+      "name": "Autoplay Media",
+      "rule_id": "autoplay_media",
+      "status": "pass",
+      "severity": "low",
+      "message": "No autoplaying media detected",
+      "category": "accessibility"
+     },
+     {
+      "name": "Main Landmark",
+      "rule_id": "landmark_main",
+      "status": "pass",
+      "severity": "low",
+      "message": "Main landmark detected",
+      "category": "accessibility"
+     },
+     {
+      "name": "Navigation Landmark",
+      "rule_id": "landmark_nav",
+      "status": "pass",
+      "severity": "low",
+      "message": "Navigation landmark detected",
+      "category": "accessibility"
+     },
+     {
+      "name": "Header Landmark",
+      "rule_id": "landmark_header",
+      "status": "pass",
+      "severity": "low",
+      "message": "Header landmark detected",
+      "category": "accessibility"
+     },
+     {
+      "name": "Footer Landmark",
+      "rule_id": "landmark_footer",
+      "status": "pass",
+      "severity": "low",
+      "message": "Footer landmark detected",
+      "category": "accessibility"
+     }
+    ],
+    "status": "completed"
+   },
+   "summary": {
+    "total": 40,
+    "critical": 8,
+    "warnings": 5,
+    "passed": 27
+   }
+  },
+  "score_explanation": {
+   "seo": "SEO score 73/100 (1 critical issues)",
+   "technical": "Technical 100/100 (excellent)",
+   "ai": "AI score 45/100 (3 critical issues)",
+   "performance": "Performance 50/100 (average load time)"
+  },
+  "top_issues": [
+   {
+    "priority": 1,
+    "rule_id": "hreflang_missing",
+    "severity": "critical",
+    "message": "Hreflang tags are missing for international SEO",
+    "category": "on_page"
+   },
+   {
+    "priority": 2,
+    "rule_id": "llms_txt_missing",
+    "severity": "critical",
+    "message": "llms.txt file is missing - AI search engines can't discover your content",
+    "category": "ai"
+   },
+   {
+    "priority": 3,
+    "rule_id": "structured_data_limited",
+    "severity": "critical",
+    "message": "Limited structured data - AI understanding is restricted",
+    "category": "ai"
+   },
+   {
+    "priority": 4,
+    "rule_id": "faq_not_optimized",
+    "severity": "critical",
+    "message": "FAQ is not optimized for AI search engines",
+    "category": "ai"
+   },
+   {
+    "priority": 5,
+    "rule_id": "load_time_slow",
+    "severity": "critical",
+    "message": "Page load time is slow (>3 seconds)",
+    "category": "performance"
+   },
+   {
+    "priority": 6,
+    "rule_id": "csp_missing",
+    "severity": "critical",
+    "message": "Content Security Policy header is missing.",
+    "category": "security"
+   },
+   {
+    "priority": 7,
+    "rule_id": "hsts_missing",
+    "severity": "critical",
+    "message": "Strict-Transport-Security header is missing.",
+    "category": "security"
+   },
+   {
+    "priority": 8,
+    "rule_id": "x_frame_missing",
+    "severity": "critical",
+    "message": "X-Frame-Options header is missing.",
+    "category": "security"
+   },
+   {
+    "priority": 9,
+    "rule_id": "title_tag",
+    "severity": "medium",
+    "message": "Title tag is missing or improperly formatted",
+    "category": "on_page"
+   },
+   {
+    "priority": 10,
+    "rule_id": "image_alt_text",
+    "severity": "medium",
+    "message": "Many images lack alt text",
+    "category": "on_page"
+   }
+  ],
+  "rules_summary": {
+   "total": 40,
+   "passed": 27,
+   "failed": 13
+  },
+  "rules_details": [
+   {
+    "rule_id": "title_too_long",
+    "status": "fail",
+    "severity": "medium",
+    "message": "Title tag is too long (more than 60 characters)",
+    "category": "on_page"
+   },
+   {
+    "rule_id": "meta_description_optimal",
+    "status": "pass",
+    "severity": "low",
+    "message": "Meta description length is optimal (120+ characters)",
+    "category": "on_page"
+   },
+   {
+    "rule_id": "h1_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "H1 tag is present",
+    "category": "on_page"
+   },
+   {
+    "rule_id": "https_enabled_seo",
+    "status": "pass",
+    "severity": "low",
+    "message": "Website is using HTTPS",
+    "category": "technical"
+   },
+   {
+    "rule_id": "canonical_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "Canonical URL tag is present",
+    "category": "technical"
+   },
+   {
+    "rule_id": "robots_meta_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "Robots meta tag is present",
+    "category": "technical"
+   },
+   {
+    "rule_id": "favicon_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "Favicon is present",
+    "category": "technical"
+   },
+   {
+    "rule_id": "content_optimal",
+    "status": "pass",
+    "severity": "low",
+    "message": "Page content length is optimal (1483 words)",
+    "category": "content"
+   },
+   {
+    "rule_id": "h2_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "H2 tags found (12 tags)",
+    "category": "on_page"
+   },
+   {
+    "rule_id": "content_readable",
+    "status": "pass",
+    "severity": "low",
+    "message": "Content is readable (not JS-heavy)",
+    "category": "technical"
+   },
+   {
+    "rule_id": "html_lang_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "HTML lang attribute is present (en-US)",
+    "category": "technical"
+   },
+   {
+    "rule_id": "hreflang_missing",
+    "status": "fail",
+    "severity": "high",
+    "message": "Hreflang tags are missing (recommended for multilingual sites)",
+    "category": "technical"
+   },
+   {
+    "rule_id": "image_alt_low",
+    "status": "fail",
+    "severity": "medium",
+    "message": "Only 75% of images have alt text (recommended: 80%+)",
+    "category": "on_page"
+   },
+   {
+    "rule_id": "noindex_not_detected",
+    "status": "pass",
+    "severity": "low",
+    "message": "Page does not have noindex directive",
+    "category": "technical"
+   },
+   {
+    "rule_id": "robots_txt_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "robots.txt file is present",
+    "category": "technical"
+   },
+   {
+    "rule_id": "sitemap_xml_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "sitemap.xml file is present",
+    "category": "technical"
+   },
+   {
+    "rule_id": "https_redirect_good",
+    "status": "pass",
+    "severity": "low",
+    "message": "HTTP redirects to HTTPS or already using HTTPS",
+    "category": "technical"
+   },
+   {
+    "rule_id": "google_analytics_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "Google Analytics is installed (GTM)",
+    "category": "technical"
+   },
+   {
+    "rule_id": "schema_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "Schema.org structured data is present",
+    "category": "technical"
+   },
+   {
+    "rule_id": "content_structure_good",
+    "status": "pass",
+    "severity": "low",
+    "message": "Good content structure (H1 + 12 H2 tags)",
+    "category": "content"
+   },
+   {
+    "rule_id": "author_info_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "Author information is visible",
+    "category": "content"
+   },
+   {
+    "rule_id": "citations_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "Citations or references found",
+    "category": "content"
+   },
+   {
+    "rule_id": "direct_answers_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "Direct Q&A format detected",
+    "category": "content"
+   },
+   {
+    "rule_id": "content_optimal_for_ai",
+    "status": "pass",
+    "severity": "low",
+    "message": "Content length optimal for AI (1483 words)",
+    "category": "content"
+   },
+   {
+    "rule_id": "faq_schema_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "FAQ schema is present",
+    "category": "ai"
+   },
+   {
+    "rule_id": "https_enabled_ai",
+    "status": "pass",
+    "severity": "low",
+    "message": "Website using HTTPS (AI trust)",
+    "category": "ai"
+   },
+   {
+    "rule_id": "identity_schema_present",
+    "status": "pass",
+    "severity": "low",
+    "message": "Identity detected via meta tags (Naxonify)",
+    "category": "ai"
+   },
+   {
+    "rule_id": "llm_readability_good",
+    "status": "pass",
+    "severity": "low",
+    "message": "Content is well-structured for LLMs (score: 90/100)",
+    "category": "ai"
+   },
+   {
+    "rule_id": "llms_txt_missing",
+    "status": "fail",
+    "severity": "high",
+    "message": "llms.txt not found (recommended for AI discoverability)",
+    "category": "ai"
+   },
+   {
+    "rule_id": "csp_missing",
+    "status": "fail",
+    "severity": "critical",
+    "message": "Content Security Policy header is missing.",
+    "category": "security"
+   },
+   {
+    "rule_id": "hsts_missing",
+    "status": "fail",
+    "severity": "critical",
+    "message": "Strict-Transport-Security header is missing.",
+    "category": "security"
+   },
+   {
+    "rule_id": "x_frame_missing",
+    "status": "fail",
+    "severity": "critical",
+    "message": "X-Frame-Options header is missing.",
+    "category": "security"
+   },
+   {
+    "rule_id": "x_content_type_missing",
+    "status": "fail",
+    "severity": "medium",
+    "message": "X-Content-Type-Options header is missing.",
+    "category": "security"
+   },
+   {
+    "rule_id": "referrer_policy_missing",
+    "status": "fail",
+    "severity": "medium",
+    "message": "Referrer-Policy header is missing.",
+    "category": "security"
+   },
+   {
+    "rule_id": "permissions_policy_missing",
+    "status": "fail",
+    "severity": "medium",
+    "message": "Permissions-Policy header is missing.",
+    "category": "security"
+   }
+  ],
+  "analysis_steps": [
+   "Fetching website",
+   "Measuring performance",
+   "Analyzing SEO",
+   "Running AI checks",
+   "Calculating score"
+  ],
+  "confidence_score": 58,
+  "hidden_issues": 39,
+  "page_info": {
+   "title": "Digital Marketing Services in India | SEO, Ads & AI | Naxonify",
+   "title_length": 62,
+   "title_status": "Too Long",
+   "meta_description": "Get digital marketing services in India from Naxonify, a trusted digital marketing company for SEO, Google & Meta Ads, websites, social media and AI search.",
+   "meta_length": 156,
+   "meta_status": "Good",
+   "word_count": 1483,
+   "has_schema": true,
+   "schema_info": {
+    "has_schema": true,
+    "formats": [
+     "json-ld"
+    ],
+    "types_detected": [
+     "FAQPage"
+    ]
+   },
+   "is_https": true,
+   "response_time_ms": 3364,
+   "final_url": "https://naxonify.in/",
+   "h1_count": 1,
+   "h2_count": 12,
+   "h3_count": 33,
+   "h4_count": 0,
+   "h5_count": 0,
+   "h6_count": 0,
+   "has_robots_meta": true,
+   "robots_meta_content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "has_viewport": true,
+   "html_lang": "en-US",
+   "hreflang_tags": [],
+   "image_alt_percentage": {
+    "total": 4,
+    "with_alt": 3,
+    "percentage": 75
+   },
+   "x_robots_tag": "",
+   "has_noindex": false,
+   "canonical_url": "https://naxonify.in/",
+   "sitemap_xml": {
+    "exists": true,
+    "status_code": 200,
+    "url": "https://naxonify.in/sitemap.xml"
+   },
+   "https_redirect": {
+    "redirects_to_https": true,
+    "tested_url": "http://naxonify.in",
+    "final_url": "https://naxonify.in/",
+    "status_code": 200
+   },
+   "analytics": {
+    "detected": true,
+    "type": "GTM",
+    "measurement_ids": [
+     "GTM-TVZPTD86"
+    ],
+    "implementation": "tag_manager"
+   },
+   "identity_schema": {
+    "present": true,
+    "types": [],
+    "name": "Naxonify",
+    "url": "",
+    "has_logo": false,
+    "source": "fallback_meta"
+   },
+   "llm_readability": {
+    "score": 90,
+    "word_count": 1483,
+    "has_structure": true,
+    "is_js_heavy": false,
+    "text_html_ratio": 10.96,
+    "rating": "Good"
+   },
+   "llms_txt": {
+    "exists": false,
+    "status_code": 404,
+    "url": "https://naxonify.in/llms.txt"
+   },
+   "social_signals": {
+    "facebook": {
+     "found": false,
+     "url": ""
+    },
+    "twitter": {
+     "found": false,
+     "url": ""
+    },
+    "instagram": {
+     "found": true,
+     "url": "https://www.instagram.com/naxonify.in?fqnt=MXJpczV0dHliODU3bw=="
+    },
+    "linkedin": {
+     "found": false,
+     "url": ""
+    },
+    "youtube": {
+     "found": false,
+     "url": ""
+    },
+    "open_graph": true,
+    "facebook_pixel": false,
+    "twitter_cards": true
+   },
+   "local_seo": {
+    "address_phone": {
+     "found": false,
+     "phone": null,
+     "address": null,
+     "message": "Missing Address and Phone"
+    },
+    "local_schema": false,
+    "google_business_profile": false
+   },
+   "performance_metrics": {
+    "status": "processing",
+    "score": null,
+    "mobile": null,
+    "desktop": null
+   },
+   "google_business_presence": {
+    "found": true,
+    "business_name": "Naxonify LLP",
+    "category": "Service",
+    "rating": 5,
+    "review_count": 1,
+    "address": "Aakar Millennium, Engineer Prakash Chaudhary Marg, behind Guruji Hospital, Kale Nagar, Vivekanand Nagar, Anandvalli, Nashik, Maharashtra 422013, India",
+    "phone": "",
+    "website": "https://naxonify.in/",
+    "maps_url": "https://maps.google.com/?cid=14541757789043462285&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "place_id": "ChIJdSWldHDX_6oRjZC04amzzsk",
+    "status": "verified"
+   }
+  },
+  "analysis_depth": "homepage_only",
+  "total_pages": 29,
+  "locked": true,
+  "message": "Analyzed homepage only. Full site audit available.",
+  "cta": "unlock_full_report",
+  "performance_metrics": {
+   "status": "completed",
+   "score": null,
+   "mobile": {
+    "fcp": "N/A",
+    "lcp": "N/A",
+    "tbt": "N/A",
+    "cls": "N/A"
+   },
+   "desktop": {
+    "fcp": "N/A",
+    "lcp": "N/A",
+    "tbt": "N/A",
+    "cls": "N/A"
+   },
+   "message": "PageSpeed analysis completed"
+  },
+  "accessibility_metrics": {
+   "status": "completed",
+   "score": 100,
+   "issues": {
+    "axe_violations": 0,
+    "clickable_divs": 0,
+    "missing_labels": 0,
+    "focus_issues": 0,
+    "autoplay_media": 0,
+    "h1_count": 1
+   },
+   "landmarks": {
+    "main": true,
+    "nav": true,
+    "header": true,
+    "footer": true
+   },
+   "execution_time_ms": 4927,
+   "message": "Accessibility analysis completed"
+  }
+ }
+}

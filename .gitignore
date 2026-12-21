@@ -7,3 +7,5 @@ dist
 out
 
 build
+# local env copies and virtualenv (security cleanup 2026-12)
+env.txt

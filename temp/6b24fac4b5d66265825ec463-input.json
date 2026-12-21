@@ -1,0 +1,350 @@
+{
+  "projectId": "6b24fac4b5d66265825ec463",
+  "slidesWithAudio": [
+    {
+      "id": 1,
+      "type": "homepageIntro",
+      "title": "Digital Marketing Services in India | SEO, Ads & AI | Naxonify",
+      "subtitle": "https://naxonify.in",
+      "narration": "This homepage audit was completed using Odito AI. We analyzed your website across SEO, Technical Health, Security, AI Visibility, Performance, Accessibility, Social Presence, and Local SEO signals. Let's begin with your overall website health score.",
+      "data": {
+        "websiteUrl": "https://naxonify.in",
+        "projectName": "Digital Marketing Services in India | SEO, Ads & AI | Naxonify",
+        "audited_at": null,
+        "overallScore": 68,
+        "issuesFound": 31,
+        "criticalIssues": 8,
+        "warningIssues": 5
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-1.mp3",
+      "duration": 16.195918,
+      "durationInFrames": 486
+    },
+    {
+      "id": 2,
+      "type": "homepageOverallScore",
+      "title": "Overall Score",
+      "subtitle": "Score: 68",
+      "narration": "Your overall website health score is 68 out of 100, placing it in moderate health. Across all audit checks, we identified 31 total issues, including 8 critical findings and 5 warnings. 18 checks passed successfully. Let's walk through each area in detail.",
+      "data": {
+        "score": 68,
+        "maxScore": 100,
+        "totalIssues": 31,
+        "criticalIssues": 8,
+        "warningIssues": 5,
+        "passedChecks": 18
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-2.mp3",
+      "duration": 16.901224,
+      "durationInFrames": 507
+    },
+    {
+      "id": 3,
+      "type": "homepageOnPage",
+      "title": "On-Page SEO",
+      "subtitle": "Score: 73",
+      "narration": "Your On-Page SEO score is 73 percent. We identified 3 optimization opportunities. These issues affect how search engines read and rank your content.",
+      "data": {
+        "score": 73,
+        "totalIssues": 3,
+        "checksCount": 11,
+        "findings": [
+          {
+            "iconType": "meta",
+            "name": "Title Tag",
+            "description": "Title tag is missing or improperly formatted",
+            "affectedCount": 1,
+            "affectedLabel": "pages"
+          },
+          {
+            "iconType": "hreflang_missing",
+            "name": "Hreflang",
+            "description": "Hreflang tags are missing for international SEO",
+            "affectedCount": 1,
+            "affectedLabel": "pages"
+          },
+          {
+            "iconType": "image_alt_text",
+            "name": "Image Alt",
+            "description": "Many images lack alt text",
+            "affectedCount": 1,
+            "affectedLabel": "pages"
+          }
+        ]
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-3.mp3",
+      "duration": 9.978776,
+      "durationInFrames": 299
+    },
+    {
+      "id": 4,
+      "type": "homepageTechnical",
+      "title": "Technical SEO",
+      "subtitle": "Score: 100",
+      "narration": "Your Technical SEO score is 100 percent. Across 6 technical checks, we found 0 issues. Technical issues can prevent search engines from properly crawling and indexing your site.",
+      "data": {
+        "score": 100,
+        "issuesFound": 0,
+        "checksPassed": 6,
+        "checksCount": 6,
+        "findings": []
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-4.mp3",
+      "duration": 10.631837,
+      "durationInFrames": 319
+    },
+    {
+      "id": 5,
+      "type": "homepageSecurity",
+      "title": "Security",
+      "subtitle": "Score: 0",
+      "narration": "Your Security score is 0 percent. We found 6 security-related issues, including 3 critical findings. Missing security headers reduce trust signals for both users and search engines.",
+      "data": {
+        "score": 0,
+        "securityIssues": 6,
+        "criticalCount": 3,
+        "issues": [
+          {
+            "iconType": "csp_missing",
+            "name": "Content Security Policy",
+            "status": "Critical",
+            "statusColor": "#ef4444"
+          },
+          {
+            "iconType": "hsts_missing",
+            "name": "HSTS",
+            "status": "Critical",
+            "statusColor": "#ef4444"
+          },
+          {
+            "iconType": "x_frame_missing",
+            "name": "X-Frame-Options",
+            "status": "Critical",
+            "statusColor": "#ef4444"
+          },
+          {
+            "iconType": "x_content_type_missing",
+            "name": "X-Content-Type-Options",
+            "status": "Warning",
+            "statusColor": "#f59e0b"
+          },
+          {
+            "iconType": "referrer_policy_missing",
+            "name": "Referrer Policy",
+            "status": "Warning",
+            "statusColor": "#f59e0b"
+          },
+          {
+            "iconType": "permissions_policy_missing",
+            "name": "Permissions Policy",
+            "status": "Warning",
+            "statusColor": "#f59e0b"
+          }
+        ]
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-5.mp3",
+      "duration": 10.213878,
+      "durationInFrames": 306
+    },
+    {
+      "id": 6,
+      "type": "homepageAIVisibility",
+      "title": "AI Visibility",
+      "subtitle": "Score: 45",
+      "narration": "Now let's look at one of the most important areas for modern websites. AI systems like ChatGPT, Claude, Gemini, and Perplexity reference websites when answering questions. Your AI Visibility score is 45 percent, with 3 issues identified, including 3 critical. Improving these signals increases your chances of appearing in AI-generated answers and recommendations.",
+      "data": {
+        "score": 45,
+        "issueCount": 3,
+        "criticalCount": 3,
+        "readabilityScore": 90,
+        "issues": [
+          {
+            "iconType": "llms_txt_missing",
+            "name": "llms.txt",
+            "description": "llms.txt file is missing - AI search engines can't discover your content",
+            "impact": "High Impact",
+            "badge": "High"
+          },
+          {
+            "iconType": "structured_data_limited",
+            "name": "Structured Data Depth",
+            "description": "Limited structured data - AI understanding is restricted",
+            "impact": "High Impact",
+            "badge": "High"
+          },
+          {
+            "iconType": "faq_not_optimized",
+            "name": "FAQ Optimization",
+            "description": "FAQ is not optimized for AI search engines",
+            "impact": "High Impact",
+            "badge": "High"
+          }
+        ]
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-6.mp3",
+      "duration": 24.084898,
+      "durationInFrames": 723
+    },
+    {
+      "id": 7,
+      "type": "homepagePerformance",
+      "title": "Performance",
+      "subtitle": "Score: 50",
+      "narration": "Your homepage performance requires improvement across several Core Web Vital metrics. The analysis identified opportunities related to content rendering speed, visual stability, and page responsiveness. Addressing these areas can help deliver a faster and more consistent user experience.",
+      "data": {
+        "score": 50,
+        "mobile": {
+          "score": 0,
+          "fcp": "N/A",
+          "lcp": "N/A",
+          "cls": "N/A",
+          "tbt": "N/A",
+          "inp": "N/A",
+          "speedIndex": "N/A"
+        },
+        "desktop": {
+          "score": 0,
+          "fcp": "N/A",
+          "lcp": "N/A",
+          "cls": "N/A",
+          "tbt": "N/A",
+          "inp": "N/A",
+          "speedIndex": "N/A"
+        },
+        "responseTime": "3.4s",
+        "issueCount": 1
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-7.mp3",
+      "duration": 16.74449,
+      "durationInFrames": 502
+    },
+    {
+      "id": 8,
+      "type": "homepageAccessibility",
+      "title": "Accessibility",
+      "subtitle": "Score: 0",
+      "narration": "Your Accessibility score is 0 percent. We found 0 accessibility issues. These issues can affect usability for visitors and may impact compliance and search performance.",
+      "data": {
+        "score": 0,
+        "criticalViolations": 0,
+        "criticalViolationsBarPct": 0,
+        "missingLabels": 0,
+        "missingLabelsBarPct": 0,
+        "issues": []
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-8.mp3",
+      "duration": 9.639184,
+      "durationInFrames": 289
+    },
+    {
+      "id": 9,
+      "type": "homepageSocialSignals",
+      "title": "Social Signals",
+      "subtitle": "1 Connected",
+      "narration": "We detected 1 connected social profile and 4 missing. A strong social presence reinforces your brand authority and builds trust signals across the web.",
+      "data": {
+        "score": 20,
+        "connectedProfiles": 1,
+        "missingProfiles": 4,
+        "platforms": [
+          {
+            "platform": "facebook",
+            "name": "Facebook",
+            "connected": false
+          },
+          {
+            "platform": "instagram",
+            "name": "Instagram",
+            "connected": true
+          },
+          {
+            "platform": "linkedin",
+            "name": "LinkedIn",
+            "connected": false
+          },
+          {
+            "platform": "twitter",
+            "name": "X/Twitter",
+            "connected": false
+          },
+          {
+            "platform": "youtube",
+            "name": "YouTube",
+            "connected": false
+          }
+        ]
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-9.mp3",
+      "duration": 9.195102,
+      "durationInFrames": 276
+    },
+    {
+      "id": 10,
+      "type": "homepageGBP",
+      "title": "Google Business Presence",
+      "subtitle": "Profile Found",
+      "narration": "Your Google Business Profile is verified. Your business currently holds a 5.0-star rating based on 1 customer review. A complete and active profile improves your visibility in Google Search and Maps.",
+      "data": {
+        "found": true,
+        "verified": false,
+        "businessName": "Naxonify LLP",
+        "category": "Service",
+        "rating": 5,
+        "reviewCount": 1,
+        "address": "Aakar Millennium, Engineer Prakash Chaudhary Marg, behind Guruji Hospital, Kale Nagar, Vivekanand Nagar, Anandvalli, Nashik, Maharashtra 422013, India",
+        "phone": "",
+        "website": "https://naxonify.in/",
+        "businessHours": "",
+        "mapsUrl": "https://maps.google.com/?cid=14541757789043462285&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+        "status": "verified"
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-10.mp3",
+      "duration": 13.191837,
+      "durationInFrames": 396
+    },
+    {
+      "id": 11,
+      "type": "homepageFinalSummary",
+      "title": "Final Summary",
+      "subtitle": "Key Opportunities",
+      "narration": "The homepage audit is now complete. This report highlights the most important opportunities identified during the analysis. Thank you for using Odito AI Website Audit.",
+      "data": {
+        "overallScore": 68,
+        "issuesFound": 31,
+        "opportunitiesFound": 5,
+        "opportunities": [
+          {
+            "iconType": "security",
+            "title": "Security",
+            "description": "Fix vulnerabilities and build trust",
+            "impact": "high"
+          },
+          {
+            "iconType": "accessibility",
+            "title": "Accessibility",
+            "description": "Make your website accessible to all users",
+            "impact": "high"
+          },
+          {
+            "iconType": "ai-visibility",
+            "title": "AI Visibility",
+            "description": "Improve visibility in AI-powered search",
+            "impact": "high"
+          },
+          {
+            "iconType": "performance",
+            "title": "Performance",
+            "description": "Improve page speed and user experience",
+            "impact": "medium"
+          }
+        ]
+      },
+      "audio": "cache/audio/6b24fac4b5d66265825ec463-slide-11.mp3",
+      "duration": 9.090612,
+      "durationInFrames": 273
+    }
+  ],
+  "fps": 24,
+  "durationInFrames": 3501,
+  "totalDuration": 145.867756
+}

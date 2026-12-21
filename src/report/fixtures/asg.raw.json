@@ -1,0 +1,3091 @@
+{
+ "overview": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "project": {
+     "name": null,
+     "website_url": null,
+     "website_score": 71.27,
+     "country": "IN",
+     "language": "en"
+    },
+    "performance": {
+     "summary": {
+      "mobileScore": 17,
+      "desktopScore": 44,
+      "avgPerformance": 31,
+      "performanceScore": 25
+     }
+    },
+    "technical": {
+     "summary": {
+      "total": 10,
+      "passed": 5,
+      "passing": 5,
+      "warnings": 3,
+      "critical": 2,
+      "healthScore": 50
+     }
+    },
+    "ai_visibility": {
+     "score": 33.42
+    }
+   }
+  }
+ },
+ "audits": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "Audit history retrieved",
+   "data": [
+    {
+     "_id": "6aead46f17ce00c7ebf6d0f5",
+     "projectId": "6aead30617ce00c7ebf6c954",
+     "auditNumber": 1,
+     "startedAt": "2026-11-04T06:39:02.648Z",
+     "completedAt": "2026-11-04T06:45:03.022Z",
+     "websiteScore": 71.27,
+     "websiteGrade": "C",
+     "seoScore": 71.27,
+     "aiVisibilityScore": 33.42,
+     "overall_ai_score": 33.42,
+     "aiso_score": 60.17,
+     "aeo_score": 27.58,
+     "geo_score": 12.5,
+     "ai_issue_count": 85,
+     "performanceScore": null,
+     "technicalHealthScore": 50,
+     "aiVisibilityIssueCount": 85,
+     "aiVisibilityCriticalIssueCount": 12,
+     "totalIssues": 117,
+     "criticalIssues": 99,
+     "warningIssues": 15,
+     "infoIssues": 3,
+     "pagesDiscovered": 2104,
+     "pagesCrawled": 6,
+     "pagesAnalyzed": 6,
+     "crawlDuration": 66950,
+     "auditDurationMs": 0,
+     "source": "initial_audit",
+     "scoringVersion": "1.1",
+     "aiScoringVersion": "v2",
+     "createdAt": "2026-11-04T06:45:03.023Z",
+     "__v": 0
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 1,
+    "total": 1,
+    "pages": 1,
+    "hasNext": false,
+    "hasPrev": false
+   }
+  }
+ },
+ "technical": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "Technical checks retrieved successfully",
+   "data": {
+    "checks": [
+     {
+      "id": "ssl_certificate",
+      "name": "SSL Certificate",
+      "status": "OK",
+      "severity": "none",
+      "affected_pages": 0,
+      "impact_percentage": 0,
+      "impact_basis": "severity_tier",
+      "difficulty": "easy",
+      "message": "SSL certificate is valid (expires 2027-01-23)",
+      "sslStatus": "VALID"
+     },
+     {
+      "id": "security_headers",
+      "name": "Security Headers",
+      "status": "Critical",
+      "severity": "high",
+      "affected_pages": 6,
+      "impact_percentage": 100,
+      "impact_basis": "pages_affected_ratio",
+      "difficulty": "hard",
+      "message": "6 pages missing critical security headers"
+     },
+     {
+      "id": "canonical_tags",
+      "name": "Canonical Tags",
+      "status": "Warning",
+      "severity": "medium",
+      "affected_pages": 1,
+      "impact_percentage": 16.7,
+      "impact_basis": "pages_affected_ratio",
+      "difficulty": "medium",
+      "message": "1 pages missing canonical tags"
+     },
+     {
+      "id": "robots_txt",
+      "name": "Robots.txt",
+      "status": "OK",
+      "severity": "none",
+      "affected_pages": 0,
+      "impact_percentage": 0,
+      "impact_basis": "severity_tier",
+      "difficulty": "easy",
+      "message": "Robots.txt is accessible and properly configured"
+     },
+     {
+      "id": "noindex_tags",
+      "name": "Noindex on Key Pages",
+      "status": "Warning",
+      "severity": "medium",
+      "affected_pages": 1,
+      "impact_percentage": 16.7,
+      "impact_basis": "pages_affected_ratio",
+      "difficulty": "medium",
+      "message": "1 pages have noindex directive"
+     },
+     {
+      "id": "h1_tags",
+      "name": "H1 Tags",
+      "status": "Warning",
+      "severity": "medium",
+      "affected_pages": 1,
+      "impact_percentage": 16.7,
+      "impact_basis": "pages_affected_ratio",
+      "difficulty": "medium",
+      "message": "0 pages missing H1, 1 with multiple H1s"
+     },
+     {
+      "id": "structured_data",
+      "name": "Structured Data / Schema",
+      "status": "OK",
+      "severity": "none",
+      "affected_pages": 0,
+      "impact_percentage": 0,
+      "impact_basis": "pages_affected_ratio",
+      "difficulty": "easy",
+      "message": "6 pages with valid structured data"
+     },
+     {
+      "id": "mobile_friendliness",
+      "name": "Mobile Friendliness",
+      "status": "OK",
+      "severity": "none",
+      "affected_pages": 0,
+      "impact_percentage": 0,
+      "impact_basis": "pages_affected_ratio",
+      "difficulty": "easy",
+      "message": "Mobile-friendly configuration detected"
+     },
+     {
+      "id": "xml_sitemap",
+      "name": "XML Sitemap",
+      "status": "OK",
+      "severity": "none",
+      "affected_pages": 0,
+      "impact_percentage": 0,
+      "impact_basis": "severity_tier",
+      "difficulty": "easy",
+      "message": "XML sitemap accessible with 2038 URLs"
+     },
+     {
+      "id": "og_social_tags",
+      "name": "OG / Social Tags",
+      "status": "Critical",
+      "severity": "high",
+      "affected_pages": 4,
+      "impact_percentage": 66.7,
+      "impact_basis": "pages_affected_ratio",
+      "difficulty": "hard",
+      "message": "4 pages missing Open Graph tags"
+     }
+    ],
+    "summary": {
+     "total": 10,
+     "passed": 5,
+     "passing": 5,
+     "warnings": 3,
+     "critical": 2,
+     "healthScore": 50
+    }
+   }
+  }
+ },
+ "perf": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "Project performance retrieved successfully",
+   "data": {
+    "mobile": {
+     "performance_score": 17,
+     "accessibility": 89,
+     "ttfb": {
+      "value": 274,
+      "unit": "ms",
+      "display_value": "274 ms"
+     },
+     "metrics": {
+      "fcp": {
+       "value": 3.955,
+       "unit": "s",
+       "display_value": "4.0 s",
+       "score": 0.24
+      },
+      "lcp": {
+       "value": 8.702,
+       "unit": "s",
+       "display_value": "8.7 s",
+       "score": 0.01
+      },
+      "cls": {
+       "value": 0.21187321124199626,
+       "unit": "score",
+       "display_value": "0.212",
+       "score": 0.59
+      },
+      "tbt": {
+       "value": 8900.500000000007,
+       "unit": "ms",
+       "display_value": "8,900 ms",
+       "score": 0
+      },
+      "speed_index": {
+       "value": 32.72532258716727,
+       "unit": "s",
+       "display_value": "32.7 s",
+       "score": 0
+      },
+      "tti": {
+       "value": 80.49226909682484,
+       "unit": "s",
+       "display_value": "80.5 s",
+       "score": 0
+      }
+     },
+     "field_data": {
+      "scope": "url",
+      "url": {
+       "overall_category": "AVERAGE",
+       "metrics": {
+        "lcp": {
+         "p75": 2571,
+         "category": "AVERAGE",
+         "distribution": [
+          0.7368,
+          0.1668,
+          0.0964
+         ]
+        },
+        "inp": {
+         "p75": 236,
+         "category": "AVERAGE",
+         "distribution": [
+          0.6924,
+          0.2344,
+          0.0733
+         ]
+        },
+        "cls": {
+         "p75": 0.12,
+         "category": "AVERAGE",
+         "distribution": [
+          0.6783,
+          0.2666,
+          0.0551
+         ]
+        },
+        "fcp": {
+         "p75": 2284,
+         "category": "AVERAGE",
+         "distribution": [
+          0.6541,
+          0.2029,
+          0.143
+         ]
+        },
+        "ttfb": {
+         "p75": 1660,
+         "category": "AVERAGE",
+         "distribution": [
+          0.6204,
+          0.1723,
+          0.2073
+         ]
+        }
+       }
+      },
+      "origin": {
+       "overall_category": "AVERAGE",
+       "metrics": {
+        "lcp": {
+         "p75": 2078,
+         "category": "FAST",
+         "distribution": [
+          0.8147,
+          0.1093,
+          0.076
+         ]
+        },
+        "inp": {
+         "p75": 144,
+         "category": "FAST",
+         "distribution": [
+          0.8534,
+          0.1149,
+          0.0317
+         ]
+        },
+        "cls": {
+         "p75": 0.08,
+         "category": "FAST",
+         "distribution": [
+          0.8751,
+          0.1032,
+          0.0216
+         ]
+        },
+        "fcp": {
+         "p75": 1823,
+         "category": "AVERAGE",
+         "distribution": [
+          0.746,
+          0.1455,
+          0.1084
+         ]
+        },
+        "ttfb": {
+         "p75": 923,
+         "category": "AVERAGE",
+         "distribution": [
+          0.7101,
+          0.1803,
+          0.1096
+         ]
+        }
+       }
+      }
+     },
+     "fetch_time": "2026-11-12T09:47:58.326Z"
+    },
+    "desktop": {
+     "performance_score": 44,
+     "accessibility": 86,
+     "ttfb": {
+      "value": 265,
+      "unit": "ms",
+      "display_value": "265 ms"
+     },
+     "metrics": {
+      "fcp": {
+       "value": 0.9030070265829889,
+       "unit": "s",
+       "display_value": "0.9 s",
+       "score": 0.91
+      },
+      "lcp": {
+       "value": 1.962018883941783,
+       "unit": "s",
+       "display_value": "2.0 s",
+       "score": 0.64
+      },
+      "cls": {
+       "value": 0.1511377703661194,
+       "unit": "score",
+       "display_value": "0.151",
+       "score": 0.75
+      },
+      "tbt": {
+       "value": 4884.000000000003,
+       "unit": "ms",
+       "display_value": "4,880 ms",
+       "score": 0
+      },
+      "speed_index": {
+       "value": 10.629303131370559,
+       "unit": "s",
+       "display_value": "10.6 s",
+       "score": 0
+      },
+      "tti": {
+       "value": 18.82428205496094,
+       "unit": "s",
+       "display_value": "18.8 s",
+       "score": 0
+      }
+     },
+     "field_data": {
+      "scope": "url",
+      "url": {
+       "overall_category": "AVERAGE",
+       "metrics": {
+        "lcp": {
+         "p75": 2087,
+         "category": "FAST",
+         "distribution": [
+          0.8239,
+          0.1246,
+          0.0515
+         ]
+        },
+        "inp": {
+         "p75": 67,
+         "category": "FAST",
+         "distribution": [
+          0.9539,
+          0.0325,
+          0.0135
+         ]
+        },
+        "cls": {
+         "p75": 0.12,
+         "category": "AVERAGE",
+         "distribution": [
+          0.6001,
+          0.3324,
+          0.0675
+         ]
+        },
+        "fcp": {
+         "p75": 1795,
+         "category": "FAST",
+         "distribution": [
+          0.7551,
+          0.1802,
+          0.0647
+         ]
+        },
+        "ttfb": {
+         "p75": 1309,
+         "category": "AVERAGE",
+         "distribution": [
+          0.705,
+          0.1599,
+          0.1351
+         ]
+        }
+       }
+      },
+      "origin": {
+       "overall_category": "FAST",
+       "metrics": {
+        "lcp": {
+         "p75": 1182,
+         "category": "FAST",
+         "distribution": [
+          0.9214,
+          0.0528,
+          0.0258
+         ]
+        },
+        "inp": {
+         "p75": 66,
+         "category": "FAST",
+         "distribution": [
+          0.9527,
+          0.034,
+          0.0133
+         ]
+        },
+        "cls": {
+         "p75": 0.03,
+         "category": "FAST",
+         "distribution": [
+          0.8727,
+          0.0596,
+          0.0677
+         ]
+        },
+        "fcp": {
+         "p75": 987,
+         "category": "FAST",
+         "distribution": [
+          0.894,
+          0.0704,
+          0.0356
+         ]
+        },
+        "ttfb": {
+         "p75": 711,
+         "category": "FAST",
+         "distribution": [
+          0.7766,
+          0.1746,
+          0.0487
+         ]
+        }
+       }
+      }
+     },
+     "fetch_time": "2026-11-12T09:49:51.262Z"
+    },
+    "domain": "asgeyehospital.com",
+    "tested_at": "2026-11-12T09:51:19.197Z",
+    "summary": {
+     "mobileScore": 17,
+     "desktopScore": 44,
+     "avgPerformance": 31,
+     "performanceScore": 25
+    }
+   }
+  }
+ },
+ "access": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "total": 6,
+   "issues": [
+    {
+     "issue_code": "form_labels",
+     "issue_message": "Form input missing label: Ensures that every form element has a visible label and is not solely labeled using hidden labels, or the title or aria-describedby attributes",
+     "severity": "high",
+     "category": "Accessibility",
+     "pages_affected": 6,
+     "total_occurrences": 6,
+     "impact_percentage": 100,
+     "difficulty": "hard"
+    },
+    {
+     "issue_code": "keyboard_accessibility",
+     "issue_message": "Missing focus indicators: 1 of 20 keyboard-focusable elements show no visible focus indicator",
+     "severity": "high",
+     "category": "Accessibility",
+     "pages_affected": 6,
+     "total_occurrences": 6,
+     "impact_percentage": 100,
+     "difficulty": "hard"
+    },
+    {
+     "issue_code": "tap_target_size",
+     "issue_message": "Small tap targets detected: 18 interactive elements smaller than 24×24px",
+     "severity": "medium",
+     "category": "Accessibility",
+     "pages_affected": 6,
+     "total_occurrences": 6,
+     "impact_percentage": 100,
+     "difficulty": "medium"
+    },
+    {
+     "issue_code": "focus_indicators",
+     "issue_message": "CSS removes focus indicators: 'outline: 0' found in page source",
+     "severity": "high",
+     "category": "Accessibility",
+     "pages_affected": 6,
+     "total_occurrences": 6,
+     "impact_percentage": 100,
+     "difficulty": "hard"
+    },
+    {
+     "issue_code": "form_labels",
+     "issue_message": "Form input missing label: Ensures select element has an accessible name",
+     "severity": "high",
+     "category": "Accessibility",
+     "pages_affected": 4,
+     "total_occurrences": 4,
+     "impact_percentage": 66.7,
+     "difficulty": "hard"
+    },
+    {
+     "issue_code": "keyboard_accessibility",
+     "issue_message": "Focus trap detected in input[name=\"dob\"] - keyboard users cannot navigate away from 1 element",
+     "severity": "high",
+     "category": "Accessibility",
+     "pages_affected": 2,
+     "total_occurrences": 2,
+     "impact_percentage": 33.3,
+     "difficulty": "hard"
+    }
+   ],
+   "summary": {
+    "total_issue_types": 6,
+    "total_issues_found": 30,
+    "total_pages_analyzed": 6
+   }
+  }
+ },
+ "onpage": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "On-page issues retrieved successfully",
+   "data": {
+    "issues": [
+     {
+      "issue_code": "author_photo",
+      "data_path": null,
+      "title": "Author section missing real person photo",
+      "issue_message": "Author section missing real person photo",
+      "severity": "medium",
+      "category": "EEAT",
+      "pages_affected": 6,
+      "total_occurrences": 6,
+      "impact_percentage": 100,
+      "difficulty": "medium",
+      "ai_confidence": 70
+     },
+     {
+      "issue_code": "mixed_http_https",
+      "data_path": "mixed_content_detected",
+      "title": "Found 1 HTTP resource(s) on HTTPS page - creates security vulnerabilities",
+      "issue_message": "Found 1 HTTP resource(s) on HTTPS page - creates security vulnerabilities",
+      "severity": "high",
+      "category": "Internal Pages",
+      "pages_affected": 6,
+      "total_occurrences": 6,
+      "impact_percentage": 100,
+      "difficulty": "hard",
+      "ai_confidence": 90
+     },
+     {
+      "issue_code": "sameas_array",
+      "data_path": "structured_data.organization.sameas",
+      "title": "sameAs Array Missing or Incomplete",
+      "issue_message": "Organization schema missing sameAs array",
+      "severity": "high",
+      "category": "Schema",
+      "pages_affected": 6,
+      "total_occurrences": 6,
+      "impact_percentage": 100,
+      "difficulty": "hard",
+      "ai_confidence": 90
+     },
+     {
+      "issue_code": "images_missing_alt_text",
+      "data_path": null,
+      "title": "Images Missing Alt Text",
+      "issue_message": "Images Missing Alt Text",
+      "severity": "high",
+      "category": "Images",
+      "pages_affected": 6,
+      "total_occurrences": 54,
+      "impact_percentage": 100,
+      "difficulty": "hard",
+      "ai_confidence": 90
+     },
+     {
+      "issue_code": "article_schema",
+      "data_path": "structured_data.article",
+      "title": "Article Schema Missing or Incomplete",
+      "issue_message": "Article schema missing on content page",
+      "severity": "high",
+      "category": "Schema",
+      "pages_affected": 5,
+      "total_occurrences": 5,
+      "impact_percentage": 83.3,
+      "difficulty": "hard",
+      "ai_confidence": 90
+     },
+     {
+      "issue_code": "title_too_long",
+      "data_path": "title",
+      "title": "Page Title Too Long",
+      "issue_message": "Title too long: 67 characters (maximum: 60)",
+      "severity": "medium",
+      "category": "Content",
+      "pages_affected": 3,
+      "total_occurrences": 3,
+      "impact_percentage": 50,
+      "difficulty": "medium",
+      "ai_confidence": 70
+     },
+     {
+      "issue_code": "organization_schema",
+      "data_path": "structured_data.organization.incomplete",
+      "title": "Organization Schema Recommendations",
+      "issue_message": "Organization schema incomplete - missing recommended fields: address",
+      "severity": "low",
+      "category": "Schema",
+      "pages_affected": 3,
+      "total_occurrences": 3,
+      "impact_percentage": 50,
+      "difficulty": "easy",
+      "ai_confidence": 50
+     },
+     {
+      "issue_code": "author_name_bio",
+      "data_path": "author_signals",
+      "title": "Author validation failed",
+      "issue_message": "Author validation failed: Author appears to be entity, not human",
+      "severity": "high",
+      "category": "EEAT",
+      "pages_affected": 2,
+      "total_occurrences": 2,
+      "impact_percentage": 33.3,
+      "difficulty": "hard",
+      "ai_confidence": 90
+     },
+     {
+      "issue_code": "multiple_h1_tags",
+      "data_path": "headings.h1",
+      "title": "Multiple H1 tags found",
+      "issue_message": "Multiple H1 tags found: 6",
+      "severity": "high",
+      "category": "Content",
+      "pages_affected": 1,
+      "total_occurrences": 1,
+      "impact_percentage": 16.7,
+      "difficulty": "hard",
+      "ai_confidence": 90
+     },
+     {
+      "issue_code": "canonical_tag_errors",
+      "data_path": "canonical",
+      "title": "Missing canonical tag",
+      "issue_message": "Missing canonical tag",
+      "severity": "high",
+      "category": "Crawlability",
+      "pages_affected": 1,
+      "total_occurrences": 1,
+      "impact_percentage": 16.7,
+      "difficulty": "hard",
+      "ai_confidence": 90
+     }
+    ],
+    "summary": {
+     "total_issue_types": 10,
+     "total_issues_found": 39,
+     "total_pages_analyzed": 6
+    }
+   }
+  }
+ },
+ "rankings": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": [
+    {
+     "_id": "6aead3262fae67c1820b7253",
+     "project_id": "6aead30617ce00c7ebf6c954",
+     "__v": 0,
+     "country": "IN",
+     "created_at": "2026-11-04T06:39:34.749Z",
+     "domain": "http://asgeyehospital.com",
+     "keywords": [
+      {
+       "keyword": "best eyecare center near me",
+       "current_rank": 2,
+       "best_rank": 2,
+       "benchmark_rank": 2,
+       "prev_scan_rank": null,
+       "prev_week_rank": 2,
+       "prev_month_rank": 2,
+       "maps_rank": 13,
+       "maps_listing": {
+        "title": "ASG Eye Hospital",
+        "rating": 4.7,
+        "reviews": 4988,
+        "address": "1, Pal Link Rd, Kamla Nehru Nagar, Shyam Nagar, Jodhpur, Rajasthan 342008"
+       },
+       "rank": 2,
+       "history_derived_at": "2026-11-06T06:22:30.523Z",
+       "scan_count": 6,
+       "last_scan_source": "manual_rescan",
+       "last_rescanned_at": "2026-11-06T06:22:29.616Z",
+       "last_scan_status": "ok",
+       "last_scan_error": null,
+       "ranking_urls": [
+        {
+         "rank": 2,
+         "url": "https://google.com/goto?url=CAEScwHEIkXXEVifvkO1JzEYwkDzJ-k0P7d6OwZq0i_ILFoxArU5MPt-TO4t0KATCjX-2pUbwxcc53ny2Hxo1CW3cuwgHkjUa8zmWqMRmprJnr8xEUFXShBwWX4eUZhlOr-8zNhclrQ5sFyEkDfpC8G3tmtQK1A",
+         "type": "internal_page",
+         "rank_absolute": 3,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb"
+        }
+       ],
+       "desktop_scan": {
+        "status": "partial_success",
+        "last_attempt_at": "2026-11-06T06:22:29.616Z",
+        "last_successful_scan_at": "2026-11-06T06:22:29.616Z",
+        "error": null,
+        "retry_count": 0,
+        "current_rank": 2,
+        "previous_successful_rank": null,
+        "serp_outcome": "partial",
+        "provider_code": 40106,
+        "requested_depth": 100,
+        "returned_results": 9,
+        "deepest_organic_rank": 9,
+        "coverage_complete": false,
+        "result_completeness": "partial",
+        "pages_count": 1
+       },
+       "maps_scan": {
+        "status": "success",
+        "last_attempt_at": "2026-11-06T06:22:30.523Z",
+        "last_successful_scan_at": "2026-11-06T06:22:30.523Z",
+        "error": null,
+        "retry_count": 0,
+        "current_rank": 13,
+        "previous_successful_rank": 13,
+        "match_level": "branch",
+        "match_confidence": 90
+       },
+       "mobile": {
+        "current_rank": 2,
+        "best_rank": 2,
+        "benchmark_rank": 2,
+        "prev_scan_rank": null,
+        "prev_week_rank": 2,
+        "prev_month_rank": 2,
+        "history_derived_at": "2026-11-06T06:22:30.523Z",
+        "ranking_urls": [
+         {
+          "rank": 2,
+          "url": "https://google.com/goto?url=CAEScwHEIkXXVmUJkNXBIXYSK7sJk4axTwjWdzFSS-Q6ve14w0xKkmUySsakJv0HYan6X3yGgdkyyszPb80dvRhl0muYiCoz5T4xnUVTWbVMaJ-d0ec4jehLDzC-eZI0pDIlgXand7i1jWADd2cy6oSg_7L2fco",
+          "type": "internal_page",
+          "rank_absolute": 7,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 8,
+          "url": "https://google.com/goto?url=CAESewHEIkXXDJwd35DtheFl5sYt0BvmVAjWQWtWBHxkD9hY3X7ATxm6-S9Iu7pKEJNRICttuN86GIDoImEFm4LPCCSbmTlaKLuutn1gQSyEZkafZyXyvnPAfeZ1OIJAGm80AMjdZKPrAuRbsZFAYMPoS8EyEsB8da6cqRsoeg",
+          "type": "internal_page",
+          "rank_absolute": 14,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         }
+        ],
+        "tracked_depth": 9,
+        "scan_count": 6,
+        "last_scanned_at": "2026-11-06T06:22:30.519Z",
+        "last_scan_status": "ok",
+        "last_scan_error": null,
+        "scan": {
+         "status": "partial_success",
+         "last_attempt_at": "2026-11-06T06:22:30.519Z",
+         "last_successful_scan_at": "2026-11-06T06:22:30.519Z",
+         "error": null,
+         "retry_count": 0,
+         "current_rank": 2,
+         "previous_successful_rank": null,
+         "serp_outcome": "partial",
+         "provider_code": 40106,
+         "requested_depth": 100,
+         "returned_results": 9,
+         "deepest_organic_rank": 9,
+         "coverage_complete": false,
+         "result_completeness": "partial",
+         "pages_count": 1
+        },
+        "status": "ranked"
+       },
+       "_id": "6aead32617ce00c7ebf6c9e0",
+       "last_scan_rank": null,
+       "status": "ranked"
+      },
+      {
+       "keyword": "asg eye hospital near me",
+       "current_rank": 27,
+       "best_rank": 27,
+       "benchmark_rank": 27,
+       "prev_scan_rank": null,
+       "prev_week_rank": null,
+       "prev_month_rank": null,
+       "maps_rank": 1,
+       "maps_listing": {
+        "title": "ASG Eye Hospital | Pal Link Road, Jodhpur",
+        "rating": 4.7,
+        "reviews": 5123,
+        "address": "1, Pal Link Rd, Kamla Nehru Nagar, Shyam Nagar, Jodhpur, Rajasthan 342008"
+       },
+       "rank": 27,
+       "history_derived_at": "2026-12-04T06:56:03.230Z",
+       "scan_count": 1,
+       "last_scan_source": "manual_add",
+       "last_rescanned_at": "2026-12-04T06:56:03.230Z",
+       "last_scan_status": "ok",
+       "last_scan_error": null,
+       "ranking_urls": [
+        {
+         "rank": 27,
+         "url": "https://google.com/goto?url=CAESYAHEIkXXnefHaZwaWulOJ3zF1m75pMGSMg1c9PuSH9dz0PgVuReaa1APISVTycP5sB0y0Nw4evKahKK_PmJfz1ak4lrrijniPZ-G0NSYtLP91cNqoIKtwRwgYOmkRlcSOw&gsessionid=SbUOYNuBhBE_9YpXExUw-Ig3Bs2437XOs_QBlaN4WyYxIzMJ-PIvCw",
+         "type": "internal_page",
+         "rank_absolute": 34,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29c6"
+        },
+        {
+         "rank": 31,
+         "url": "https://google.com/goto?url=CAEScQHEIkXXOajBzd0OBdOGSX92F9C4-J_y35czd5oc5dYs6bwBoxLIk4P782jTPRXh2r5cOa-2B_9wkVXju_HP48l5KUTQiY28ResP_aHlN9nM0_Fu9kR_PbmGkHwSJht74c7b1T7FXrTOCvWscJ0SVS4d&gsessionid=3l1sDWuKw5bj6gH8mtYi8aVE_M7YXeScxDWvRuyF2RS0WLxXGvBdEQ",
+         "type": "internal_page",
+         "rank_absolute": 40,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29c7"
+        },
+        {
+         "rank": 34,
+         "url": "https://google.com/goto?url=CAEScwHEIkXXRay57ZplgvV2V3ID8OSRJcuODGmQIeRqmb1xaupWpsALZmcqUQdObRmTZxc5ew3gpIUGD1RvNWSXn-MUCUy9J56qGg9v2QcM8bo0CDtcSM2B4LiL9D_13tzZLypI0JizvP2cLiTUaxvev8csV0o&gsessionid=3l1sDWuKw5bj6gH8mtYi8aVE_M7YXeScxDWvRuyF2RS0WLxXGvBdEQ",
+         "type": "internal_page",
+         "rank_absolute": 43,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29c8"
+        },
+        {
+         "rank": 47,
+         "url": "https://google.com/goto?url=CAESdgHEIkXX0UWtt_WsHKT7Z4PHn_vKunQwuqjDXmhsvw9ojGUwjR1fJ9buKsfR9YM4Cw0Qm8cfe011mS3DOXqX5ckUguPr4TAjdRQdcHxzirxFKQyxXm9i7fNSFII1GTeeeAbtaxogp3Atw97nVISw5NoBSWi6hyU&gsessionid=L6Du_NdzLeS_caVoDF_r4H4mJhj7EqJAbJPRwXAUVyIR2HdFYsvIzg",
+         "type": "internal_page",
+         "rank_absolute": 60,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29c9"
+        },
+        {
+         "rank": 55,
+         "url": "https://google.com/goto?url=CAESdgHEIkXXJoCiK9Huhe6tojl4T3it_V1vznON0QI_9EBa2u7YxUSDErcGF3TgL9EZuafm32G7rNDsw2U4ZmX4FfY_2S5UV7Qew1N-guYZIhIKx1x5JWLua6tBVjjViAv4VYcIo2vSyYI0wQWsbyqtXUnr3hyJTL0&gsessionid=a3G5Lpt3n6Y4ivNBqBkxwzN59vi8SRc7puaLTNyrR91irfuy0-leyA",
+         "type": "internal_page",
+         "rank_absolute": 70,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29ca"
+        },
+        {
+         "rank": 58,
+         "url": "https://google.com/goto?url=CAESdgHEIkXXPmfwXMHb1m3rmNo9zpgiDHOB8BXoK4uGx454zAMpFLt3SzSHVZVcpd4nzXx2uSIEnJp5UEg9Xxo16_Fh_GDFXxozFkKauxT_H86g0gCO2Km8RecD_EhZOfnetLdJcne7VY6MLEhaFr28Anm2ITRbdYQ&gsessionid=a3G5Lpt3n6Y4ivNBqBkxwzN59vi8SRc7puaLTNyrR91irfuy0-leyA",
+         "type": "internal_page",
+         "rank_absolute": 73,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29cb"
+        },
+        {
+         "rank": 67,
+         "url": "https://google.com/goto?url=CAESeQHEIkXXyaFAfuaRXHS_Qfui6JrkgX2i5-QDq-CMBQouvLyvyKtJjw-C8qOT6nUfZlh5o521dQIIcN2qKrfu9bF8hH-U2sD9y5ryQNqh0lY_PH0Z6pG5IZ07UZEAg4IQktNzCPa1WfzAcGXFJZG-lHAEcodLo9OShd8&gsessionid=rda-BNelanjYnhmSiCHtsBKUVya2rllAviKOk0LSg11GQ3KlOqcQkQ",
+         "type": "internal_page",
+         "rank_absolute": 83,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29cc"
+        },
+        {
+         "rank": 69,
+         "url": "https://google.com/goto?url=CAESdAHEIkXXt5-qGj6C2rfbCZUaGFIyHkLR9Koa0CEgMnHfOg1yv3xoGOGxw_n2bloiEl5To4T0kEeCK68LU5KVDuuwmUMHOdE3OrK0yrTX-Wg7MwCXpvjuceevNGcrAlwlyrufRA3QQhKT_mc7mzSY8x0yZbus&gsessionid=rda-BNelanjYnhmSiCHtsBKUVya2rllAviKOk0LSg11GQ3KlOqcQkQ",
+         "type": "internal_page",
+         "rank_absolute": 85,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29cd"
+        },
+        {
+         "rank": 75,
+         "url": "https://google.com/goto?url=CAESdAHEIkXXHZB0-6FRu0xg6rhU4jOkDbaauCPBvNSZ5EdHjN47eyLVtgN1WSy0aeVEMLg2Qq5C__2kyLRPm2QRwb9cebqqUrbYxvG7Njgcz6JUb9NKP5Bxjey3zLN1SeqJIF9yLegA6d0hKZRpFo-s-ueeczZE&gsessionid=J39C8ogS4h4-TPtNEFKVz0NQ9Ux2mau8iGO0kV7BQonOX1MVTm6Rzw",
+         "type": "internal_page",
+         "rank_absolute": 92,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29ce"
+        },
+        {
+         "rank": 77,
+         "url": "https://google.com/goto?url=CAESeAHEIkXXGcEPLzKBG3-7OCh829kiSPsM_2IZd9EX-7KTIv5PwvimH-IR2I5wWBZGghTU-GGhz9xlS1rktwiZPW7HroeKloWMpeg9LGni3A8Va6gUgAgK8rfYu58ltQYVPIAZNceau0iFWqDUBJBQ9AxGqPnnM2-ZOQ&gsessionid=J39C8ogS4h4-TPtNEFKVz0NQ9Ux2mau8iGO0kV7BQonOX1MVTm6Rzw",
+         "type": "internal_page",
+         "rank_absolute": 94,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29cf"
+        },
+        {
+         "rank": 78,
+         "url": "https://google.com/goto?url=CAEScgHEIkXXNzbJBG1piMhEvgq2VfEc41jekri6uKost9T2hyyOCG6-zPAo5cPgxMovz8C9pxTL2GFybVDApLprlJ_GdsUPK2GSgbMjCvwSE8SMjhWHDz4a7I52g1j1_MyxTpupGpi_JgGE04qhyWHGeI1ySQ&gsessionid=J39C8ogS4h4-TPtNEFKVz0NQ9Ux2mau8iGO0kV7BQonOX1MVTm6Rzw",
+         "type": "internal_page",
+         "rank_absolute": 95,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29d0"
+        },
+        {
+         "rank": 79,
+         "url": "https://google.com/goto?url=CAEScwHEIkXXuOkW_0RKW_RFr0gZqv6rs1cYra_McLcF6F3cK-Zw_y5qM1aotnh1uM1uA96r356135Ytii8AQtyloplnAjXrw1Dwy_1cprw4ExEoCjJOZeHWzWCSRjP2-lFuywm3DlFolZhPjF6TnV6UHDTSiuE&gsessionid=J39C8ogS4h4-TPtNEFKVz0NQ9Ux2mau8iGO0kV7BQonOX1MVTm6Rzw",
+         "type": "internal_page",
+         "rank_absolute": 96,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29d1"
+        },
+        {
+         "rank": 80,
+         "url": "https://google.com/goto?url=CAEScAHEIkXX6P_eq1XvR4wzOqKmg9TJhht0QAgnTq9G3fKo2Pqehqa9hOkcyN3Jl67OJdDyJWC9xVQlLrO8bo_mmwMsx79NRqgOpJtRR8VOafRMrL0Ld9aaLHW-EMdoCqNDxHljortvbP5VbdT4x1To3Rs&gsessionid=J39C8ogS4h4-TPtNEFKVz0NQ9Ux2mau8iGO0kV7BQonOX1MVTm6Rzw",
+         "type": "internal_page",
+         "rank_absolute": 97,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29d2"
+        },
+        {
+         "rank": 81,
+         "url": "https://google.com/goto?url=CAESdAHEIkXXBCxi1KAu_qLsW-gZmE80pHvPg8LPhC6-XNZQE3Oxbj5spzwIdrDlAen5TMHNf_T2gwwX1Hdxh4w3ybbhQtktv0NEh3YU-oZPtN2m23qSFLcPco5SXxz8XnrK_KVf9aYv9emMQrfWpy6HX--yP3Zn&gsessionid=J39C8ogS4h4-TPtNEFKVz0NQ9Ux2mau8iGO0kV7BQonOX1MVTm6Rzw",
+         "type": "internal_page",
+         "rank_absolute": 98,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29d3"
+        },
+        {
+         "rank": 83,
+         "url": "https://google.com/goto?url=CAESbwHEIkXXnV9g_j_Pdsi2Df5j779y-kv6g8DtNnJu4NYLso8R_m7Kuk0TgHbECiEJlx3NwcA742xN0LpuDbAsqXtAz9QS3hkMN2RD4S9lGKM1t1q6ZZxDWsNW03Ocxgbw1KRH_uAgfhrxRyfkvGYaow&gsessionid=J39C8ogS4h4-TPtNEFKVz0NQ9Ux2mau8iGO0kV7BQonOX1MVTm6Rzw",
+         "type": "internal_page",
+         "rank_absolute": 100,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb",
+         "_id": "6b126403ff5b70bf5d7e29d4"
+        }
+       ],
+       "desktop_scan": {
+        "status": "success",
+        "serp_outcome": "complete",
+        "provider_code": 20000,
+        "requested_depth": 100,
+        "returned_results": 83,
+        "deepest_organic_rank": 83,
+        "depth_reached": 83,
+        "coverage_complete": true,
+        "result_completeness": "full",
+        "pages_count": 9,
+        "last_attempt_at": "2026-12-04T06:56:00.488Z",
+        "last_successful_scan_at": "2026-12-04T06:56:00.488Z",
+        "error": null,
+        "retry_count": 0,
+        "current_rank": 27,
+        "previous_successful_rank": null,
+        "requested_at": "2026-12-04T06:55:32.968Z",
+        "awaiting_task_id": null,
+        "rank_stale": false,
+        "scan_params": {
+         "method": "live_regular",
+         "depth": 100,
+         "configured_depth": 100,
+         "location_mode": "code",
+         "step": 1,
+         "attempts": 1,
+         "cost": 0.018
+        }
+       },
+       "maps_scan": {
+        "status": "success",
+        "last_attempt_at": "2026-12-04T06:56:03.229Z",
+        "last_successful_scan_at": "2026-12-04T06:56:03.229Z",
+        "error": null,
+        "retry_count": 0,
+        "current_rank": 1,
+        "previous_successful_rank": null,
+        "rank_stale": false,
+        "match_level": "branch",
+        "match_confidence": 90
+       },
+       "mobile": {
+        "current_rank": 52,
+        "best_rank": 52,
+        "benchmark_rank": 52,
+        "prev_scan_rank": null,
+        "prev_week_rank": null,
+        "prev_month_rank": null,
+        "history_derived_at": "2026-12-04T06:56:03.230Z",
+        "ranking_urls": [
+         {
+          "rank": 52,
+          "url": "https://google.com/goto?url=CAESeQHEIkXXYIQ659O-dKMReg5KJ9lDlcrVzsSc6f-b0wtlyLM8E9LgSVZtiNyxRIlqwjRrK7KVFZHa10lK6k72BgaaOlluzZr3PpuIWZMhsDMAgB4S-39hcBT9jgp1Vce0HIggg9ORDTMwg6kjvlD6sIroOxOXfdBq5nA&gsessionid=J7y7ZFoOjzHeALEJ0s3LCeN0vO5LeuIOP0SQFq1Muiokfj4JUY3jtQ",
+          "type": "internal_page",
+          "rank_absolute": 72,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 63,
+          "url": "https://google.com/goto?url=CAESeQHEIkXX5Mr0BZzn2tLZYfKJM-U6BaKUtRoGXUYye_pSHsQD91rDUpBRAFPg2Rh3GtObl0sttZPCIw4toU3-AMhBZvrLTZi1p_cibXnjt9YDPlH8PHGK1pJVZOT0iCZTmJzjNqCJCwJQi3IUZjJ5FQlVN-SNMJo6RSI&gsessionid=e5UmMfwxxxkrbETai--UZIc0l2gi3rVt41aZWlohkOwbN8ZO8xY5bw",
+          "type": "internal_page",
+          "rank_absolute": 85,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 66,
+          "url": "https://google.com/goto?url=CAESawHEIkXXj2tnqwXWyfEB5aa5VSjvvK8UZhz31d6tt1yN98KcBTOjtp7fTy-mgROLCZ4p-q0X_fNKbXOilZVhUbI4E341BHYB627gbvSjo4cazsmz47Mn9Ff0y4lpKd9bdjB-0Bcd_7iAjc15&gsessionid=QIGjyOwOgLHxBFiWaLYclVZ6iIBUjMaO9NzS9ynoA8oQkitGmIXj3w",
+          "type": "internal_page",
+          "rank_absolute": 89,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 67,
+          "url": "https://google.com/goto?url=CAEScQHEIkXXWslCIvU_0uDxW4FM7xpPV9OCSSwk6F2fuAybISjIGIuC_VU2HzZb4AtH_hQJ5yse68tvAB0_4vVyvyQe3cJ8HULTo6xFAuV_1XujC3hWqaczdu3MAcQloasVYVo2ze9t7R4tZljTdGIRkmiH&gsessionid=QIGjyOwOgLHxBFiWaLYclVZ6iIBUjMaO9NzS9ynoA8oQkitGmIXj3w",
+          "type": "internal_page",
+          "rank_absolute": 91,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 70,
+          "url": "https://google.com/goto?url=CAEScAHEIkXXoWLBzqRrkj9gOhsWltPZCOAcNBLa_7o-ky2rww86uja63blPUxWBFNksJG9qFFJ02phsLxhUkDIPagYB0TuazrXZRtFUyglNWsvihxmTdY_oA4Bjn1IZrTvcDVF5OnCi8632cwXbw-GSW5w&gsessionid=QIGjyOwOgLHxBFiWaLYclVZ6iIBUjMaO9NzS9ynoA8oQkitGmIXj3w",
+          "type": "internal_page",
+          "rank_absolute": 94,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 72,
+          "url": "https://google.com/goto?url=CAEScwHEIkXX4_CiLYGvPkHIkC6kzibRozNtyjzd3ohpJCiNF7oNOwO8JLN78tGXNGCSlPvRK-hp7DwnlzoCRUzFdvYJZyBZpzbDn6zJC3_BwOuGhFvtiMfESr_xTDqOTS11-v8nGNSKoI6gswqwtBbRGD1kPEE&gsessionid=QIGjyOwOgLHxBFiWaLYclVZ6iIBUjMaO9NzS9ynoA8oQkitGmIXj3w",
+          "type": "internal_page",
+          "rank_absolute": 96,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 76,
+          "url": "https://google.com/goto?url=CAESdAHEIkXXWjUzZIoZcTZWIUyPhrbcXQbgTI6tDi6huW2JvG9kcypOG9vuE7_9MOcrukrzjhKKOy2jaqcsulG0CZvTvoPcpWky-bBYoXE1Glq0GIqNAO3jWNVUHvsdjyTPK9nwORVYvsrR-RiaXr6N0-Frq9DP&gsessionid=d3xYLses5XQr8c3TcyOTXkNEiQNqEc4na24Hpni_DMq71KKKK2HQtg",
+          "type": "internal_page",
+          "rank_absolute": 101,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 77,
+          "url": "https://google.com/goto?url=CAESeQHEIkXXdTsAOPYHzjvA9hjj_3xvRHh55KlaQ6CCmhzRmiNczaADCDWWgdbG8ZwaubLIO7BAis3gxd3taULzsfeNQ-KFh0Y_5LsK5kA1QoTeMvltZK_4VdbJ8P5-rq7e5UKhqYbF3ka1LcoTvxHE4JbuWiQwRdE8HxY&gsessionid=d3xYLses5XQr8c3TcyOTXkNEiQNqEc4na24Hpni_DMq71KKKK2HQtg",
+          "type": "internal_page",
+          "rank_absolute": 103,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 78,
+          "url": "https://google.com/goto?url=CAEScgHEIkXXhnzmYy6Ych48wpIP1hDQIenlPkGy5EsbZ6daLc1GAkB6PYF78XY_VCbWyWCXGx9-IbwJZeq_0fStxK2WsJ-yUzA-1QJifMFUSsiBwFocuEizqlq8YowpIUkYI1pS5y9gGEzqtpRNcP9JCcZ_tw&gsessionid=d3xYLses5XQr8c3TcyOTXkNEiQNqEc4na24Hpni_DMq71KKKK2HQtg",
+          "type": "internal_page",
+          "rank_absolute": 104,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 80,
+          "url": "https://google.com/goto?url=CAESdgHEIkXXoH7lFUlVhWTIXAdVQNSn1MtiKQQ5NgaKN0MRG0Q2ToMcMC3GTqNh47zaMELmHL_7MkhIJIokPpaCB-svzXMUeUedwF22zy7JycOf4Gm2obehUeQtqr6kHBuSMAFbHvvd1qppV8PdNaY__nt-AdYiPmA&gsessionid=d3xYLses5XQr8c3TcyOTXkNEiQNqEc4na24Hpni_DMq71KKKK2HQtg",
+          "type": "internal_page",
+          "rank_absolute": 106,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 82,
+          "url": "https://google.com/goto?url=CAESdgHEIkXXC3zQ_6Xs6i9XNpL3Ywr5O0kCNMwJIWuMyeZ0yFHtzjswvg8oo8QtaoBNy6H84tuJUKmLQWakIFIl0ooBLHUXE4iJvyoWTa728vA5IQemiCGjcpqpdHZKnfP0_TjHptBT8H-UIKhvJ17rsQsrJWGED0U&gsessionid=d3xYLses5XQr8c3TcyOTXkNEiQNqEc4na24Hpni_DMq71KKKK2HQtg",
+          "type": "internal_page",
+          "rank_absolute": 108,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 83,
+          "url": "https://google.com/goto?url=CAEScAHEIkXXqoqVQ2PFJxtECMbPfOcWaSPU7KJNGpdqgD20-WvqSrDHEn85mL-O67TMW6Jq5jio4iew7qge_hkHMTzxRq0U8-SFOkUX4-sq4tNrHy0989qYfZsBidqI50Ij-e2dus2HN1TDcwhslJ1lzYc&gsessionid=d3xYLses5XQr8c3TcyOTXkNEiQNqEc4na24Hpni_DMq71KKKK2HQtg",
+          "type": "internal_page",
+          "rank_absolute": 109,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 88,
+          "url": "https://google.com/goto?url=CAESdQHEIkXXS-_qXTURHMZFSFHKkxWtIddQ6onnguxM85EfyVzuBqlU3vnya9HUBKEgKH-6eveYD36xRj0YHsnxS1RQ9jY8PJzkw3Gml9GDJcNmWSOhthquPwoFSQk5-2A-5wNDnZ3-WA5ib7wNXH5OZO-yC1NAwg&gsessionid=OEk-o7k9NLzH4fyoK4QjUfGXCbs2fk01b7U1y9XS8E4cXXFbHa2q3w",
+          "type": "internal_page",
+          "rank_absolute": 116,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         },
+         {
+          "rank": 90,
+          "url": "https://google.com/goto?url=CAESeAHEIkXXICM2WpdloMx_SOYQTF9dFhhe5eHz_stsuyTWa_DZaR1aAduacUzO6EMshgx7-uU4O4P48fgycgMiVVwVLWJGiVPz9BbBDMtWPwllBVPmmgD0RkUZLOxbmRQCd7yyk4awDTheArzeYuT55AxUiW9DURG8GQ&gsessionid=OEk-o7k9NLzH4fyoK4QjUfGXCbs2fk01b7U1y9XS8E4cXXFbHa2q3w",
+          "type": "internal_page",
+          "rank_absolute": 118,
+          "host": "asgeyehospital.com",
+          "url_masked": true,
+          "match_basis": "breadcrumb"
+         }
+        ],
+        "tracked_depth": 94,
+        "scan_count": 1,
+        "last_scanned_at": "2026-12-04T06:56:03.168Z",
+        "last_scan_status": "ok",
+        "last_scan_error": null,
+        "scan": {
+         "status": "success",
+         "serp_outcome": "complete",
+         "provider_code": 20000,
+         "requested_depth": 100,
+         "returned_results": 94,
+         "deepest_organic_rank": 94,
+         "depth_reached": 94,
+         "coverage_complete": false,
+         "result_completeness": "short",
+         "pages_count": 10,
+         "last_attempt_at": "2026-12-04T06:56:03.168Z",
+         "last_successful_scan_at": "2026-12-04T06:56:03.168Z",
+         "error": null,
+         "retry_count": 0,
+         "current_rank": 52,
+         "previous_successful_rank": null,
+         "requested_at": "2026-12-04T06:55:32.969Z",
+         "awaiting_task_id": null,
+         "rank_stale": false,
+         "scan_params": {
+          "method": "live_regular",
+          "depth": 100,
+          "configured_depth": 100,
+          "location_mode": "code",
+          "step": 1,
+          "attempts": 1,
+          "cost": 0.02
+         }
+        },
+        "status": "ranked"
+       },
+       "_id": "6b126403ff5b70bf5d7e29c5",
+       "last_scan_rank": null,
+       "status": "ranked"
+      },
+      {
+       "keyword": "blinking of right eye jodhpur",
+       "current_rank": 1,
+       "best_rank": 1,
+       "benchmark_rank": 1,
+       "prev_scan_rank": null,
+       "prev_week_rank": null,
+       "prev_month_rank": null,
+       "maps_rank": 2,
+       "maps_listing": {
+        "title": "ASG Eye Hospital | Pal Link Road, Jodhpur",
+        "rating": 4.7,
+        "reviews": 5124,
+        "address": "1, Pal Link Rd, Kamla Nehru Nagar, Shyam Nagar, Jodhpur, Rajasthan 342008"
+       },
+       "rank": 1,
+       "history_derived_at": "2026-12-04T08:36:33.175Z",
+       "scan_count": 3,
+       "last_scan_source": "manual_rescan",
+       "last_rescanned_at": "2026-12-04T08:54:47.700Z",
+       "last_scan_status": "ok",
+       "last_scan_error": null,
+       "ranking_urls": [
+        {
+         "rank": 1,
+         "url": "https://google.com/goto?url=CAESoAEBxCJF1789VlLMq3BCVUgNHdfWKdB-4m0A5RqP0DI6ykOKz1NlKoGpcfyFJTsvn1TA-KdCGovNVN1gO2teU9zFChzgpEIKah8wYWzE0ryPO3GKIhwprsFVbK7Qq7SX7RRiTlXf0a0aSO8GkruSry_kt-bQVnc9FZLHWScz13rUon1WUHQ8Gacg81g-Zr8KtPjaDvihvXWHcn0NpXnJC5Hf&gsessionid=8W45qIttz408C9zOwt9X3zNp7M5U7xnD_VwCwjbFUAkBYD4oNKLr5Q",
+         "type": "internal_page",
+         "rank_absolute": 2,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb"
+        },
+        {
+         "rank": 28,
+         "url": "https://google.com/goto?url=CAESgQEBxCJF18iwPoTxoaiQYoEOyRWYRlY5COpIGkVowq4_P5EaMwW-jHY3C2rWcmYG5t3TtAFd9wLX6gynkJZt1YBol2a3LPQ-XXowU41jUdz2MwYS1R8JIo5kdnzwMzQuCFLTxBQFNe1BBcd-OQjVq29F1nJWW3SzASBHN3c-epmQcqk&gsessionid=DTX7EsV8wVxubAQ2MvHdO1AV10rTbGC8TRi5HwsYrSAkPbjs-qVBhQ",
+         "type": "internal_page",
+         "rank_absolute": 36,
+         "host": "asgeyehospital.com",
+         "url_masked": true,
+         "match_basis": "breadcrumb"
+        }
+       ],
+       "desktop_scan": {
+        "status": "success",
+        "last_attempt_at": "2026-12-04T08:54:47.700Z",
+        "last_successful_scan_at": "2026-12-04T08:54:47.700Z",
+        "error": null,
+        "retry_count": 0,
+        "current_rank": 1,
+        "previous_successful_rank": null,
+        "rank_stale": false,
+        "serp_outcome": "complete",
+        "provider_code": 20000,
+        "requested_depth": 50,
+        "returned_results": 44,
+        "deepest_organic_rank": 44,
+        "depth_reached": 44,
+        "coverage_complete": false,
+        "result_completeness": "short",
+        "pages_count": 5,
+        "scan_params": {
+         "method": "live_regular",
+         "depth": 50,
+         "configured_depth": 50,
+         "location_mode": "code",
+         "step": 1,
+         "attempts": 1,
+         "cost": 0.01
+        },
+        "requested_at": null,
+        "awaiting_task_id": null
+       },
+       "maps_scan": {
+        "status": "success",
+        "last_attempt_at": "2026-12-04T08:54:55.321Z",
+        "last_successful_scan_at": "2026-12-04T08:54:55.321Z",
+        "error": null,
+        "retry_count": 0,
+        "current_rank": 2,
+        "previous_successful_rank": 2,
+        "rank_stale": false,
+        "match_level": "branch",
+        "match_confidence": 90
+       },
+       "_id": "6b127b910b9fd14d439132f0",
+       "last_scan_rank": null,
+       "status": "ranked",
+       "mobile": {
+        "status": "not_collected"
+       }
+      }
+     ],
+     "language": "en",
+     "last_scan_source": "manual_rescan",
+     "last_scanned_at": "2026-12-04T08:54:55.321Z",
+     "location": "11, Pal Link Rd, Shyam Nagar, Jodhpur, Jodhpur-South (M Corp.), Rajasthan 342008, India",
+     "location_code": 9040178,
+     "scan_count": 21,
+     "seo_scope": "local",
+     "user_id": "6aa23180a678e905c306ce2f",
+     "usage": {
+      "used": 3,
+      "limit": 30,
+      "remaining": 27
+     }
+    }
+   ]
+  }
+ },
+ "aio": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "Success",
+   "data": {
+    "latest": null,
+    "active": null,
+    "overview": null
+   }
+  }
+ },
+ "gscStatus": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "Success",
+   "data": {
+    "connected": false,
+    "service_enabled": false,
+    "last_sync_at": null,
+    "message": "Google account not connected"
+   }
+  }
+ },
+ "aiso": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "project_id": "6aead30617ce00c7ebf6c954",
+    "job_id": "6aead45a17ce00c7ebf6cfb8",
+    "pages_scored": 6,
+    "computed_at": "2026-11-04T06:44:47.454Z",
+    "aiso_score": 60,
+    "hero": {
+     "aiso": 60,
+     "crawlability": 0,
+     "citability": 89,
+     "authority": 69,
+     "coverage": 83
+    },
+    "bots": {
+     "gptbot": "fail",
+     "claudebot": "fail",
+     "perplexitybot": "fail",
+     "google_extended": "fail",
+     "bingbot": "fail",
+     "llms_txt": "fail"
+    },
+    "cards": {
+     "crawlability": {
+      "score": 0,
+      "rule_count": 6,
+      "pages_scored": 6,
+      "checks_executed": 36,
+      "total_passed": 0,
+      "total_failed": 36
+     },
+     "citability": {
+      "score": 89,
+      "rule_count": 3,
+      "pages_scored": 6,
+      "checks_executed": 18,
+      "total_passed": 16,
+      "total_failed": 2
+     },
+     "authority": {
+      "score": 69,
+      "rule_count": 2,
+      "pages_scored": 6,
+      "checks_executed": 16,
+      "total_passed": 11,
+      "total_failed": 5
+     },
+     "coverage": {
+      "score": 83,
+      "rule_count": 9,
+      "pages_scored": 6,
+      "checks_executed": 59,
+      "total_passed": 49,
+      "total_failed": 10
+     }
+    },
+    "issue_distribution": {
+     "total": 23,
+     "critical": 4,
+     "high": 2,
+     "medium": 17,
+     "low": 0
+    }
+   }
+  }
+ },
+ "aeo": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "project_id": "6aead30617ce00c7ebf6c954",
+    "job_id": "6aead45a17ce00c7ebf6cfb8",
+    "pages_scored": 6,
+    "computed_at": "2026-11-04T06:44:47.454Z",
+    "aeo_score": 28,
+    "cards": {
+     "answer_readiness": {
+      "score": 33,
+      "rule_count": 2,
+      "pages_scored": 6,
+      "total_failed": 10,
+      "status": "CRITICAL"
+     },
+     "question_coverage": {
+      "score": 55,
+      "rule_count": 1,
+      "pages_scored": 6,
+      "total_failed": 5,
+      "status": "NEEDS WORK"
+     },
+     "faq_coverage": {
+      "score": 0,
+      "rule_count": 0,
+      "pages_scored": 6,
+      "total_failed": 3,
+      "status": "CRITICAL"
+     },
+     "snippet_score": {
+      "score": 50,
+      "rule_count": 2,
+      "pages_scored": 6,
+      "total_failed": 8,
+      "status": "NEEDS WORK"
+     },
+     "voice_search": {
+      "score": 0,
+      "rule_count": 0,
+      "pages_scored": 6,
+      "total_failed": 5,
+      "status": "CRITICAL"
+     }
+    },
+    "signals": {
+     "question_h2": {
+      "rule_id": "AEO-047",
+      "pages_failing": 5,
+      "applicable_pages": 5,
+      "score": 0,
+      "status": "fail"
+     },
+     "faq_schema": {
+      "rule_id": "AEO-048",
+      "pages_failing": 3,
+      "applicable_pages": 3,
+      "score": 0,
+      "status": "fail"
+     },
+     "howto_schema": {
+      "rule_id": "AEO-049",
+      "pages_failing": 0,
+      "applicable_pages": 6,
+      "score": 100,
+      "status": "pass"
+     },
+     "speakable_schema": {
+      "rule_id": "AEO-055",
+      "pages_failing": 5,
+      "applicable_pages": 5,
+      "score": 0,
+      "status": "fail"
+     }
+    },
+    "structure": {
+     "question_coverage": {
+      "total_h2_sum": 165,
+      "question_h2_sum": 6,
+      "ratio_display": "1:28"
+     },
+     "faq_intelligence": {
+      "schema_qa_total": 0,
+      "visible_qa_total": 1,
+      "matched_qa_total": 0,
+      "schema_match_pct": 0,
+      "pages_with_faq_schema": 0
+     },
+     "snippet_readiness": {
+      "lists_total": 74,
+      "tables_total": 0,
+      "authority_links_total": 0
+     },
+     "voice_readiness": {
+      "pages_speakable": 0,
+      "speakable_coverage_pct": 0,
+      "speakable_active": false,
+      "conversational_label": "LOW"
+     }
+    },
+    "issue_distribution": {
+     "total": 31,
+     "critical": 5,
+     "high": 13,
+     "medium": 8,
+     "low": 5
+    },
+    "faq_opportunities": [],
+    "pages": [
+     {
+      "url": "https://www.asgeyehospital.com/"
+     },
+     {
+      "url": "https://www.asgeyehospital.com/about-us"
+     },
+     {
+      "url": "https://www.asgeyehospital.com/blog"
+     },
+     {
+      "url": "https://www.asgeyehospital.com/career-new"
+     },
+     {
+      "url": "https://www.asgeyehospital.com/careers"
+     },
+     {
+      "url": "https://www.asgeyehospital.com/contact-us"
+     }
+    ],
+    "pages_total": 6
+   }
+  }
+ },
+ "geo": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "project_id": "6aead30617ce00c7ebf6c954",
+    "job_id": "6aead45a17ce00c7ebf6cfb8",
+    "pages_scored": 6,
+    "computed_at": "2026-11-04T06:44:47.454Z",
+    "geo_score": 13,
+    "score_trend": null,
+    "hero": {
+     "geo_score": 13,
+     "cards": {
+      "entity_authority": {
+       "score": 0,
+       "trend": "stable",
+       "trend_dir": "stable"
+      },
+      "knowledge_graph_score": {
+       "score": 0,
+       "trend": "stable",
+       "trend_dir": "stable"
+      },
+      "brand_corroboration": {
+       "score": 0,
+       "trend": "stable",
+       "trend_dir": "stable"
+      }
+     }
+    },
+    "validation": [
+     {
+      "id": "lb_schema",
+      "label": "LocalBusiness Schema",
+      "status": "fail",
+      "description": "Missing on 3 of 3 applicable pages",
+      "pages_failing": 3,
+      "passed_pages": 0,
+      "applicable_pages": 3,
+      "score": 0
+     },
+     {
+      "id": "geocoords",
+      "label": "Geo Coordinates",
+      "status": "fail",
+      "description": "Missing on 3 of 3 applicable pages",
+      "pages_failing": 3,
+      "passed_pages": 0,
+      "applicable_pages": 3,
+      "score": 0
+     },
+     {
+      "id": "hours",
+      "label": "Opening Hours",
+      "status": "fail",
+      "description": "Missing on 3 of 3 applicable pages",
+      "pages_failing": 3,
+      "passed_pages": 0,
+      "applicable_pages": 3,
+      "score": 0
+     },
+     {
+      "id": "nap",
+      "label": "NAP Consistency",
+      "status": "fail",
+      "description": "Missing on 3 of 3 applicable pages",
+      "pages_failing": 3,
+      "passed_pages": 0,
+      "applicable_pages": 3,
+      "score": 0
+     },
+     {
+      "id": "same_as",
+      "label": "SameAs Links",
+      "status": "fail",
+      "description": "Missing on 3 of 3 applicable pages",
+      "pages_failing": 3,
+      "passed_pages": 0,
+      "applicable_pages": 3,
+      "score": 0
+     }
+    ],
+    "knowledge_graph_cards": [
+     {
+      "id": "entity_authority",
+      "label": "Entity Authority Score",
+      "subtitle": "Global recognition ranking",
+      "accent": "brand",
+      "score": 0,
+      "passed": 0,
+      "failed": 9
+     },
+     {
+      "id": "knowledge_graph_score",
+      "label": "Knowledge Graph Score",
+      "subtitle": "Connectivity & relations",
+      "accent": "secondary",
+      "score": 0,
+      "passed": 0,
+      "failed": 6
+     },
+     {
+      "id": "brand_corroboration",
+      "label": "Brand Corroboration",
+      "subtitle": "Third-party validation",
+      "accent": "cyan",
+      "score": 0,
+      "passed": 0,
+      "failed": 15
+     }
+    ],
+    "issue_distribution": {
+     "total": 28,
+     "critical": 3,
+     "high": 12,
+     "medium": 7,
+     "low": 6
+    },
+    "entity_trust_score": "C",
+    "validated_entities": 0,
+    "missing_links": 3,
+    "schema_coverage": [
+     {
+      "applicable_pages": 2,
+      "pages_with_schema": 0,
+      "schema_type": "LocalBusiness",
+      "pages_missing_schema": 2,
+      "coverage_percent": 0,
+      "affected_urls": [
+       "https://www.asgeyehospital.com/",
+       "https://www.asgeyehospital.com/contact-us"
+      ]
+     },
+     {
+      "applicable_pages": 1,
+      "pages_with_schema": 0,
+      "schema_type": "Article",
+      "pages_missing_schema": 1,
+      "coverage_percent": 0,
+      "affected_urls": [
+       "https://www.asgeyehospital.com/blog"
+      ]
+     },
+     {
+      "applicable_pages": 1,
+      "pages_with_schema": 1,
+      "schema_type": "Organization",
+      "pages_missing_schema": 0,
+      "coverage_percent": 100,
+      "affected_urls": []
+     }
+    ]
+   }
+  }
+ },
+ "gscTrends": {
+  "status": 400,
+  "body": {
+   "success": false,
+   "message": "Search Console not connected for this project"
+  }
+ },
+ "gaStatus": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "Success",
+   "data": {
+    "connected": false,
+    "serviceEnabled": false,
+    "lastSyncAt": null,
+    "message": "Google account not connected"
+   }
+  }
+ },
+ "gaTrends": {
+  "status": 400,
+  "body": {
+   "success": false,
+   "message": "Analytics not connected for this project. Please connect Google and select a property first."
+  }
+ },
+ "gbpRating": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "Success",
+   "data": {
+    "available": false,
+    "status": "unknown",
+    "reason": "Not yet synced.",
+    "averageRating": null,
+    "totalReviewCount": null
+   }
+  }
+ },
+ "gbpTrends": {
+  "status": 400,
+  "body": {
+   "success": false,
+   "message": "Business Profile not connected for this project"
+  }
+ },
+ "gbpStatus": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "Success",
+   "data": {
+    "connected": false,
+    "serviceEnabled": false,
+    "connectionStatus": "not_connected",
+    "lastSyncAt": null,
+    "message": "Google account not connected"
+   }
+  }
+ },
+ "wordpress": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "WordPress connection status retrieved",
+   "data": {
+    "connected": false,
+    "status": "not_connected"
+   }
+  }
+ },
+ "wix": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "message": "Wix connection status retrieved",
+   "data": {
+    "connected": false,
+    "status": "not_connected"
+   }
+  }
+ },
+ "compSettings": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "tracked": [],
+    "excluded": [],
+    "limits": {
+     "tracked": 10,
+     "excluded": 1000
+    }
+   }
+  }
+ },
+ "rankOverview": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "rank-overview",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-12T05:30:25.256Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-13T05:30:25.256Z",
+    "refreshThrottled": false,
+    "ttlSeconds": 86400,
+    "result": {
+     "organic": {
+      "etv": 81233.41230638797,
+      "count": 3551,
+      "estimated_paid_traffic_cost": 19151.796377747054,
+      "pos_1": 140,
+      "pos_2_3": 267,
+      "pos_4_10": 867,
+      "pos_11_20": 856,
+      "pos_21_30": 434,
+      "pos_31_40": 317,
+      "pos_41_50": 272,
+      "pos_51_60": 167,
+      "pos_61_70": 73,
+      "pos_71_80": 60,
+      "pos_81_90": 65,
+      "pos_91_100": 33,
+      "is_new": 2370,
+      "is_up": 537,
+      "is_down": 515,
+      "is_lost": 1850
+     },
+     "paid": {
+      "etv": 0,
+      "count": 0,
+      "estimated_paid_traffic_cost": 0
+     }
+    }
+   }
+  }
+ },
+ "backlinks": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "backlinks",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-12T05:30:25.658Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-13T05:30:25.658Z",
+    "refreshThrottled": false,
+    "ttlSeconds": 86400,
+    "query": {
+     "status": "live",
+     "dofollow": false
+    },
+    "result": {
+     "rank": 355,
+     "backlinks": 15731,
+     "backlinks_spam_score": 6,
+     "broken_backlinks": 2058,
+     "broken_pages": 2520,
+     "referring_domains": 1271,
+     "referring_domains_nofollow": 464,
+     "referring_main_domains": 1189,
+     "referring_main_domains_nofollow": 436,
+     "referring_pages": 10911,
+     "referring_pages_nofollow": 5084,
+     "referring_ips": 1168,
+     "referring_subnets": 785,
+     "crawled_pages": 6771,
+     "internal_links_count": 240926,
+     "external_links_count": 13107,
+     "first_seen": "2019-03-19 06:16:01 +00:00",
+     "lost_date": null,
+     "info": {
+      "cms": "wordpress",
+      "server": "nginx",
+      "ip_address": "13.205.194.193",
+      "country": "IN",
+      "platform_type": [
+       "cms",
+       "blogs",
+       "organization"
+      ],
+      "target_spam_score": 5
+     }
+    }
+   }
+  }
+ },
+ "history": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "history",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-12T05:30:25.485Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-19T05:30:25.485Z",
+    "refreshThrottled": false,
+    "ttlSeconds": 604800,
+    "range": {
+     "date_from": "2025-11-01",
+     "date_to": "2026-11-01",
+     "months": 12
+    },
+    "result": {
+     "items": [
+      {
+       "year": 2026,
+       "month": 11,
+       "etv": 81233.41230638797,
+       "count": 3551,
+       "estimated_paid_traffic_cost": 19151.796377747054,
+       "pos_1": 140,
+       "pos_2_3": 267,
+       "pos_4_10": 867,
+       "pos_11_20": 856,
+       "pos_21_30": 434,
+       "pos_31_40": 317,
+       "pos_41_50": 272,
+       "pos_51_60": 167,
+       "pos_61_70": 73,
+       "pos_71_80": 60,
+       "pos_81_90": 65,
+       "pos_91_100": 33,
+       "is_new": 2370,
+       "is_up": 537,
+       "is_down": 515,
+       "is_lost": 1850,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 10,
+       "etv": 100942.3038060661,
+       "count": 4166,
+       "estimated_paid_traffic_cost": 25111.31966972493,
+       "pos_1": 163,
+       "pos_2_3": 316,
+       "pos_4_10": 1043,
+       "pos_11_20": 1031,
+       "pos_21_30": 491,
+       "pos_31_40": 371,
+       "pos_41_50": 314,
+       "pos_51_60": 193,
+       "pos_61_70": 84,
+       "pos_71_80": 60,
+       "pos_81_90": 65,
+       "pos_91_100": 35,
+       "is_new": 2806,
+       "is_up": 627,
+       "is_down": 574,
+       "is_lost": 2446,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 9,
+       "etv": 62200.05712748825,
+       "count": 3571,
+       "estimated_paid_traffic_cost": 13454.270836377777,
+       "pos_1": 145,
+       "pos_2_3": 260,
+       "pos_4_10": 948,
+       "pos_11_20": 964,
+       "pos_21_30": 472,
+       "pos_31_40": 337,
+       "pos_41_50": 247,
+       "pos_51_60": 131,
+       "pos_61_70": 45,
+       "pos_71_80": 14,
+       "pos_81_90": 5,
+       "pos_91_100": 3,
+       "is_new": 2406,
+       "is_up": 554,
+       "is_down": 458,
+       "is_lost": 2395,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 8,
+       "etv": 76203.98055072795,
+       "count": 3278,
+       "estimated_paid_traffic_cost": 20673.36127115647,
+       "pos_1": 121,
+       "pos_2_3": 227,
+       "pos_4_10": 912,
+       "pos_11_20": 806,
+       "pos_21_30": 416,
+       "pos_31_40": 290,
+       "pos_41_50": 235,
+       "pos_51_60": 141,
+       "pos_61_70": 71,
+       "pos_71_80": 30,
+       "pos_81_90": 20,
+       "pos_91_100": 9,
+       "is_new": 2207,
+       "is_up": 525,
+       "is_down": 425,
+       "is_lost": 3459,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 7,
+       "etv": 110566.78525516615,
+       "count": 3758,
+       "estimated_paid_traffic_cost": 30942.44513282327,
+       "pos_1": 118,
+       "pos_2_3": 248,
+       "pos_4_10": 897,
+       "pos_11_20": 704,
+       "pos_21_30": 512,
+       "pos_31_40": 354,
+       "pos_41_50": 327,
+       "pos_51_60": 219,
+       "pos_61_70": 142,
+       "pos_71_80": 99,
+       "pos_81_90": 93,
+       "pos_91_100": 45,
+       "is_new": 2406,
+       "is_up": 660,
+       "is_down": 566,
+       "is_lost": 6363,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 6,
+       "etv": 151912.06428245804,
+       "count": 4089,
+       "estimated_paid_traffic_cost": 35446.430147689716,
+       "pos_1": 124,
+       "pos_2_3": 245,
+       "pos_4_10": 951,
+       "pos_11_20": 617,
+       "pos_21_30": 531,
+       "pos_31_40": 396,
+       "pos_41_50": 370,
+       "pos_51_60": 293,
+       "pos_61_70": 202,
+       "pos_71_80": 157,
+       "pos_81_90": 133,
+       "pos_91_100": 70,
+       "is_new": 2589,
+       "is_up": 747,
+       "is_down": 636,
+       "is_lost": 9431,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 5,
+       "etv": 166640.93471303774,
+       "count": 4725,
+       "estimated_paid_traffic_cost": 39759.47190198278,
+       "pos_1": 117,
+       "pos_2_3": 243,
+       "pos_4_10": 992,
+       "pos_11_20": 623,
+       "pos_21_30": 572,
+       "pos_31_40": 487,
+       "pos_41_50": 424,
+       "pos_51_60": 399,
+       "pos_61_70": 302,
+       "pos_71_80": 250,
+       "pos_81_90": 204,
+       "pos_91_100": 112,
+       "is_new": 3038,
+       "is_up": 895,
+       "is_down": 678,
+       "is_lost": 13375,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 4,
+       "etv": 146666.06856814498,
+       "count": 8649,
+       "estimated_paid_traffic_cost": 34161.79249068622,
+       "pos_1": 116,
+       "pos_2_3": 222,
+       "pos_4_10": 988,
+       "pos_11_20": 835,
+       "pos_21_30": 823,
+       "pos_31_40": 918,
+       "pos_41_50": 988,
+       "pos_51_60": 1022,
+       "pos_61_70": 940,
+       "pos_71_80": 833,
+       "pos_81_90": 645,
+       "pos_91_100": 319,
+       "is_new": 5236,
+       "is_up": 1853,
+       "is_down": 1396,
+       "is_lost": 12476,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 3,
+       "etv": 154828.21610800605,
+       "count": 14476,
+       "estimated_paid_traffic_cost": 37226.65280260538,
+       "pos_1": 115,
+       "pos_2_3": 262,
+       "pos_4_10": 1026,
+       "pos_11_20": 1089,
+       "pos_21_30": 1202,
+       "pos_31_40": 1513,
+       "pos_41_50": 1745,
+       "pos_51_60": 1873,
+       "pos_61_70": 1815,
+       "pos_71_80": 1680,
+       "pos_81_90": 1358,
+       "pos_91_100": 798,
+       "is_new": 7048,
+       "is_up": 4404,
+       "is_down": 2662,
+       "is_lost": 8189,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 2,
+       "etv": 185047.38789249078,
+       "count": 16589,
+       "estimated_paid_traffic_cost": 45487.29069358111,
+       "pos_1": 122,
+       "pos_2_3": 287,
+       "pos_4_10": 1089,
+       "pos_11_20": 1231,
+       "pos_21_30": 1351,
+       "pos_31_40": 1680,
+       "pos_41_50": 1920,
+       "pos_51_60": 2043,
+       "pos_61_70": 2078,
+       "pos_71_80": 2000,
+       "pos_81_90": 1706,
+       "pos_91_100": 1082,
+       "is_new": 7386,
+       "is_up": 5161,
+       "is_down": 3559,
+       "is_lost": 5426,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2026,
+       "month": 1,
+       "etv": 171928.41464162112,
+       "count": 16464,
+       "estimated_paid_traffic_cost": 41042.768649183825,
+       "pos_1": 118,
+       "pos_2_3": 288,
+       "pos_4_10": 1120,
+       "pos_11_20": 1221,
+       "pos_21_30": 1274,
+       "pos_31_40": 1630,
+       "pos_41_50": 1846,
+       "pos_51_60": 1947,
+       "pos_61_70": 2053,
+       "pos_71_80": 1962,
+       "pos_81_90": 1786,
+       "pos_91_100": 1219,
+       "is_new": 6770,
+       "is_up": 4615,
+       "is_down": 4530,
+       "is_lost": 4383,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2025,
+       "month": 12,
+       "etv": 139716.90910703412,
+       "count": 14997,
+       "estimated_paid_traffic_cost": 38007.660290342574,
+       "pos_1": 105,
+       "pos_2_3": 242,
+       "pos_4_10": 1026,
+       "pos_11_20": 1095,
+       "pos_21_30": 1098,
+       "pos_31_40": 1372,
+       "pos_41_50": 1612,
+       "pos_51_60": 1817,
+       "pos_61_70": 1921,
+       "pos_71_80": 1860,
+       "pos_81_90": 1662,
+       "pos_91_100": 1187,
+       "is_new": 5786,
+       "is_up": 3114,
+       "is_down": 5534,
+       "is_lost": 4687,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      },
+      {
+       "year": 2025,
+       "month": 11,
+       "etv": 147375.33519662704,
+       "count": 14394,
+       "estimated_paid_traffic_cost": 42545.10580479915,
+       "pos_1": 103,
+       "pos_2_3": 225,
+       "pos_4_10": 957,
+       "pos_11_20": 1031,
+       "pos_21_30": 1065,
+       "pos_31_40": 1405,
+       "pos_41_50": 1515,
+       "pos_51_60": 1835,
+       "pos_61_70": 1887,
+       "pos_71_80": 1741,
+       "pos_81_90": 1539,
+       "pos_91_100": 1091,
+       "is_new": 5344,
+       "is_up": 3007,
+       "is_down": 5449,
+       "is_lost": 5137,
+       "paid": {
+        "etv": 0,
+        "count": 0,
+        "estimated_paid_traffic_cost": 0
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "competitors": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "competitors",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-12T05:30:26.715Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-13T05:30:26.715Z",
+    "refreshThrottled": false,
+    "ttlSeconds": 86400,
+    "query": {
+     "limit": 50,
+     "offset": 0,
+     "order_by": "intersections,desc",
+     "exclude_top_domains": true,
+     "max_rank_group": 100,
+     "excluded_count": 0
+    },
+    "result": {
+     "totalCount": 17764,
+     "self": {
+      "domain": "asgeyehospital.com",
+      "intersections": 3551,
+      "avg_position": 22.786257392283865,
+      "total": {
+       "count": 3551,
+       "etv": 81233.41230638797,
+       "estimated_paid_traffic_cost": 19151.796377747054
+      },
+      "project_shared": {
+       "etv": 81233.41230638797,
+       "pos_1": 140,
+       "pos_2_3": 267,
+       "pos_4_10": 867
+      },
+      "competitor_shared": {
+       "etv": 81233.41230638797,
+       "pos_1": 140,
+       "pos_2_3": 267,
+       "pos_4_10": 867
+      }
+     },
+     "items": [
+      {
+       "domain": "dragarwal.com",
+       "intersections": 2040,
+       "avg_position": 12.864705882352942,
+       "total": {
+        "count": 8879,
+        "etv": 131567.90939467045,
+        "estimated_paid_traffic_cost": 42390.305793846994
+       },
+       "project_shared": {
+        "etv": 15296.283673650702,
+        "pos_1": 28,
+        "pos_2_3": 135,
+        "pos_4_10": 527
+       },
+       "competitor_shared": {
+        "etv": 28749.42220628739,
+        "pos_1": 194,
+        "pos_2_3": 280,
+        "pos_4_10": 753
+       }
+      },
+      {
+       "domain": "centreforsight.net",
+       "intersections": 1804,
+       "avg_position": 14.419623059866963,
+       "total": {
+        "count": 5487,
+        "etv": 82003.35666642591,
+        "estimated_paid_traffic_cost": 23357.744160196824
+       },
+       "project_shared": {
+        "etv": 10802.228291875304,
+        "pos_1": 13,
+        "pos_2_3": 109,
+        "pos_4_10": 467
+       },
+       "competitor_shared": {
+        "etv": 24882.131196753297,
+        "pos_1": 99,
+        "pos_2_3": 184,
+        "pos_4_10": 656
+       }
+      },
+      {
+       "domain": "practo.com",
+       "intersections": 1705,
+       "avg_position": 28.350733137829913,
+       "total": {
+        "count": 320523,
+        "etv": 6527168.394686077,
+        "estimated_paid_traffic_cost": 1458259.239066702
+       },
+       "project_shared": {
+        "etv": 60274.140490676335,
+        "pos_1": 93,
+        "pos_2_3": 179,
+        "pos_4_10": 529
+       },
+       "competitor_shared": {
+        "etv": 26318.557099076366,
+        "pos_1": 98,
+        "pos_2_3": 144,
+        "pos_4_10": 255
+       }
+      },
+      {
+       "domain": "aao.org",
+       "intersections": 1643,
+       "avg_position": 14.925136944613511,
+       "total": {
+        "count": 14734,
+        "etv": 185281.16464314447,
+        "estimated_paid_traffic_cost": 49700.0538735498
+       },
+       "project_shared": {
+        "etv": 5110.801662152342,
+        "pos_1": 10,
+        "pos_2_3": 70,
+        "pos_4_10": 375
+       },
+       "competitor_shared": {
+        "etv": 23883.122171197872,
+        "pos_1": 164,
+        "pos_2_3": 322,
+        "pos_4_10": 435
+       }
+      },
+      {
+       "domain": "clevelandclinic.org",
+       "intersections": 1642,
+       "avg_position": 8.552984165651644,
+       "total": {
+        "count": 329475,
+        "etv": 10130952.927038152,
+        "estimated_paid_traffic_cost": 2495936.174813489
+       },
+       "project_shared": {
+        "etv": 5212.550640953617,
+        "pos_1": 13,
+        "pos_2_3": 64,
+        "pos_4_10": 335
+       },
+       "competitor_shared": {
+        "etv": 66390.4052611927,
+        "pos_1": 595,
+        "pos_2_3": 365,
+        "pos_4_10": 274
+       }
+      },
+      {
+       "domain": "healthline.com",
+       "intersections": 1448,
+       "avg_position": 27.949585635359117,
+       "total": {
+        "count": 420027,
+        "etv": 3558860.3104670383,
+        "estimated_paid_traffic_cost": 494098.7582144347
+       },
+       "project_shared": {
+        "etv": 4636.314764115639,
+        "pos_1": 14,
+        "pos_2_3": 55,
+        "pos_4_10": 312
+       },
+       "competitor_shared": {
+        "etv": 4679.6308543517225,
+        "pos_1": 48,
+        "pos_2_3": 95,
+        "pos_4_10": 238
+       }
+      },
+      {
+       "domain": "allaboutvision.com",
+       "intersections": 1444,
+       "avg_position": 26.599030470914126,
+       "total": {
+        "count": 10313,
+        "etv": 54232.03125164807,
+        "estimated_paid_traffic_cost": 7734.53846406817
+       },
+       "project_shared": {
+        "etv": 6118.711579186405,
+        "pos_1": 31,
+        "pos_2_3": 65,
+        "pos_4_10": 286
+       },
+       "competitor_shared": {
+        "etv": 3917.838744416251,
+        "pos_1": 20,
+        "pos_2_3": 71,
+        "pos_4_10": 175
+       }
+      },
+      {
+       "domain": "webmd.com",
+       "intersections": 1382,
+       "avg_position": 27.62807525325615,
+       "total": {
+        "count": 314767,
+        "etv": 2493396.748014987,
+        "estimated_paid_traffic_cost": 738064.2430826656
+       },
+       "project_shared": {
+        "etv": 3643.2852734494663,
+        "pos_1": 7,
+        "pos_2_3": 55,
+        "pos_4_10": 285
+       },
+       "competitor_shared": {
+        "etv": 5164.99758673436,
+        "pos_1": 69,
+        "pos_2_3": 63,
+        "pos_4_10": 130
+       }
+      },
+      {
+       "domain": "nih.gov",
+       "intersections": 1276,
+       "avg_position": 13.559561128526646,
+       "total": {
+        "count": 643889,
+        "etv": 13261146.587311886,
+        "estimated_paid_traffic_cost": 2937017.2160109403
+       },
+       "project_shared": {
+        "etv": 3695.0654783286154,
+        "pos_1": 11,
+        "pos_2_3": 45,
+        "pos_4_10": 269
+       },
+       "competitor_shared": {
+        "etv": 19858.958817357547,
+        "pos_1": 67,
+        "pos_2_3": 321,
+        "pos_4_10": 415
+       }
+      },
+      {
+       "domain": "medicalnewstoday.com",
+       "intersections": 1237,
+       "avg_position": 27.95877122069523,
+       "total": {
+        "count": 292771,
+        "etv": 1405294.617214187,
+        "estimated_paid_traffic_cost": 279107.7167966471
+       },
+       "project_shared": {
+        "etv": 2547.9038269492157,
+        "pos_1": 2,
+        "pos_2_3": 31,
+        "pos_4_10": 248
+       },
+       "competitor_shared": {
+        "etv": 3082.0730875055597,
+        "pos_1": 9,
+        "pos_2_3": 70,
+        "pos_4_10": 192
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "rdToxic": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "rd-toxic-count",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-12T05:30:25.954Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-19T05:30:25.954Z",
+    "refreshThrottled": false,
+    "ttlSeconds": 604800,
+    "result": {
+     "count": 235,
+     "spamAbove": 30
+    }
+   }
+  }
+ },
+ "tpCounts": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "tp-counts",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-12T05:30:26.844Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-19T05:30:26.844Z",
+    "refreshThrottled": false,
+    "ttlSeconds": 604800,
+    "result": {
+     "pages": 495,
+     "errors": 112,
+     "redirects": 346
+    }
+   }
+  }
+ },
+ "rdLast30": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "rd-last-30",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-12T05:30:26.367Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-19T05:30:26.367Z",
+    "refreshThrottled": false,
+    "ttlSeconds": 604800,
+    "result": {
+     "since": "2026-10-12",
+     "days": 30,
+     "new": 105,
+     "lost": 52
+    }
+   }
+  }
+ },
+ "rdBuckets": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "rd-rank-buckets",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-06T09:26:37.540Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-13T09:26:37.540Z",
+    "refreshThrottled": false,
+    "ttlSeconds": 604800,
+    "result": {
+     "buckets": [
+      {
+       "key": "0-99",
+       "min": 0,
+       "max": 99,
+       "count": 1090
+      },
+      {
+       "key": "100-199",
+       "min": 100,
+       "max": 199,
+       "count": 120
+      },
+      {
+       "key": "200-299",
+       "min": 200,
+       "max": 299,
+       "count": 3
+      },
+      {
+       "key": "300-499",
+       "min": 300,
+       "max": 499,
+       "count": 0
+      },
+      {
+       "key": "500+",
+       "min": 500,
+       "max": null,
+       "count": 0
+      }
+     ]
+    }
+   }
+  }
+ },
+ "anchors": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "anchor-profile",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": null,
+    "cached": false,
+    "stale": false,
+    "missing": false,
+    "expiresAt": null,
+    "peek": true,
+    "refreshThrottled": false,
+    "ttlSeconds": 604800,
+    "result": null
+   }
+  }
+ },
+ "fixFirst": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "tp-fix-first",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-12T05:30:27.679Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-19T05:30:27.679Z",
+    "refreshThrottled": false,
+    "ttlSeconds": 604800,
+    "result": {
+     "totalCount": 112,
+     "items": [
+      {
+       "url": "https://www.asgeyehospital.com/",
+       "status_code": 403,
+       "status_group": "blocked",
+       "broken_backlinks": 1156,
+       "backlinks": 1156,
+       "server": "CloudFront",
+       "fetch_time": "2026-10-09 17:19:05 +00:00"
+      },
+      {
+       "url": "https://asgeyehospital.com/patna/",
+       "status_code": 404,
+       "status_group": "error",
+       "broken_backlinks": 209,
+       "backlinks": 209,
+       "server": "nginx",
+       "fetch_time": "2026-08-04 04:32:58 +00:00"
+      },
+      {
+       "url": "https://www.asgeyehospital.com/specialities/cataract-surgery/lucknow/",
+       "status_code": 403,
+       "status_group": "blocked",
+       "broken_backlinks": 81,
+       "backlinks": 81,
+       "server": "CloudFront",
+       "fetch_time": "2026-11-04 23:44:59 +00:00"
+      },
+      {
+       "url": "https://www.asgeyehospital.com/specialities/lasik-surgery/patna/",
+       "status_code": 403,
+       "status_group": "blocked",
+       "broken_backlinks": 61,
+       "backlinks": 61,
+       "server": "CloudFront",
+       "fetch_time": "2026-09-25 10:35:48 +00:00"
+      },
+      {
+       "url": "https://www.asgeyehospital.com/specialities/lasik-surgery/kolkata/",
+       "status_code": 403,
+       "status_group": "blocked",
+       "broken_backlinks": 39,
+       "backlinks": 39,
+       "server": "CloudFront",
+       "fetch_time": "2026-09-25 10:35:57 +00:00"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "rankedKeywords": {
+  "status": 200,
+  "body": {
+   "success": true,
+   "data": {
+    "section": "ranked-keywords",
+    "target": "asgeyehospital.com",
+    "market": {
+     "location": "India",
+     "language": "English"
+    },
+    "fetchedAt": "2026-11-12T05:34:09.445Z",
+    "cached": true,
+    "stale": true,
+    "missing": false,
+    "expiresAt": "2026-11-13T05:34:09.445Z",
+    "source": "database",
+    "dataset": {
+     "source": "database",
+     "scanId": "6af54fd03583702c5a51153b",
+     "rows": 3000,
+     "totalCount": 3551,
+     "truncated": true
+    },
+    "refreshThrottled": false,
+    "ttlSeconds": 86400,
+    "query": {
+     "limit": 5,
+     "offset": 0,
+     "order_by": "ranked_serp_element.serp_item.etv,desc"
+    },
+    "result": {
+     "totalCount": 3000,
+     "metrics": {
+      "count": 3551,
+      "etv": 81233.41230638797,
+      "pos_1": 140,
+      "pos_2_3": 267,
+      "pos_4_10": 867,
+      "is_new": 2370,
+      "is_up": 537,
+      "is_down": 515
+     },
+     "items": [
+      {
+       "keyword": "asg hospital",
+       "search_volume": 74000,
+       "keyword_difficulty": 0,
+       "position": 1,
+       "position_absolute": 4,
+       "previous_position": null,
+       "rank_changes_known": true,
+       "etv": 26067.66796875,
+       "relative_url": "/",
+       "type": "organic",
+       "is_new": true,
+       "is_up": false,
+       "is_down": false,
+       "intent": "navigational",
+       "cpc": 0.20999999344348907,
+       "competition_level": "LOW",
+       "low_top_of_page_bid": 0.05000000074505806,
+       "high_top_of_page_bid": 0.33000001311302185,
+       "estimated_paid_traffic_cost": 5474.21044921875,
+       "url": "https://www.asgeyehospital.com/",
+       "title": "ASG Eye Hospital: Best Eye Hospital In India | Eye Disease ...",
+       "serp_features": [
+        "local_pack",
+        "organic",
+        "people_also_ask",
+        "related_searches",
+        "google_reviews",
+        "images"
+       ],
+       "check_url": "https://www.google.com/search?q=asg%20hospital&hl=en&gl=IN&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+       "referring_domains": 35,
+       "backlinks": 534,
+       "last_updated_time": "2026-09-12 21:43:14 +00:00"
+      },
+      {
+       "keyword": "asg eye hospital near me",
+       "search_volume": 12100,
+       "keyword_difficulty": 0,
+       "position": 1,
+       "position_absolute": 6,
+       "previous_position": null,
+       "rank_changes_known": true,
+       "etv": 3416.196533203125,
+       "relative_url": "/",
+       "type": "organic",
+       "is_new": true,
+       "is_up": false,
+       "is_down": false,
+       "intent": "navigational",
+       "cpc": 0.09000000357627869,
+       "competition_level": "LOW",
+       "low_top_of_page_bid": 0.11999999731779099,
+       "high_top_of_page_bid": 0.3499999940395355,
+       "estimated_paid_traffic_cost": 307.4576721191406,
+       "url": "https://www.asgeyehospital.com/",
+       "title": "ASG Eye Hospital: Best Eye Hospital In India | Eye Disease ...",
+       "serp_features": [
+        "ai_overview",
+        "local_pack",
+        "people_also_ask",
+        "organic",
+        "related_searches"
+       ],
+       "check_url": "https://www.google.com/search?q=asg%20eye%20hospital%20near%20me&hl=en&gl=IN&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+       "referring_domains": 35,
+       "backlinks": 534,
+       "last_updated_time": "2026-09-10 01:14:27 +00:00"
+      },
+      {
+       "keyword": "asg eye hospital varanasi",
+       "search_volume": 5400,
+       "keyword_difficulty": 0,
+       "position": 1,
+       "position_absolute": 1,
+       "previous_position": null,
+       "rank_changes_known": true,
+       "etv": 2989.79443359375,
+       "relative_url": "/hospital/mahmoorganj-varanasi/",
+       "type": "organic",
+       "is_new": true,
+       "is_up": false,
+       "is_down": false,
+       "intent": "navigational",
+       "cpc": 0.3199999928474426,
+       "competition_level": "LOW",
+       "low_top_of_page_bid": 0.05000000074505806,
+       "high_top_of_page_bid": 0.3199999928474426,
+       "estimated_paid_traffic_cost": 956.7341918945312,
+       "url": "https://asgeyehospital.com/hospital/mahmoorganj-varanasi/",
+       "title": "Best Eye Hospital in Mahmoorganj | Book Your ...",
+       "serp_features": [
+        "organic",
+        "people_also_ask",
+        "knowledge_graph",
+        "google_reviews"
+       ],
+       "check_url": "https://www.google.com/search?q=asg%20eye%20hospital%20varanasi&hl=en&gl=IN&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+       "referring_domains": 2,
+       "backlinks": 3,
+       "last_updated_time": "2026-09-10 23:34:06 +00:00"
+      },
+      {
+       "keyword": "asg eye hospital jaipur",
+       "search_volume": 5400,
+       "keyword_difficulty": 2,
+       "position": 1,
+       "position_absolute": 4,
+       "previous_position": 4,
+       "rank_changes_known": true,
+       "etv": 2092.33251953125,
+       "relative_url": "/hospital/city/jaipur/",
+       "type": "organic",
+       "is_new": false,
+       "is_up": false,
+       "is_down": false,
+       "intent": "navigational",
+       "cpc": 0.09000000357627869,
+       "competition_level": "LOW",
+       "low_top_of_page_bid": 0.019999999552965164,
+       "high_top_of_page_bid": 0.09000000357627869,
+       "estimated_paid_traffic_cost": 188.30992126464844,
+       "url": "https://asgeyehospital.com/hospital/city/jaipur/",
+       "title": "Best Eye Hospital Jaipur | LASIK & Cataract",
+       "serp_features": [
+        "local_pack",
+        "organic",
+        "people_also_ask"
+       ],
+       "check_url": "https://www.google.com/search?q=asg%20eye%20hospital%20jaipur&hl=en&gl=IN&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+       "referring_domains": 8,
+       "backlinks": 51,
+       "last_updated_time": "2026-09-10 23:35:01 +00:00"
+      },
+      {
+       "keyword": "ahmedabad eye hospitals",
+       "search_volume": 5400,
+       "keyword_difficulty": 22,
+       "position": 1,
+       "position_absolute": 4,
+       "previous_position": 4,
+       "rank_changes_known": true,
+       "etv": 2084.012451171875,
+       "relative_url": "/hospital/city/ahmedabad/",
+       "type": "organic",
+       "is_new": false,
+       "is_up": false,
+       "is_down": false,
+       "intent": "informational",
+       "cpc": 0.15000000596046448,
+       "competition_level": "LOW",
+       "low_top_of_page_bid": 0.019999999552965164,
+       "high_top_of_page_bid": 0.3199999928474426,
+       "estimated_paid_traffic_cost": 312.60186767578125,
+       "url": "https://asgeyehospital.com/hospital/city/ahmedabad/",
+       "title": "Eye Hospital in Ahmedabad | Eye Doctor & Eye Specialist",
+       "serp_features": [
+        "local_pack",
+        "organic",
+        "people_also_ask",
+        "related_searches"
+       ],
+       "check_url": "https://www.google.com/search?q=ahmedabad%20eye%20hospitals&hl=en&gl=IN&ie=UTF-8&uule=w+CAIQICIFSW5kaWE",
+       "referring_domains": 16,
+       "backlinks": 115,
+       "last_updated_time": "2026-09-10 12:06:28 +00:00"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

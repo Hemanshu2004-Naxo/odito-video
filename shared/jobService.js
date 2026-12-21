@@ -1,5 +1,6 @@
 require('dotenv').config();
 const axios = require('axios');
+const { workerAuthHeaders } = require('./workerAuth');
 
 /**
  * Shared Job Service
@@ -37,7 +38,8 @@ async function updateJobStatus(backendUrl, jobId, status, data = {}) {
     }, {
       timeout: 5000,
       headers: {
-        'Content-Type': 'application/json'
+        'Content-Type': 'application/json',
+        ...workerAuthHeaders()
       }
     });
 

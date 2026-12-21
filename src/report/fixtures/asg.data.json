@@ -1,0 +1,1519 @@
+{
+ "meta": {
+  "projectId": "6aead30617ce00c7ebf6c954",
+  "name": "ASG Eye Hospital",
+  "domain": "asgeyehospital.com",
+  "market": "IN · en",
+  "pronunciation": {
+   "name": "A S G Eye Hospital",
+   "domain": "A S G eye hospital dot com"
+  },
+  "readOn": "2026-12-09",
+  "isTestFixture": false
+ },
+ "connections": {
+  "searchConsole": "not_connected",
+  "analytics": "not_connected",
+  "businessProfile": "not_connected",
+  "cms": "none"
+ },
+ "metrics": {
+  "area.onPage": {
+   "key": "area.onPage",
+   "label": "On-Page",
+   "value": 71,
+   "displayText": "71",
+   "unit": "/100",
+   "date": "2026-11-04",
+   "source": "odito score",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/onpage"
+  },
+  "area.technical": {
+   "key": "area.technical",
+   "label": "Technical",
+   "value": 50,
+   "displayText": "50",
+   "unit": "/100",
+   "date": "2026-11-04",
+   "source": "odito score",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/technicalchecks"
+  },
+  "area.accessibility": {
+   "key": "area.accessibility",
+   "label": "Accessibility",
+   "value": null,
+   "displayText": "No data yet",
+   "unit": "/100",
+   "date": null,
+   "source": "odito score",
+   "isEstimate": false,
+   "status": "no_data",
+   "route": "/app/accessibility",
+   "reason": "the app has no Accessibility score"
+  },
+  "area.performance": {
+   "key": "area.performance",
+   "label": "Performance (mobile)",
+   "value": 17,
+   "displayText": "17",
+   "unit": "/100",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "area.keywordRanking": {
+   "key": "area.keywordRanking",
+   "label": "Keyword Ranking",
+   "value": 3,
+   "displayText": "3 tracked",
+   "date": "2026-12-04",
+   "source": "DataForSEO SERP",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/keywords"
+  },
+  "keywords.tracked": {
+   "key": "keywords.tracked",
+   "label": "Tracked keywords",
+   "value": 3,
+   "displayText": "3",
+   "date": "2026-12-04",
+   "source": "DataForSEO SERP",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/keywords"
+  },
+  "area.searchConsole": {
+   "key": "area.searchConsole",
+   "label": "Search Console",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Search Console",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/search-console",
+   "reason": "not connected"
+  },
+  "area.analytics": {
+   "key": "area.analytics",
+   "label": "Google Analytics",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Analytics",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/analytics",
+   "reason": "not connected"
+  },
+  "area.businessProfile": {
+   "key": "area.businessProfile",
+   "label": "Business Profile",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Business Profile",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/business-profile",
+   "reason": "not connected"
+  },
+  "area.aiVisibility": {
+   "key": "area.aiVisibility",
+   "label": "AI Visibility",
+   "value": 33.42,
+   "displayText": "33",
+   "unit": "/100",
+   "date": "2026-11-04",
+   "source": "odito score",
+   "isEstimate": false,
+   "status": "unreliable",
+   "route": "/app/dashboard",
+   "reason": "AISO crawler check disagrees with the robots.txt check (known empty-Disallow bug)"
+  },
+  "area.aeo": {
+   "key": "area.aeo",
+   "label": "AEO",
+   "value": 28,
+   "displayText": "28",
+   "unit": "/100",
+   "date": "2026-11-04",
+   "source": "odito score",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/aeo-hub"
+  },
+  "area.aiso": {
+   "key": "area.aiso",
+   "label": "AISO",
+   "value": 60,
+   "displayText": "60",
+   "unit": "/100",
+   "date": "2026-11-04",
+   "source": "odito score",
+   "isEstimate": false,
+   "status": "unreliable",
+   "route": "/app/aiso",
+   "reason": "AISO crawler check disagrees with the robots.txt check (known empty-Disallow bug)"
+  },
+  "area.geo": {
+   "key": "area.geo",
+   "label": "GEO",
+   "value": 13,
+   "displayText": "13",
+   "unit": "/100",
+   "date": "2026-11-04",
+   "source": "odito score",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/geo-hub"
+  },
+  "audit.pagesCrawled": {
+   "key": "audit.pagesCrawled",
+   "label": "Pages checked",
+   "value": 6,
+   "displayText": "6",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/onpage"
+  },
+  "audit.pagesDiscovered": {
+   "key": "audit.pagesDiscovered",
+   "label": "Pages found",
+   "value": 2104,
+   "displayText": "2,104",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/onpage"
+  },
+  "audit.onPageIssues": {
+   "key": "audit.onPageIssues",
+   "label": "On-Page issues",
+   "value": 39,
+   "displayText": "39",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/onpage"
+  },
+  "audit.onPageHigh": {
+   "key": "audit.onPageHigh",
+   "label": "High-priority issues",
+   "value": 27,
+   "displayText": "27",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/onpage"
+  },
+  "audit.onPageIssuesPerPage": {
+   "key": "audit.onPageIssuesPerPage",
+   "label": "Issues per page",
+   "value": 6.5,
+   "displayText": "6.5",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/onpage"
+  },
+  "audit.totalIssues": {
+   "key": "audit.totalIssues",
+   "label": "All issues",
+   "value": 117,
+   "displayText": "117",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/dashboard"
+  },
+  "audit.technicalPassed": {
+   "key": "audit.technicalPassed",
+   "label": "Technical checks passed",
+   "value": 50,
+   "displayText": "5 of 10",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/technicalchecks"
+  },
+  "audit.accessibilityTypes": {
+   "key": "audit.accessibilityTypes",
+   "label": "Accessibility issue types",
+   "value": 6,
+   "displayText": "6",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/accessibility"
+  },
+  "audit.accessibilityFindings": {
+   "key": "audit.accessibilityFindings",
+   "label": "Accessibility findings",
+   "value": 30,
+   "displayText": "30",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/accessibility"
+  },
+  "perf.mobileScore": {
+   "key": "perf.mobileScore",
+   "label": "Mobile speed score",
+   "value": 17,
+   "displayText": "17",
+   "unit": "/100",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.desktopScore": {
+   "key": "perf.desktopScore",
+   "label": "Desktop speed score",
+   "value": 44,
+   "displayText": "44",
+   "unit": "/100",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.lcpMobile": {
+   "key": "perf.lcpMobile",
+   "label": "Main content on a phone (lab)",
+   "value": 8.702,
+   "displayText": "8.7 s",
+   "unit": "s",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.lcpDesktop": {
+   "key": "perf.lcpDesktop",
+   "label": "Main content on desktop (lab)",
+   "value": 1.962018883941783,
+   "displayText": "2 s",
+   "unit": "s",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.fcpMobile": {
+   "key": "perf.fcpMobile",
+   "label": "First paint on a phone",
+   "value": 3.955,
+   "displayText": "4 s",
+   "unit": "s",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.tbtMobile": {
+   "key": "perf.tbtMobile",
+   "label": "Blocking time on a phone",
+   "value": 8900.500000000007,
+   "displayText": "8,901 ms",
+   "unit": "ms",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.clsMobile": {
+   "key": "perf.clsMobile",
+   "label": "Layout shift on a phone",
+   "value": 0.21187321124199626,
+   "displayText": "0.21",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.ttfbMobile": {
+   "key": "perf.ttfbMobile",
+   "label": "Server response",
+   "value": 0.274,
+   "displayText": "274 ms",
+   "unit": "s",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.lighthouseAccessibility": {
+   "key": "perf.lighthouseAccessibility",
+   "label": "Lighthouse accessibility",
+   "value": 89,
+   "displayText": "89",
+   "unit": "/100",
+   "date": "2026-11-12",
+   "source": "Lighthouse",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.fieldLcp": {
+   "key": "perf.fieldLcp",
+   "label": "Main content for real visitors",
+   "value": 2.571,
+   "displayText": "2.6 s",
+   "unit": "s",
+   "date": "2026-11-12",
+   "source": "Chrome UX Report",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.fieldInp": {
+   "key": "perf.fieldInp",
+   "label": "Response to taps for real visitors",
+   "value": 236,
+   "displayText": "236 ms",
+   "unit": "ms",
+   "date": "2026-11-12",
+   "source": "Chrome UX Report",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "perf.fieldCls": {
+   "key": "perf.fieldCls",
+   "label": "Layout shift for real visitors",
+   "value": 0.12,
+   "displayText": "0.12",
+   "date": "2026-11-12",
+   "source": "Chrome UX Report",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/pagespeed"
+  },
+  "traffic.organic": {
+   "key": "traffic.organic",
+   "label": "Visits from Google (est.)",
+   "value": 81233.41230638797,
+   "displayText": "81.2K",
+   "unit": "visits/month",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": true,
+   "status": "ok",
+   "route": "/app/domain-overview"
+  },
+  "traffic.value": {
+   "key": "traffic.value",
+   "label": "Traffic value (est.)",
+   "value": 19151.796377747054,
+   "displayText": "$19.2K",
+   "unit": "USD/month",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": true,
+   "status": "ok",
+   "route": "/app/domain-overview"
+  },
+  "keywords.total": {
+   "key": "keywords.total",
+   "label": "Ranking keywords",
+   "value": 3551,
+   "displayText": "3,551",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/organic-keywords"
+  },
+  "keywords.top10": {
+   "key": "keywords.top10",
+   "label": "Keywords on page one",
+   "value": 1274,
+   "displayText": "1,274",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/organic-keywords"
+  },
+  "keywords.top10Share": {
+   "key": "keywords.top10Share",
+   "label": "Share on page one",
+   "value": 35.87721768515911,
+   "displayText": "35.9%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/organic-keywords"
+  },
+  "traffic.peak": {
+   "key": "traffic.peak",
+   "label": "Peak visits (est.)",
+   "value": 185047.38789249078,
+   "displayText": "185K",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": true,
+   "status": "ok",
+   "route": "/app/traffic-history"
+  },
+  "traffic.changeFromPeak": {
+   "key": "traffic.changeFromPeak",
+   "label": "Visits vs 13-month peak",
+   "value": -56.10129208979533,
+   "displayText": "−56.1%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": true,
+   "status": "ok",
+   "route": "/app/traffic-history"
+  },
+  "traffic.changeFromPrevious": {
+   "key": "traffic.changeFromPrevious",
+   "label": "Visits vs last month",
+   "value": -19.52490755267836,
+   "displayText": "−19.5%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": true,
+   "status": "ok",
+   "route": "/app/traffic-history"
+  },
+  "keywords.changeFromPeak": {
+   "key": "keywords.changeFromPeak",
+   "label": "Keywords vs 13-month peak",
+   "value": -78.59424920127796,
+   "displayText": "−78.6%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/traffic-history"
+  },
+  "keywords.changeFromPrevious": {
+   "key": "keywords.changeFromPrevious",
+   "label": "Keywords vs last month",
+   "value": -14.762361977916466,
+   "displayText": "−14.8%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/traffic-history"
+  },
+  "keywords.top10ChangeFromPeak": {
+   "key": "keywords.top10ChangeFromPeak",
+   "label": "Page-one keywords vs the keyword peak",
+   "value": -14.953271028037383,
+   "displayText": "−15%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/traffic-history"
+  },
+  "competitor.keywordRatio": {
+   "key": "competitor.keywordRatio",
+   "label": "Their keywords vs yours",
+   "value": 2.500422416220783,
+   "displayText": "2.5×",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/competitors"
+  },
+  "competitor.trafficRatio": {
+   "key": "competitor.trafficRatio",
+   "label": "Their visits vs yours (est.)",
+   "value": 1.6196280035416453,
+   "displayText": "1.6×",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": true,
+   "status": "ok",
+   "route": "/app/competitors"
+  },
+  "competitor.sharedKeywords": {
+   "key": "competitor.sharedKeywords",
+   "label": "Keywords you share",
+   "value": 2040,
+   "displayText": "2,040",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/competitors"
+  },
+  "competitor.trafficGap": {
+   "key": "competitor.trafficGap",
+   "label": "Visit gap (est.)",
+   "value": 50334.497088282485,
+   "displayText": "50.3K",
+   "date": "2026-11-12",
+   "source": "DataForSEO Labs",
+   "isEstimate": true,
+   "status": "ok",
+   "route": "/app/competitors"
+  },
+  "backlinks.domainRank": {
+   "key": "backlinks.domainRank",
+   "label": "Domain rank",
+   "value": 355,
+   "displayText": "355",
+   "unit": "/1000",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/backlinks/overview"
+  },
+  "backlinks.total": {
+   "key": "backlinks.total",
+   "label": "Backlinks",
+   "value": 15731,
+   "displayText": "15.7K",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/backlinks/overview"
+  },
+  "backlinks.referringDomains": {
+   "key": "backlinks.referringDomains",
+   "label": "Linking sites",
+   "value": 1271,
+   "displayText": "1,271",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/referring-domains"
+  },
+  "backlinks.referringDomainsNet30": {
+   "key": "backlinks.referringDomainsNet30",
+   "label": "Linking sites, 30-day net",
+   "value": 4.169944925255704,
+   "displayText": "+4.2%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/referring-domains"
+  },
+  "backlinks.broken": {
+   "key": "backlinks.broken",
+   "label": "Backlinks to pages that really fail",
+   "value": 902,
+   "displayText": "902",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/backlinks/overview"
+  },
+  "backlinks.blockedToChecker": {
+   "key": "backlinks.blockedToChecker",
+   "label": "Backlinks the link checker could not open",
+   "value": 1156,
+   "displayText": "1,156",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/backlinks/top-pages"
+  },
+  "backlinks.brokenShare": {
+   "key": "backlinks.brokenShare",
+   "label": "Backlinks to pages that really fail",
+   "value": 5.733901214163118,
+   "displayText": "5.7%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/backlinks/overview"
+  },
+  "backlinks.spamScore": {
+   "key": "backlinks.spamScore",
+   "label": "Spam score",
+   "value": 6,
+   "displayText": "6",
+   "unit": "/100",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/backlinks/overview"
+  },
+  "backlinks.toxicShare": {
+   "key": "backlinks.toxicShare",
+   "label": "Spammy linking sites",
+   "value": 18.489378442171517,
+   "displayText": "18.5%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/referring-domains"
+  },
+  "backlinks.dofollowShare": {
+   "key": "backlinks.dofollowShare",
+   "label": "Linking sites that pass value",
+   "value": 63.49331235247836,
+   "displayText": "63.5%",
+   "unit": "%",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/backlinks/overview"
+  },
+  "backlinks.linkedErrorPages": {
+   "key": "backlinks.linkedErrorPages",
+   "label": "Linked pages that error",
+   "value": 112,
+   "displayText": "112",
+   "date": "2026-11-12",
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/backlinks/top-pages"
+  },
+  "anchors.outOfRange": {
+   "key": "anchors.outOfRange",
+   "label": "Anchor types out of range",
+   "value": null,
+   "displayText": "No data yet",
+   "date": null,
+   "source": "DataForSEO Backlinks",
+   "isEstimate": false,
+   "status": "no_data",
+   "route": "/app/backlinks/anchors",
+   "reason": "anchor profile never collected"
+  },
+  "ai.botsAllowed": {
+   "key": "ai.botsAllowed",
+   "label": "AI crawlers allowed",
+   "value": 0,
+   "displayText": "0 of 5",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "unreliable",
+   "route": "/app/aiso",
+   "reason": "AISO crawler check disagrees with the robots.txt check (known empty-Disallow bug)"
+  },
+  "ai.llmsTxt": {
+   "key": "ai.llmsTxt",
+   "label": "llms.txt",
+   "value": 0,
+   "displayText": "Missing",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/aiso"
+  },
+  "ai.questionHeadingShare": {
+   "key": "ai.questionHeadingShare",
+   "label": "Headings that ask a question",
+   "value": 3.6363636363636362,
+   "displayText": "6 of 165",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/aeo-hub"
+  },
+  "ai.faqSchemaPages": {
+   "key": "ai.faqSchemaPages",
+   "label": "Pages with FAQ markup",
+   "value": 0,
+   "displayText": "0",
+   "date": "2026-11-04",
+   "source": "Site audit",
+   "isEstimate": false,
+   "status": "ok",
+   "route": "/app/aeo-hub"
+  },
+  "ai.aioAppearance": {
+   "key": "ai.aioAppearance",
+   "label": "Shown in Google AI Overviews",
+   "value": null,
+   "displayText": "No data yet",
+   "unit": "%",
+   "date": null,
+   "source": "Google AI Overview",
+   "isEstimate": false,
+   "status": "no_data",
+   "route": "/app/google-ai-overview",
+   "reason": "no AI Overview run yet"
+  },
+  "gsc.clicks": {
+   "key": "gsc.clicks",
+   "label": "Clicks from Google",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Search Console",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/search-console",
+   "reason": "not connected"
+  },
+  "gsc.impressions": {
+   "key": "gsc.impressions",
+   "label": "Times shown in Google",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Search Console",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/search-console",
+   "reason": "not connected"
+  },
+  "gsc.avgPosition": {
+   "key": "gsc.avgPosition",
+   "label": "Average position",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Search Console",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/search-console",
+   "reason": "not connected"
+  },
+  "gsc.clicksChange": {
+   "key": "gsc.clicksChange",
+   "label": "Clicks vs previous 30 days",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Search Console",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/search-console",
+   "reason": "not connected"
+  },
+  "ga.users": {
+   "key": "ga.users",
+   "label": "Visitors",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Analytics",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/analytics",
+   "reason": "not connected"
+  },
+  "ga.sessions": {
+   "key": "ga.sessions",
+   "label": "Visits",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Analytics",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/analytics",
+   "reason": "not connected"
+  },
+  "ga.usersChange": {
+   "key": "ga.usersChange",
+   "label": "Visitors vs previous 30 days",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Analytics",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/analytics",
+   "reason": "not connected"
+  },
+  "gbp.rating": {
+   "key": "gbp.rating",
+   "label": "Google rating",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Business Profile",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/business-profile/reviews",
+   "reason": "not connected"
+  },
+  "gbp.reviewCount": {
+   "key": "gbp.reviewCount",
+   "label": "Google reviews",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Business Profile",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/business-profile/reviews",
+   "reason": "not connected"
+  },
+  "gbp.replyRate": {
+   "key": "gbp.replyRate",
+   "label": "Reviews answered",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Business Profile",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/business-profile/reviews",
+   "reason": "not connected"
+  },
+  "gbp.actions": {
+   "key": "gbp.actions",
+   "label": "Calls, directions and website clicks",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Google Business Profile",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/google-visibility/business-profile",
+   "reason": "not connected"
+  },
+  "fix.autoFixAvailable": {
+   "key": "fix.autoFixAvailable",
+   "label": "One-click fixes",
+   "value": null,
+   "displayText": "Not connected",
+   "date": null,
+   "source": "Connection",
+   "isEstimate": false,
+   "status": "not_connected",
+   "route": "/app/settings",
+   "reason": "no WordPress or Wix connection"
+  }
+ },
+ "areaOrder": [
+  "area.onPage",
+  "area.technical",
+  "area.accessibility",
+  "area.performance",
+  "area.keywordRanking",
+  "area.searchConsole",
+  "area.analytics",
+  "area.businessProfile",
+  "area.aiVisibility",
+  "area.aeo",
+  "area.aiso",
+  "area.geo"
+ ],
+ "history": [
+  {
+   "month": "2025-11",
+   "traffic": 147375.33519662704,
+   "keywords": 14394,
+   "top10": 1285,
+   "fromPage": [
+    13109,
+    13109,
+    13109,
+    12078,
+    11013,
+    9608,
+    8093,
+    6258,
+    4371,
+    2630,
+    1091
+   ]
+  },
+  {
+   "month": "2025-12",
+   "traffic": 139716.90910703412,
+   "keywords": 14997,
+   "top10": 1373,
+   "fromPage": [
+    13624,
+    13624,
+    13624,
+    12529,
+    11431,
+    10059,
+    8447,
+    6630,
+    4709,
+    2849,
+    1187
+   ]
+  },
+  {
+   "month": "2026-01",
+   "traffic": 171928.41464162112,
+   "keywords": 16464,
+   "top10": 1526,
+   "fromPage": [
+    14938,
+    14938,
+    14938,
+    13717,
+    12443,
+    10813,
+    8967,
+    7020,
+    4967,
+    3005,
+    1219
+   ]
+  },
+  {
+   "month": "2026-02",
+   "traffic": 185047.38789249078,
+   "keywords": 16589,
+   "top10": 1498,
+   "fromPage": [
+    15091,
+    15091,
+    15091,
+    13860,
+    12509,
+    10829,
+    8909,
+    6866,
+    4788,
+    2788,
+    1082
+   ]
+  },
+  {
+   "month": "2026-03",
+   "traffic": 154828.21610800605,
+   "keywords": 14476,
+   "top10": 1403,
+   "fromPage": [
+    13073,
+    13073,
+    13073,
+    11984,
+    10782,
+    9269,
+    7524,
+    5651,
+    3836,
+    2156,
+    798
+   ]
+  },
+  {
+   "month": "2026-04",
+   "traffic": 146666.06856814498,
+   "keywords": 8649,
+   "top10": 1326,
+   "fromPage": [
+    7323,
+    7323,
+    7323,
+    6488,
+    5665,
+    4747,
+    3759,
+    2737,
+    1797,
+    964,
+    319
+   ]
+  },
+  {
+   "month": "2026-05",
+   "traffic": 166640.93471303774,
+   "keywords": 4725,
+   "top10": 1352,
+   "fromPage": [
+    3373,
+    3373,
+    3373,
+    2750,
+    2178,
+    1691,
+    1267,
+    868,
+    566,
+    316,
+    112
+   ]
+  },
+  {
+   "month": "2026-06",
+   "traffic": 151912.06428245804,
+   "keywords": 4089,
+   "top10": 1320,
+   "fromPage": [
+    2769,
+    2769,
+    2769,
+    2152,
+    1621,
+    1225,
+    855,
+    562,
+    360,
+    203,
+    70
+   ]
+  },
+  {
+   "month": "2026-07",
+   "traffic": 110566.78525516615,
+   "keywords": 3758,
+   "top10": 1263,
+   "fromPage": [
+    2495,
+    2495,
+    2495,
+    1791,
+    1279,
+    925,
+    598,
+    379,
+    237,
+    138,
+    45
+   ]
+  },
+  {
+   "month": "2026-08",
+   "traffic": 76203.98055072795,
+   "keywords": 3278,
+   "top10": 1260,
+   "fromPage": [
+    2018,
+    2018,
+    2018,
+    1212,
+    796,
+    506,
+    271,
+    130,
+    59,
+    29,
+    9
+   ]
+  },
+  {
+   "month": "2026-09",
+   "traffic": 62200.05712748825,
+   "keywords": 3571,
+   "top10": 1353,
+   "fromPage": [
+    2218,
+    2218,
+    2218,
+    1254,
+    782,
+    445,
+    198,
+    67,
+    22,
+    8,
+    3
+   ]
+  },
+  {
+   "month": "2026-10",
+   "traffic": 100942.3038060661,
+   "keywords": 4166,
+   "top10": 1522,
+   "fromPage": [
+    2644,
+    2644,
+    2644,
+    1613,
+    1122,
+    751,
+    437,
+    244,
+    160,
+    100,
+    35
+   ]
+  },
+  {
+   "month": "2026-11",
+   "traffic": 81233.41230638797,
+   "keywords": 3551,
+   "top10": 1274,
+   "fromPage": [
+    2277,
+    2277,
+    2277,
+    1421,
+    987,
+    670,
+    398,
+    231,
+    158,
+    98,
+    33
+   ]
+  }
+ ],
+ "keywordBuckets": [
+  {
+   "label": "#1",
+   "count": 140
+  },
+  {
+   "label": "#2–3",
+   "count": 267
+  },
+  {
+   "label": "#4–10",
+   "count": 867
+  },
+  {
+   "label": "#11–20",
+   "count": 856
+  },
+  {
+   "label": "#21–50",
+   "count": 1023
+  },
+  {
+   "label": "#51–100",
+   "count": 398
+  }
+ ],
+ "topKeywords": [
+  {
+   "keyword": "asg hospital",
+   "position": 1,
+   "volume": 74000,
+   "traffic": 26067.66796875,
+   "isBrand": true
+  },
+  {
+   "keyword": "asg eye hospital near me",
+   "position": 1,
+   "volume": 12100,
+   "traffic": 3416.196533203125,
+   "isBrand": true,
+   "unreliable": true
+  },
+  {
+   "keyword": "asg eye hospital varanasi",
+   "position": 1,
+   "volume": 5400,
+   "traffic": 2989.79443359375,
+   "isBrand": true
+  },
+  {
+   "keyword": "asg eye hospital jaipur",
+   "position": 1,
+   "volume": 5400,
+   "traffic": 2092.33251953125,
+   "isBrand": true
+  },
+  {
+   "keyword": "ahmedabad eye hospitals",
+   "position": 1,
+   "volume": 5400,
+   "traffic": 2084.012451171875,
+   "isBrand": false
+  }
+ ],
+ "trackedKeywords": [
+  {
+   "keyword": "best eyecare center near me",
+   "desktop": 2,
+   "mobile": 2,
+   "maps": 13,
+   "date": "2026-11-06"
+  },
+  {
+   "keyword": "asg eye hospital near me",
+   "desktop": 27,
+   "mobile": 52,
+   "maps": 1,
+   "date": "2026-12-04"
+  },
+  {
+   "keyword": "blinking of right eye jodhpur",
+   "desktop": 1,
+   "mobile": null,
+   "maps": 2,
+   "date": "2026-12-04"
+  }
+ ],
+ "competitor": {
+  "domain": "dragarwal.com",
+  "basis": "suggested",
+  "keywords": 8879,
+  "traffic": 131567.90939467045,
+  "sharedKeywords": 2040,
+  "date": "2026-11-12"
+ },
+ "issueTypes": [
+  {
+   "code": "author_photo",
+   "label": "Author section missing real person photo",
+   "pages": 6,
+   "severity": "medium",
+   "category": "EEAT",
+   "oneClick": false
+  },
+  {
+   "code": "mixed_http_https",
+   "label": "Found 1 HTTP resource(s) on HTTPS page - creates security vulnerabilities",
+   "pages": 6,
+   "severity": "high",
+   "category": "Internal Pages",
+   "oneClick": false
+  },
+  {
+   "code": "sameas_array",
+   "label": "sameAs Array Missing or Incomplete",
+   "pages": 6,
+   "severity": "high",
+   "category": "Schema",
+   "oneClick": true
+  },
+  {
+   "code": "images_missing_alt_text",
+   "label": "Images Missing Alt Text",
+   "pages": 6,
+   "severity": "high",
+   "category": "Images",
+   "oneClick": true
+  },
+  {
+   "code": "article_schema",
+   "label": "Article Schema Missing or Incomplete",
+   "pages": 5,
+   "severity": "high",
+   "category": "Schema",
+   "oneClick": false
+  },
+  {
+   "code": "title_too_long",
+   "label": "Page Title Too Long",
+   "pages": 3,
+   "severity": "medium",
+   "category": "Content",
+   "oneClick": true
+  },
+  {
+   "code": "organization_schema",
+   "label": "Organization Schema Recommendations",
+   "pages": 3,
+   "severity": "low",
+   "category": "Schema",
+   "oneClick": true
+  },
+  {
+   "code": "author_name_bio",
+   "label": "Author validation failed",
+   "pages": 2,
+   "severity": "high",
+   "category": "EEAT",
+   "oneClick": false
+  },
+  {
+   "code": "multiple_h1_tags",
+   "label": "Multiple H1 tags found",
+   "pages": 1,
+   "severity": "high",
+   "category": "Content",
+   "oneClick": false
+  },
+  {
+   "code": "canonical_tag_errors",
+   "label": "Missing canonical tag",
+   "pages": 1,
+   "severity": "high",
+   "category": "Crawlability",
+   "oneClick": false
+  }
+ ],
+ "technicalChecks": [
+  {
+   "id": "ssl_certificate",
+   "name": "SSL Certificate",
+   "status": "OK",
+   "affectedPages": 0,
+   "message": "SSL certificate is valid (expires 2027-01-23)"
+  },
+  {
+   "id": "security_headers",
+   "name": "Security Headers",
+   "status": "Critical",
+   "affectedPages": 6,
+   "message": "6 pages missing critical security headers"
+  },
+  {
+   "id": "canonical_tags",
+   "name": "Canonical Tags",
+   "status": "Warning",
+   "affectedPages": 1,
+   "message": "1 pages missing canonical tags"
+  },
+  {
+   "id": "robots_txt",
+   "name": "Robots.txt",
+   "status": "OK",
+   "affectedPages": 0,
+   "message": "Robots.txt is accessible and properly configured"
+  },
+  {
+   "id": "noindex_tags",
+   "name": "Noindex on Key Pages",
+   "status": "Warning",
+   "affectedPages": 1,
+   "message": "1 pages have noindex directive"
+  },
+  {
+   "id": "h1_tags",
+   "name": "H1 Tags",
+   "status": "Warning",
+   "affectedPages": 1,
+   "message": "0 pages missing H1, 1 with multiple H1s"
+  },
+  {
+   "id": "structured_data",
+   "name": "Structured Data / Schema",
+   "status": "OK",
+   "affectedPages": 0,
+   "message": "6 pages with valid structured data"
+  },
+  {
+   "id": "mobile_friendliness",
+   "name": "Mobile Friendliness",
+   "status": "OK",
+   "affectedPages": 0,
+   "message": "Mobile-friendly configuration detected"
+  },
+  {
+   "id": "xml_sitemap",
+   "name": "XML Sitemap",
+   "status": "OK",
+   "affectedPages": 0,
+   "message": "XML sitemap accessible with 2038 URLs"
+  },
+  {
+   "id": "og_social_tags",
+   "name": "OG / Social Tags",
+   "status": "Critical",
+   "affectedPages": 4,
+   "message": "4 pages missing Open Graph tags"
+  }
+ ],
+ "anchorMix": null,
+ "checks": [
+  {
+   "id": "keyword-buckets",
+   "result": "pass",
+   "detail": "buckets 3551 vs total 3551; page one 1274 vs 1274",
+   "marked": []
+  },
+  {
+   "id": "history-matches-current",
+   "result": "pass",
+   "detail": "history 2026-11: 81233 visits / 3551 keywords vs overview 81233 / 3551",
+   "marked": []
+  },
+  {
+   "id": "keyword-net",
+   "result": "label",
+   "detail": "new − lost = 520, monthly totals 4166 → 3551 = -615. The video uses monthly totals only and never says \"net\".",
+   "marked": []
+  },
+  {
+   "id": "ai-crawlers-vs-robots",
+   "result": "mismatch",
+   "detail": "Technical: \"Robots.txt is accessible and properly configured\". AISO: 0 of 5 AI crawlers allowed, crawlability 0/36 passed.",
+   "marked": [
+    "ai.botsAllowed",
+    "area.aiso",
+    "area.aiVisibility"
+   ]
+  },
+  {
+   "id": "broken-share",
+   "result": "pass",
+   "detail": "5.7% of backlinks",
+   "marked": []
+  },
+  {
+   "id": "linking-sites-card-vs-list",
+   "result": "label",
+   "detail": "card 1271 (2026-11-12) vs list 1213 (2026-11-06). Video uses the card; the list page is not captured until re-run.",
+   "marked": []
+  },
+  {
+   "id": "rank:asg eye hospital near me",
+   "result": "mismatch",
+   "detail": "\"asg eye hospital near me\": India-wide estimate #1 vs tracked check #27 desktop / #52 mobile (2026-12-04). This keyword is not used.",
+   "marked": []
+  },
+  {
+   "id": "performance-label",
+   "result": "label",
+   "detail": "dashboard header 25 (70/30 weighted) vs card 17 (mobile). Video always says \"mobile\" / \"desktop\".",
+   "marked": []
+  },
+  {
+   "id": "lcp-lab-vs-field",
+   "result": "label",
+   "detail": "lab 8.7 s vs real visitors 2.6 s",
+   "marked": []
+  },
+  {
+   "id": "date-spread",
+   "result": "label",
+   "detail": "3 collection dates, 2026-11-04 → 2026-12-04 (30 days)",
+   "marked": []
+  },
+  {
+   "id": "peak-sanity:keywords",
+   "result": "pass",
+   "detail": "keywords peak 16589 is 4.7× today (3551); months within 75% of it: 2025-11, 2025-12, 2026-01, 2026-02, 2026-03 (longest run 5)",
+   "marked": []
+  }
+ ]
+}

@@ -278,4 +278,75 @@ async function render(entityId, jobId, slidesWithAudio, compositionId, config) {
   }
 }
 
-module.exports = { render, validateStaticFile, validateAllAudioPaths };
+/**
+ * Render a composition from ready-made props (no slides). Used by the homepage audit video v2, whose composition
+ * computes its own length from the props (calculateMetadata). Output: <backendPublicPath>/videos/<entityId>-<jobId>.mp4
+ *
+ * @param {(p: {rendered: number, encoded: number, total: number, fraction: number}) => void} [onProgress]
+ *   called as Remotion reports frames ("Rendered X/Y", "Encoded X/Y"); fraction 0..1 weighs rendering 85%, encoding 15%.
+ * @returns {Promise<string>} absolute path of the rendered MP4
+ */
+// Remotion's CLI progress lines, read from its piped output (ANSI colour codes stripped first).
+const ANSI = /\x1b\[[0-9;]*[A-Za-z]/g;
+const RENDERED = /Rendered (\d+)\/(\d+)/g;
+const ENCODED = /Encoded (\d+)\/(\d+)/g;
+function lastMatch(re, text) {
+  let m, last = null;
+  re.lastIndex = 0;
+  while ((m = re.exec(text))) last = m;
+  return last ? { done: Number(last[1]), total: Number(last[2]) } : null;
+}
+
+function renderProps(entityId, jobId, props, compositionId, config, onProgress) {
+  const videoDir = path.join(config.backendPublicPath, 'videos');
+  fs.mkdirSync(videoDir, { recursive: true });
+  const videoPath = path.join(videoDir, `${entityId}-${jobId}.mp4`);
+  const tempDir = path.join(VIDEO_ROOT, 'temp');
+  fs.mkdirSync(tempDir, { recursive: true });
+  const propsPath = path.join(tempDir, `${entityId}-${jobId}-props.json`);
+  fs.writeFileSync(propsPath, JSON.stringify(props));
+
+  const remotionScript = path.join(VIDEO_ROOT, 'node_modules', '@remotion', 'cli', 'remotion-cli.js');
+  if (!fs.existsSync(remotionScript)) return Promise.reject(new Error(`Remotion CLI script not found at ${remotionScript}. Run npm install.`));
+  const args = [remotionScript, 'render', 'src/index.ts', compositionId, videoPath, `--props=${propsPath}`,
+    '--codec', 'h264', '--pixel-format', 'yuv420p', '--crf', '20', '--public-dir=public', '--concurrency=4', '--log=info', '--overwrite'];
+
+  console.log(`[RENDER_SERVICE] 🎬 renderProps | composition=${compositionId} | out=${videoPath}`);
+  const t0 = Date.now();
+  return new Promise((resolve, reject) => {
+    const child = spawn(process.execPath, args, { cwd: VIDEO_ROOT, stdio: 'pipe', shell: false });
+    let tail = '';
+    let rendered = 0, encoded = 0, total = 0, loggedTenth = -1;
+    const keep = (d) => { tail = (tail + d.toString()).slice(-4000); };
+    const track = (d) => {
+      const text = d.toString().replace(ANSI, '');
+      const r = lastMatch(RENDERED, text), e = lastMatch(ENCODED, text);
+      if (!r && !e) return;
+      if (r) { rendered = Math.max(rendered, r.done); total = r.total || total; }
+      if (e) { encoded = Math.max(encoded, e.done); total = e.total || total; }
+      if (!total) return;
+      const fraction = Math.min(1, 0.85 * (rendered / total) + 0.15 * (encoded / total));
+      const tenth = Math.floor(fraction * 10);
+      if (tenth > loggedTenth) {
+        loggedTenth = tenth;
+        const secs = ((Date.now() - t0) / 1000).toFixed(0);
+        console.log(`[RENDER_SERVICE] ⏳ ${Math.round(fraction * 100)}% | rendered ${rendered}/${total} | encoded ${encoded}/${total} | ${secs}s`);
+      }
+      if (onProgress) { try { onProgress({ rendered, encoded, total, fraction }); } catch { /* progress is best-effort */ } }
+    };
+    child.stdout.on('data', (d) => { keep(d); track(d); });
+    child.stderr.on('data', (d) => { keep(d); track(d); process.stderr.write('[REMOTION STDERR] ' + d.toString()); });
+    child.on('error', reject);
+    child.on('close', (code) => {
+      try { fs.unlinkSync(propsPath); } catch { /* already gone */ }
+      if (code === 0 && fs.existsSync(videoPath)) {
+        console.log(`[RENDER_SERVICE] ✅ renderProps done in ${((Date.now() - t0) / 1000).toFixed(0)} s | ${fs.statSync(videoPath).size} bytes`);
+        resolve(videoPath);
+      } else {
+        reject(new Error(`Video rendering failed (code ${code}): ${tail.slice(-500)}`));
+      }
+    });
+  });
+}
+
+module.exports = { render, renderProps, validateStaticFile, validateAllAudioPaths };

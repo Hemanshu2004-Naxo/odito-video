@@ -6,6 +6,7 @@ const fs = require('fs');
 
 const AudioService = require('./services/audioService');
 const jobService = require('./shared/jobService');
+const { getWorkerSecret, requireWorkerAuth } = require('./shared/workerAuth');
 const processors = require('./processors');
 
 /**
@@ -91,7 +92,7 @@ class VideoWorker {
     });
 
     // Main job endpoint — routes to the correct processor
-    this.app.post('/jobs/video-generation', async (req, res) => {
+    this.app.post('/jobs/video-generation', requireWorkerAuth, async (req, res) => {
       try {
         const { jobId, videoType, ...jobData } = req.body;
 
@@ -160,7 +161,11 @@ class VideoWorker {
   }
 
   start() {
-    this.app.listen(this.port, () => {
+    if (!getWorkerSecret()) {
+      console.error('❌ [VIDEO_WORKER] WORKER_SHARED_SECRET is missing or shorter than 32 characters: every job will be refused. Set the same value in odito_backend, python_workers and video.');
+    }
+    // Only the backend on this machine calls the worker. Set VIDEO_WORKER_HOST if it runs on another machine.
+    this.app.listen(this.port, process.env.VIDEO_WORKER_HOST || '127.0.0.1', () => {
       console.log(`🤖 Video Worker started on port ${this.port}`);
       console.log(`🚀 Ready to receive video generation jobs from Node.js backend`);
       console.log(`📡 Backend URL: ${this.backendUrl}`);

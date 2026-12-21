@@ -1,0 +1,13 @@
+{
+ "dashboard": { "route": "/app/dashboard", "texts": ["SEO HEALTH", "AI VISIBILITY", "PERFORMANCE", "TECHNICAL HEALTH", "PAGES CRAWLED", "TOTAL ISSUES", "ODITO AI EXPLAINER"] },
+ "technicalchecks": { "route": "/app/technicalchecks", "texts": ["Technical Health", "PRIORITY ANALYSIS", "TECHNICAL INSIGHT", "Security Headers", "Status Breakdown", "TOTAL CHECKS"] },
+ "onpage": { "route": "/app/onpage", "texts": ["On-Page SEO Issues", "Page missing visible date information", "BreadcrumbList Schema Missing"] },
+ "accessibility": { "route": "/app/accessibility", "texts": ["Accessibility Issues", "CSS removes focus indicators", "Insufficient colour contrast"] },
+ "pagespeed": { "route": "/app/pagespeed", "texts": ["PERFORMANCE SCORE", "Core Metrics", "Lighthouse Scores", "TRAFFIC IMPACT"] },
+ "aiso": { "route": "/app/aiso", "texts": ["AISO Score", "GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "AI Crawlability Center"] },
+ "aeo": { "route": "/app/aeo-hub", "texts": ["AEO Score", "Answer Readiness Center", "ANSWER READINESS"] },
+ "geo": { "route": "/app/geo-hub", "texts": ["GEO Score", "Schema Coverage", "ENTITY AUTHORITY"] },
+ "backlinks": { "route": "/app/backlinks/overview", "texts": ["Domain Rank", "Spam Score", "Follow vs Nofollow", "Referring Domains"] },
+ "referring": { "route": "/app/referring-domains", "texts": ["Authority distribution", "Toxic domains"] },
+ "google": { "route": "/app/google-visibility", "texts": ["Search Console", "Analytics", "Business Profile"] }
+}
