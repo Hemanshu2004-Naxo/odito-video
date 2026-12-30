@@ -20,6 +20,9 @@ import { totalFramesOf, FPS as SHORT_FPS, W as SHORT_W, H as SHORT_H } from "./s
 import { HomepageAuditV2, calculateHomepageV2Metadata } from "./homepage-v2/video/HomepageAuditV2";
 import { homepageVideoProps } from "./homepage-v2/video/props";
 import homepageSample from "./homepage-v2/fixtures/naxonify.real.json";
+import { WeeklyTasksVideo, weeklyDuration } from "./weekly/WeeklyTasksVideo";
+import { WEEKLY_PREVIEW_SLIDES } from "./weekly/previewSlides";
+import type { WeeklySlide } from "./weekly/shared";
 
 // Load fonts for all compositions
 const loadFonts = async () => {
@@ -89,6 +92,10 @@ export const RemotionRoot: React.FC = () => {
       {/* Homepage audit video v2 (src/homepage-v2). The worker passes real props; the default is the saved naxonify.in audit. */}
       <Composition id="HomepageAuditV2" component={HomepageAuditV2} calculateMetadata={calculateHomepageV2Metadata} fps={30} width={1920} height={1080} durationInFrames={30}
         defaultProps={homepageVideoProps(homepageSample.snapshot, homepageSample.auditId)} />
+      {/* Weekly Tasks video (src/weekly): intro, one scene per task on the board, wrap-up. Length = the per-slide audio. */}
+      <Composition id="WeeklyTasksVideo" component={WeeklyTasksVideo} fps={24} width={1920} height={1080} durationInFrames={240}
+        calculateMetadata={({ props }) => ({ durationInFrames: weeklyDuration((props.slidesWithAudio || []) as WeeklySlide[], (props.fps as number) || 24) || 240 })}
+        defaultProps={{ slidesWithAudio: WEEKLY_PREVIEW_SLIDES, fps: 24 }} />
       <Composition id="ReportContactSheet" component={ContactSheet} calculateMetadata={calculateSheetMetadata} fps={30} width={1000} height={600} durationInFrames={1}
         defaultProps={{ title: "", images: [], cols: 3, tw: 640, th: 360 }} />
       <Composition id="AtoZ-16x9" component={AtoZ} durationInFrames={ATOZ_FRAMES} fps={ATOZ_FPS} width={1920} height={1080} />

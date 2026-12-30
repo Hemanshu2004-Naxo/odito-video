@@ -1,7 +1,8 @@
-﻿const { ObjectId } = require('mongodb');
+﻿const path = require('path');
+const { ObjectId } = require('mongodb');
 const jobService = require('../shared/jobService');
 const renderService = require('../shared/renderService');
-const audioOrchestrator = require('../shared/audioOrchestrator');
+const localVoice = require('../shared/localVoice');
 const narration = require('../narrations/fullAuditNarration');
 
 /**
@@ -12,8 +13,24 @@ const narration = require('../narrations/fullAuditNarration');
  * Handles: VIDEO_GENERATION jobs (videoType === 'FULL_AUDIT' or absent)
  */
 
-const COMPOSITION_ID = 'AuditVideo';
+// Same scenes as the homepage and weekly videos; the story comes from src/full-audit-v2.
+const COMPOSITION_ID = 'HomepageAuditV2';
 const MAX_RETRIES = 3;
+const VIDEO_ROOT = path.resolve(__dirname, '..');
+
+/** The story engine is TypeScript: bundle it once per worker process into CommonJS and load it. */
+let engine = null;
+function loadEngine() {
+  if (engine) return engine;
+  const out = path.join(VIDEO_ROOT, 'node_modules', '.cache', 'full-audit-v2', 'worker.cjs');
+  require('esbuild').buildSync({
+    entryPoints: [path.join(VIDEO_ROOT, 'src', 'full-audit-v2', 'entry.ts')],
+    outfile: out, bundle: true, format: 'cjs', platform: 'node', packages: 'external', logLevel: 'warning',
+  });
+  delete require.cache[require.resolve(out)];
+  engine = require(out);
+  return engine;
+}
 
 /**
  * Entry point — called by worker.js router.
@@ -99,47 +116,24 @@ async function _processWithRetry(jobId, projectId, auditSnapshot, audioService, 
         currentStep: 'Script prepared - starting audio generation'
       });
 
-      // Step 2: Generate audio
-      console.log(`[FULL_AUDIT_PROCESSOR] Generating separate audio for ${structuredSlides.length} slides...`);
-
-      const updateStatus = (jId, status, data) =>
-        jobService.updateJobStatus(config.backendUrl, jId, status, data);
-
-      const audioFiles = await audioOrchestrator.generateWithProgress(
-        structuredSlides, projectId, jobId, audioService, updateStatus
-      );
-
-      console.log(`[FULL_AUDIT_PROCESSOR] ✅ Generated ${audioFiles.length} separate audio files`);
-
-      await jobService.updateJobStatus(config.backendUrl, jobId, 'processing', {
-        progress: 70,
-        currentStep: 'Audio generation complete - preparing video rendering'
+      // Step 2: Story, voice and timing (ElevenLabs -> local stand-in voice -> captions and music only)
+      const { props, summary } = await loadEngine().prepareFullAuditRender({
+        slides: structuredSlides, publicDir: path.join(VIDEO_ROOT, 'public'), localVoice: localVoice(audioService)
       });
+      console.log(`[FULL_AUDIT_PROCESSOR] Story | ${summary.seconds}s | ${summary.scenes.map(s => s.kind).join(' > ')} | ${summary.voice}`);
 
-      // Attach audio to slides
-      const slidesWithAudio = audioOrchestrator.attachAudioToSlides(structuredSlides, audioFiles);
-
-      console.log(`[FULL_AUDIT_PROCESSOR] ✅ Attached audio to all slides`);
-
-      if (!slidesWithAudio || slidesWithAudio.length === 0) {
-        throw new Error('Slides generation failed - cannot render video without slides');
-      }
-      if (!audioFiles || audioFiles.length === 0) {
-        throw new Error('Audio generation failed - cannot render video without audio');
-      }
-
-      console.log(`[FULL_AUDIT_PROCESSOR] ✅ Fail-safe validation passed - proceeding with render`);
-
-      await jobService.updateJobStatus(config.backendUrl, jobId, 'processing', {
-        progress: 80,
-        currentStep: 'Rendering video'
-      });
-
-      // Step 3: Render
-      const videoFileName = `${projectId}-${jobId}.mp4`;
-      const videoPath = await renderService.render(
-        projectId, jobId, slidesWithAudio, COMPOSITION_ID, config
-      );
+      // Step 3: Render, 30% -> 94% as frames complete (one update at a time, at most every 3 points)
+      await jobService.updateJobStatus(config.backendUrl, jobId, 'processing', { progress: 30, currentStep: 'Rendering video' });
+      let sent = 30, sending = false;
+      const onProgress = ({ rendered, total, fraction }) => {
+        const pct = Math.min(94, 30 + Math.floor(fraction * 64));
+        if (pct < sent + 3 || sending) return;
+        sending = true; sent = pct;
+        jobService.updateJobStatus(config.backendUrl, jobId, 'processing', { progress: pct, currentStep: `Rendering video (${rendered}/${total} frames)` })
+          .catch(() => {}).finally(() => { sending = false; });
+      };
+      const videoPath = await renderService.renderProps(projectId, jobId, props, COMPOSITION_ID, config, onProgress);
+      const videoFileName = path.basename(videoPath);
       console.log(`[FULL_AUDIT_PROCESSOR] Render done | path=${videoPath}`);
 
       await jobService.updateJobStatus(config.backendUrl, jobId, 'processing', {
@@ -154,12 +148,12 @@ async function _processWithRetry(jobId, projectId, auditSnapshot, audioService, 
       const resultData = {
         videoUrl: `${config.backendUrl}/videos/${videoFileName}`,
         videoFileName,
-        audioFiles,
         processingTime: Date.now(),
         retryCount,
         slidesGenerated: structuredSlides.length,
-        audioFilesGenerated: audioFiles.length,
-        providerUsed: 'per_slide_audio_generation',
+        durationSeconds: summary.seconds,
+        voice: summary.voice,
+        compositionId: COMPOSITION_ID,
         slideBreakdown: {
           totalSlides: structuredSlides.length
         }
