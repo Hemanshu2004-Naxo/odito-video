@@ -6,10 +6,16 @@
 import { type Area, type AreaId, type Level, domainOf, gradeAreas, overallScore } from "./levels";
 
 export type Tone = "good" | "okay" | "bad" | "neutral";
-export interface Card { area: AreaId; label: string; line: string; fix?: string; tone: Tone; stat?: number }
-export interface Bar { label: string; score: number | null; level: Level | null }
+export interface Card { area: AreaId; label: string; line: string; fix?: string; tone: Tone; stat?: number; /** chip word before the fix (default FIX) */ fixLabel?: string; /** small pill top-right of the card */ badge?: string }
+export interface Bar { label: string; score: number | null; level: Level | null; /** shown instead of the number (e.g. a count) */ text?: string }
+/**
+ * Optional wording for a scene, so other videos (the weekly tasks video) can reuse these scenes. Unset = the homepage wording.
+ * kicker: the pill heading. scanning/scanned: hook window status. unit: under the ring number. button: end-card button.
+ * done: quick-fix rows that get ticked (default all). tags: right-hand tag per quick-fix row. tiles: CTA counters.
+ */
+export interface BeatUi { kicker?: string; scanning?: string; scanned?: string; unit?: string; button?: string; done?: boolean[]; tags?: (string | null)[]; tiles?: { n: number; label: string; tone: "good" | "bad" | "warn" | "blue" }[] }
 
-export type Beat =
+export type Beat = (
   | { kind: "hook"; lines: string[]; domain: string; headline: string; tone: Tone }
   | { kind: "score"; lines: string[]; score: number; word: string; tone: Tone; bars: Bar[] }
   | { kind: "wins"; lines: string[]; cards: Card[] }
@@ -18,7 +24,8 @@ export type Beat =
   | { kind: "local"; lines: string[]; name: string | null; category: string | null; rating: number | null; reviews: number; tone: Tone }
   | { kind: "quickfix"; lines: string[]; items: string[] }
   | { kind: "notMeasured"; lines: string[]; items: string[] }
-  | { kind: "cta"; lines: string[]; morePages: number | null; moreIssues: number | null };
+  | { kind: "cta"; lines: string[]; morePages: number | null; moreIssues: number | null }
+) & { ui?: BeatUi };
 
 export interface Story { domain: string; score: number; beats: Beat[]; areas: Area[] }
 

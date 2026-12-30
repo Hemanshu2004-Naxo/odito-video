@@ -1,10 +1,14 @@
 require('dotenv').config();
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
 const axios = require('axios');
 const crypto = require('crypto');
 const { execFileSync } = require('child_process');
 const { getMediaUrls } = require('../config/env.js');
+
+/** Stand-in voice for local development only (LOCAL_TTS_FALLBACK=windows on a Windows machine). */
+const LOCAL_VOICE = 'Local Windows voice';
 
 /**
  * Enhanced Audio Service with Retry Logic, Fallbacks, and Caching
@@ -139,31 +143,34 @@ class AudioService {
             providerUsed = 'OpenAI';
           } catch (openAIError) {
             console.error(`[AUDIO_SERVICE] ❌ OpenAI fallback also failed: ${openAIError.message}`);
-            // CRITICAL: DO NOT fallback to silent audio - throw error instead
-            throw new Error(`❌ All TTS providers failed. ElevenLabs: ${elevenLabsError.message}. OpenAI: ${openAIError.message}. Silent audio fallback is disabled.`);
+            // CRITICAL: DO NOT fallback to silent audio - a real (local) voice or an error
+            audioBuffer = this.localVoiceOrThrow(cleanedText, new Error(`❌ All TTS providers failed. ElevenLabs: ${elevenLabsError.message}. OpenAI: ${openAIError.message}. Silent audio fallback is disabled.`));
+            providerUsed = LOCAL_VOICE;
           }
         } else {
           // CRITICAL: DO NOT fallback to silent audio - throw error instead
           const errorMsg = this.OPENAI_API_KEY 
             ? `❌ ElevenLabs failed and fallback is disabled: ${elevenLabsError.message}`
             : `❌ ElevenLabs failed and no OpenAI fallback available: ${elevenLabsError.message}. Silent audio fallback is disabled.`;
-          throw new Error(errorMsg);
+          audioBuffer = this.localVoiceOrThrow(cleanedText, new Error(errorMsg));
+          providerUsed = LOCAL_VOICE;
         }
       }
 
       // Save audio file to backend's public directory
-      const outputPath = path.join(this.OUTPUT_DIR, `${projectId}.mp3`);
+      // The stand-in voice gets its own name and is never cached, so the real voice is recorded once a provider works again.
+      const outputPath = path.join(this.OUTPUT_DIR, providerUsed === LOCAL_VOICE ? `${projectId}.local.mp3` : `${projectId}.mp3`);
       fs.writeFileSync(outputPath, audioBuffer);
       
       // Cache the generated audio
-      this.cacheAudio(text, audioBuffer);
+      if (providerUsed !== LOCAL_VOICE) this.cacheAudio(text, audioBuffer);
       
       console.log(`[AUDIO_SERVICE] ✅ Real voice audio saved using ${providerUsed}: ${outputPath}`);
       console.log(`[AUDIO_SERVICE] 📊 Provider used: ${providerUsed}, Size: ${audioBuffer.length} bytes`);
       console.log(`[AUDIO_SERVICE] 🎵 Audio duration will be calculated based on text length and speech rate`);
       
       // Return absolute file path for Remotion compatibility
-      return path.join(this.OUTPUT_DIR, `${projectId}.mp3`);
+      return outputPath;
       
     } catch (error) {
       console.error(`[AUDIO_SERVICE] ❌ Audio generation failed for ${projectId}:`, error.message);
@@ -783,27 +790,30 @@ class AudioService {
               providerUsed = 'OpenAI';
             } catch (openAIError) {
               console.error(`[AUDIO_SERVICE] ❌ OpenAI fallback also failed for slide ${slideIndex}: ${openAIError.message}`);
-              throw new Error(`All TTS providers failed for slide ${slideIndex}. ElevenLabs: ${elevenLabsError.message}. OpenAI: ${openAIError.message}`);
+              audioBuffer = this.localVoiceOrThrow(cleanedText, new Error(`All TTS providers failed for slide ${slideIndex}. ElevenLabs: ${elevenLabsError.message}. OpenAI: ${openAIError.message}`));
+              providerUsed = LOCAL_VOICE;
             }
           } else {
-            throw new Error(`ElevenLabs failed for slide ${slideIndex} and fallback is disabled: ${elevenLabsError.message}`);
+            audioBuffer = this.localVoiceOrThrow(cleanedText, new Error(`ElevenLabs failed for slide ${slideIndex} and fallback is disabled: ${elevenLabsError.message}`));
+            providerUsed = LOCAL_VOICE;
           }
         }
 
         // Save slide audio file
-        const outputPath = path.join(this.OUTPUT_DIR, `${slideProjectId}.mp3`);
+        // The stand-in voice gets its own name and is never cached, so the real voice is recorded once a provider works again.
+        const outputPath = path.join(this.OUTPUT_DIR, providerUsed === LOCAL_VOICE ? `${slideProjectId}.local.mp3` : `${slideProjectId}.mp3`);
         fs.writeFileSync(outputPath, audioBuffer);
         
         console.log(`[AUDIO_SERVICE] 💾 Slide ${slideIndex} audio saved: ${outputPath}`);
         console.log(`[AUDIO_SERVICE] 📁 File exists check: ${fs.existsSync(outputPath)}`);
         
         // Cache the generated audio with slide ID for uniqueness
-        this.cacheAudio(cleanedText, audioBuffer, slideProjectId);
+        if (providerUsed !== LOCAL_VOICE) this.cacheAudio(cleanedText, audioBuffer, slideProjectId);
         
         console.log(`[AUDIO_SERVICE] ✅ Slide ${slideIndex} audio saved using ${providerUsed}: ${outputPath}`);
         
         // Get audio duration
-        const audioPath = path.join(this.OUTPUT_DIR, `${slideProjectId}.mp3`);
+        const audioPath = outputPath;
         const duration = await this.getAudioDuration(audioPath);
         
         console.log(`[AUDIO_SERVICE] ⏱️ Slide ${slideIndex} duration: ${duration.toFixed(2)}s`);
@@ -842,6 +852,38 @@ class AudioService {
    * Falls back to the system 'ffprobe' name if no bundled binary is found.
    * @returns {string} Absolute path to ffprobe binary (or 'ffprobe' for PATH lookup)
    */
+  /**
+   * Local development stand-in when every voice provider fails: the built-in Windows voice, saved as MP3.
+   * Only with LOCAL_TTS_FALLBACK=windows on Windows; otherwise rethrows `cause` (no silent audio, ever).
+   * Optional LOCAL_TTS_VOICE picks an installed voice, e.g. "Microsoft Zira Desktop".
+   */
+  localVoiceOrThrow(text, cause) {
+    if (process.env.LOCAL_TTS_FALLBACK !== 'windows' || process.platform !== 'win32') throw cause;
+    console.warn(`[AUDIO_SERVICE] ⚠️ Using the ${LOCAL_VOICE} (LOCAL_TTS_FALLBACK=windows) because: ${cause.message}`);
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'odito-tts-'));
+    try {
+      const txt = path.join(dir, 'narration.txt');
+      const wav = path.join(dir, 'narration.wav');
+      const mp3 = path.join(dir, 'narration.mp3');
+      fs.writeFileSync(txt, text, 'utf8');
+      // Text and paths go through files / env vars, never into the command string.
+      const script = 'Add-Type -AssemblyName System.Speech; $s = New-Object System.Speech.Synthesis.SpeechSynthesizer; '
+        + 'if ($env:LOCAL_TTS_VOICE) { try { $s.SelectVoice($env:LOCAL_TTS_VOICE) } catch {} }; $s.Rate = 1; '
+        + '$s.SetOutputToWaveFile($env:ODITO_TTS_WAV); $s.Speak([IO.File]::ReadAllText($env:ODITO_TTS_TXT, [Text.Encoding]::UTF8)); $s.Dispose()';
+      execFileSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', script], {
+        env: { ...process.env, ODITO_TTS_WAV: wav, ODITO_TTS_TXT: txt }, timeout: 120000, stdio: 'pipe', windowsHide: true,
+      });
+      const probe = this.getFfprobePath();
+      const ffmpeg = path.join(path.dirname(probe), path.basename(probe).replace('ffprobe', 'ffmpeg'));
+      execFileSync(ffmpeg, ['-y', '-v', 'error', '-i', wav, '-codec:a', 'libmp3lame', '-b:a', '128k', mp3], { timeout: 120000, stdio: 'pipe', windowsHide: true });
+      return fs.readFileSync(mp3);
+    } catch (localError) {
+      throw new Error(`${cause.message}. ${LOCAL_VOICE} also failed: ${localError.message}`);
+    } finally {
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  }
+
   getFfprobePath() {
     const VIDEO_ROOT = path.resolve(__dirname, '..');
     const platformMap = {

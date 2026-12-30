@@ -104,7 +104,7 @@ const Hook: React.FC<{ b: Extract<Beat, { kind: "hook" }>; s: SceneSpec }> = ({ 
           <div style={{ marginTop: 22, height: 12, borderRadius: 6, background: "rgba(255,255,255,0.1)", overflow: "hidden" }}>
             <div style={{ width: `${scan * 100}%`, height: "100%", borderRadius: 6, background: `linear-gradient(90deg, ${INK.blue}, ${INK.good})` }} />
           </div>
-          <div style={{ marginTop: 14, fontSize: 30, fontWeight: 600, color: INK.mute }}>{scan < 1 ? `Scanning homepage… ${Math.round(scan * 100)}%` : "Scan complete"}</div>
+          <div style={{ marginTop: 14, fontSize: 30, fontWeight: 600, color: INK.mute }}>{scan < 1 ? `${b.ui?.scanning ?? "Scanning homepage…"} ${Math.round(scan * 100)}%` : (b.ui?.scanned ?? "Scan complete")}</div>
           <Shine at={scanEnd} radius={30} />
         </div>
       </div>
@@ -121,7 +121,7 @@ const Hook: React.FC<{ b: Extract<Beat, { kind: "hook" }>; s: SceneSpec }> = ({ 
 };
 
 // ── SCORE: ring counts up, area bars grow (grey dashed "Not measured" for missing areas) ─────────────────────────────
-const Ring: React.FC<{ value: number; size: number; color: string; word: string }> = ({ value, size, color, word }) => {
+const Ring: React.FC<{ value: number; size: number; color: string; word: string; unit?: string }> = ({ value, size, color, word, unit = "out of 100" }) => {
   const f = useCurrentFrame();
   const s = pop(f, 0, { damping: 14 });
   const p = prog(f, at.scoreRing, at.scoreRingDur, easeOut);
@@ -135,7 +135,7 @@ const Ring: React.FC<{ value: number; size: number; color: string; word: string 
       </svg>
       <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
         <div style={{ fontSize: size * 0.34, fontWeight: 800, lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>{Math.round(value * p)}</div>
-        <div style={{ fontSize: size * 0.07, fontWeight: 600, color: INK.mute, marginTop: 6 }}>out of 100</div>
+        <div style={{ fontSize: size * 0.07, fontWeight: 600, color: INK.mute, marginTop: 6 }}>{unit}</div>
         <div style={{ marginTop: 16, padding: "8px 24px", borderRadius: 999, background: color, color: "#05060A", fontSize: size * 0.065, fontWeight: 800, transform: `scale(${done})`, opacity: done > 0 ? 1 : 0 }}>{word}</div>
       </div>
     </div>
@@ -155,7 +155,7 @@ const AreaBar: React.FC<{ bar: Bar; i: number }> = ({ bar, i }) => {
         <span style={{ color: missing ? GREY : INK.white }}>{bar.label}</span>
         {missing ? (
           <span style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 30, fontWeight: 600, color: GREY }}><Hourglass size={32} spin={Math.floor(f / 20) * 180} />Not measured yet</span>
-        ) : <span style={{ color: c, fontVariantNumeric: "tabular-nums" }}>{Math.round((bar.score as number) * grow)}</span>}
+        ) : <span style={{ color: c, fontVariantNumeric: "tabular-nums" }}>{bar.text ?? Math.round((bar.score as number) * grow)}</span>}
       </div>
       <div style={{ height: 22, borderRadius: 11, background: missing ? "transparent" : "rgba(255,255,255,0.1)", border: missing ? `2px dashed ${GREY}88` : "none", overflow: "hidden" }}>
         {missing ? null : <div style={{ width: `${(bar.score as number) * grow}%`, height: "100%", borderRadius: 11, background: c, boxShadow: `0 0 20px ${c}88` }} />}
@@ -170,9 +170,9 @@ const Score: React.FC<{ b: Extract<Beat, { kind: "score" }> }> = ({ b }) => {
   const v = useV();
   return (
     <>
-      <Kicker text="Your homepage score" />
+      <Kicker text={b.ui?.kicker ?? "Your homepage score"} />
       <Stage>
-        <div style={{ transform: `translateX(${shake(f, at.scoreRing + at.scoreRingDur, b.tone === "bad" ? 8 : 0)}px)` }}><Ring value={b.score} size={v ? 540 : 520} color={c} word={b.word} /></div>
+        <div style={{ transform: `translateX(${shake(f, at.scoreRing + at.scoreRingDur, b.tone === "bad" ? 8 : 0)}px)` }}><Ring value={b.score} size={v ? 540 : 520} color={c} word={b.word} unit={b.ui?.unit} /></div>
         <div style={{ width: v ? 940 : 860, display: "flex", flexDirection: "column", gap: 30 }}>{b.bars.map((bar, i) => <AreaBar key={bar.label} bar={bar} i={i} />)}</div>
       </Stage>
     </>
@@ -224,7 +224,7 @@ const Wins: React.FC<{ b: Extract<Beat, { kind: "wins" }>; s: SceneSpec }> = ({ 
 
 const ProblemCard: React.FC<{ card: Card; a: number; w: number; n: number }> = ({ card, a, w, n }) => {
   const f = useCurrentFrame();
-  const kind = card.tone === "bad" ? "bad" : "warn";
+  const kind = card.tone === "bad" ? "bad" : card.tone === "good" ? "good" : "warn";
   const x = card.tone === "bad" ? shake(f, a + 8, 12, 20) : 0;
   const fix = prog(f, a + 18, 14, backOut);
   const v = useV();
@@ -232,11 +232,14 @@ const ProblemCard: React.FC<{ card: Card; a: number; w: number; n: number }> = (
     <div style={{ transform: `translateX(${x}px)` }}>
       <PopCard at={a} w={w} tone={kind} pad={v ? 52 : 48}>
         <div style={v ? { display: "grid", gridTemplateColumns: "130px 1fr", columnGap: 32, rowGap: 30, alignItems: "center" } : { display: "flex", flexDirection: "column", gap: 30, minHeight: n === 3 ? 480 : 420 }}>
-          <IconBadge kind={kind} size={130} at={a + 3} />
-          <div style={{ fontSize: v ? 66 : n === 3 ? 60 : 70, fontWeight: 800, lineHeight: 1.08 }}>{card.label}</div>
+          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20, gridColumn: v ? "1 / span 2" : undefined }}>
+            <IconBadge kind={kind} size={130} at={a + 3} />
+            {card.badge ? <div style={{ padding: "10px 22px", borderRadius: 999, border: `3px solid ${toneColor(kind)}88`, color: toneColor(kind), fontSize: 26, fontWeight: 800, letterSpacing: 3, opacity: prog(f, a + 10, 10) }}>{card.badge}</div> : null}
+          </div>
+          <div style={{ gridColumn: v ? "1 / span 2" : undefined, fontSize: v ? 66 : n === 3 ? (card.label.length > 50 ? 46 : 56) : card.label.length > 60 ? 58 : 70, fontWeight: 800, lineHeight: 1.08 }}>{card.label}</div>
           {card.fix ? (
             <div style={{ marginTop: v ? 0 : "auto", gridColumn: v ? "1 / span 2" : undefined, alignSelf: "flex-start", justifySelf: "start", display: "flex", alignItems: "center", gap: 12, padding: "12px 22px", borderRadius: 16, background: "rgba(52,211,153,0.14)", border: `2px solid ${INK.good}66`, color: INK.good, fontSize: v ? 40 : 36, fontWeight: 800, lineHeight: 1.2, transform: `translateY(${(1 - fix) * 30}px)`, opacity: Math.min(1, fix * 1.5) }}>
-              <span style={{ fontSize: 28 }}>FIX</span><span style={{ color: INK.white, fontWeight: 600 }}>{card.fix}</span>
+              <span style={{ fontSize: 28, flex: "none" }}>{card.fixLabel ?? "FIX"}</span><span style={{ color: INK.white, fontWeight: 600 }}>{card.fix}</span>
             </div>
           ) : null}
         </div>
@@ -255,7 +258,7 @@ const Problems: React.FC<{ b: Extract<Beat, { kind: "problems" }>; s: SceneSpec 
   const v = useV();
   return (
     <>
-      <Kicker text={n === 1 ? "Fix this first" : `Fix these ${n} first`} color={INK.bad} />
+      <Kicker text={b.ui?.kicker ?? (n === 1 ? "Fix this first" : `Fix these ${n} first`)} color={b.ui?.kicker ? INK.blue : INK.bad} />
       <Stage>{b.cards.map((c, i) => <SpotWrap key={c.area} s={s} i={i} n={n}><ProblemCard card={c} a={at.card(s, i)} n={n} w={v ? 960 : n === 3 ? 540 : n === 2 ? 800 : 1100} /></SpotWrap>)}</Stage>
     </>
   );
@@ -423,23 +426,26 @@ const QuickFix: React.FC<{ b: Extract<Beat, { kind: "quickfix" }>; s: SceneSpec 
   const v = useV();
   return (
     <>
-      <Kicker text={`${b.items.length} quick wins`} color={INK.good} />
+      <Kicker text={b.ui?.kicker ?? `${b.items.length} quick wins`} color={INK.good} />
       <Stage>
         <div style={{ width: v ? 960 : 1450, display: "flex", flexDirection: "column", gap: 28 }}>
           {b.items.map((it, i) => {
             const a = at.listItem(s, i);
             const p = pop(f, a, { damping: 13 });
-            const tick = prog(f, a + 6, 10, backOut);
-            const strike = prog(f, a + 12, 12, easeOut);
+            const ticks = b.ui?.done ? b.ui.done[i] === true : true;
+            const tag = b.ui?.tags?.[i] ?? null;
+            const tick = ticks ? prog(f, a + 6, 10, backOut) : 0;
+            const strike = ticks ? prog(f, a + 12, 12, easeOut) : 0;
             return (
               <div key={it} style={{ display: "flex", alignItems: "center", gap: 36, padding: v ? "40px 40px" : "28px 40px", borderRadius: 30, background: "rgba(255,255,255,0.08)", border: `2px solid ${tick > 0.5 ? `${INK.good}88` : "rgba(255,255,255,0.12)"}`, transform: `translateX(${(1 - p) * -160}px)`, opacity: Math.min(1, p * 2) }}>
-                <div style={{ width: 84, height: 84, borderRadius: 22, border: `5px solid ${INK.good}`, background: tick > 0 ? INK.good : "transparent", display: "grid", placeItems: "center", transform: `scale(${1 + 0.25 * Math.sin(tick * Math.PI)})`, flex: "none" }}>
+                <div style={{ width: 84, height: 84, borderRadius: 22, border: `5px solid ${ticks ? INK.good : tag ? GREY : INK.blue}`, background: tick > 0 ? INK.good : "transparent", display: "grid", placeItems: "center", transform: `scale(${1 + 0.25 * Math.sin(tick * Math.PI)})`, flex: "none" }}>
                   {tick > 0 ? <Check size={62} draw={tick} /> : null}
                 </div>
                 <div style={{ position: "relative", fontSize: v ? 56 : 60, fontWeight: 800, lineHeight: 1.15 }}>
                   {it}
                   <div style={{ position: "absolute", left: 0, top: "54%", height: 4, width: `${strike * 100}%`, background: `${INK.good}AA`, borderRadius: 2 }} />
                 </div>
+                {tag ? <div style={{ marginLeft: "auto", fontSize: 30, fontWeight: 800, letterSpacing: 3, color: GREY, flex: "none" }}>{tag}</div> : null}
               </div>
             );
           })}
@@ -483,23 +489,25 @@ const Cta: React.FC<{ b: Extract<Beat, { kind: "cta" }>; s: SceneSpec }> = ({ b,
   const v = useV();
   const logoAt = at.ctaLogo(s);
   const out = prog(f, logoAt - 10, 12, easeIn);
-  const tiles = [
-    ...(b.moreIssues ? [{ n: b.moreIssues, label: "more issues found", c: INK.bad }] : []),
-    ...(b.morePages ? [{ n: b.morePages, label: "more pages to check", c: INK.blue }] : []),
-  ];
+  const tiles = b.ui?.tiles
+    ? b.ui.tiles.map((t) => ({ n: t.n, label: t.label, c: t.tone === "blue" ? INK.blue : toneColor(t.tone), plain: true }))
+    : [
+      ...(b.moreIssues ? [{ n: b.moreIssues, label: "more issues found", c: INK.bad, plain: false }] : []),
+      ...(b.morePages ? [{ n: b.morePages, label: "more pages to check", c: INK.blue, plain: false }] : []),
+    ];
   const btn = pop(f, logoAt + 22, { damping: 10 });
   return (
     <AbsoluteFill style={{ fontFamily: FONT, color: INK.white }}>
       {out < 1 ? (
         <div style={{ position: "absolute", inset: 0, opacity: 1 - out, transform: `scale(${1 - 0.15 * out})` }}>
-          <Kicker text="This was just your homepage" />
+          <Kicker text={b.ui?.kicker ?? "This was just your homepage"} />
           <Stage>
             {tiles.length ? tiles.map((t, i) => {
               const p = prog(f, at.ctaCount + i * 6, 34, easeOut);
               const s2 = pop(f, at.ctaCount + i * 6);
               return (
                 <div key={t.label} style={{ width: v ? 900 : 720, padding: 60, borderRadius: 36, background: "rgba(255,255,255,0.08)", border: `2px solid ${t.c}88`, textAlign: "center", transform: `scale(${0.7 + 0.3 * s2})`, opacity: Math.min(1, s2 * 2) }}>
-                  <div style={{ fontSize: 230, fontWeight: 800, color: t.c, lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>+{Math.round(t.n * p)}</div>
+                  <div style={{ fontSize: 230, fontWeight: 800, color: t.c, lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>{t.plain ? "" : "+"}{Math.round(t.n * p)}</div>
                   <div style={{ fontSize: 56, fontWeight: 800, marginTop: 14 }}>{t.label}</div>
                 </div>
               );
@@ -510,7 +518,7 @@ const Cta: React.FC<{ b: Extract<Beat, { kind: "cta" }>; s: SceneSpec }> = ({ b,
       {f >= logoAt - 2 ? (
         <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 50, paddingBottom: 120 }}>
           <LogoBuild at={logoAt} width={v ? 820 : 760} shineAt={logoAt + 26} />
-          <div style={{ padding: "26px 60px", borderRadius: 999, background: INK.good, color: "#04130C", fontSize: v ? 44 : 56, fontWeight: 800, textAlign: "center", transform: `scale(${btn * (1 + 0.04 * Math.sin(Math.max(0, f - logoAt - 30) / 5))})`, boxShadow: `0 0 ${40 + 20 * Math.sin(f / 6)}px ${INK.good}66` }}>Get your full audit · odito.com</div>
+          <div style={{ padding: "26px 60px", borderRadius: 999, background: INK.good, color: "#04130C", fontSize: v ? 44 : 56, fontWeight: 800, textAlign: "center", transform: `scale(${btn * (1 + 0.04 * Math.sin(Math.max(0, f - logoAt - 30) / 5))})`, boxShadow: `0 0 ${40 + 20 * Math.sin(f / 6)}px ${INK.good}66` }}>{b.ui?.button ?? "Get your full audit · odito.com"}</div>
           <Confetti at={logoAt + 22} x={v ? 540 : 960} y={620} n={50} />
         </div>
       ) : null}

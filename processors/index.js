@@ -1,5 +1,6 @@
 const fullAuditProcessor    = require('./fullAuditProcessor');
 const homepageAuditProcessor = require('./homepageAuditProcessor');
+const weeklyTasksProcessor   = require('./weeklyTasksProcessor');
 
 /**
  * Processor Registry
@@ -15,7 +16,8 @@ const homepageAuditProcessor = require('./homepageAuditProcessor');
  */
 const registry = {
   FULL_AUDIT:     fullAuditProcessor,
-  HOMEPAGE_AUDIT: homepageAuditProcessor
+  HOMEPAGE_AUDIT: homepageAuditProcessor,
+  WEEKLY_TASKS:   weeklyTasksProcessor
 };
 
 module.exports = registry;

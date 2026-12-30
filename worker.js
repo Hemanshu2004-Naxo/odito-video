@@ -30,7 +30,10 @@ class VideoWorker {
     this.audioService = new AudioService();
 
     // Sibling detection first (dynamic and location-independent)
-    const dynamicBackendPublicPath = path.resolve(__dirname, '../odito_backend/public');
+    // Sibling backend folder, whatever it is called locally (odito_backend, odito-backend, odito-backend-main).
+    const dynamicBackendPublicPath = ['../odito_backend/public', '../odito-backend/public', '../odito-backend-main/public']
+      .map((p) => path.resolve(__dirname, p))
+      .find((p) => fs.existsSync(p)) || path.resolve(__dirname, '../odito_backend/public');
     
     if (fs.existsSync(dynamicBackendPublicPath)) {
       this.backendPublicPath = dynamicBackendPublicPath;

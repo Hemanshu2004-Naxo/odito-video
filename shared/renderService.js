@@ -226,6 +226,7 @@ async function render(entityId, jobId, slidesWithAudio, compositionId, config) {
       });
 
       remotion.on('close', (code, signal) => {
+        clearTimeout(renderTimer);
         const renderEndTime = Date.now();
         const renderDuration = (renderEndTime - renderStartTime) / 1000;
         console.log(`[RENDER_SERVICE] [REMOTION CLOSE] code=${code} signal=${signal}`);
@@ -267,10 +268,13 @@ async function render(entityId, jobId, slidesWithAudio, compositionId, config) {
         reject(error);
       });
 
-      setTimeout(() => {
+      // Long reports on a slow machine need well over 10 minutes (a 2.6-minute video is ~4,700 frames). Override with
+      // RENDER_TIMEOUT_MINUTES; the default leaves room for long reports without letting a hung render run forever.
+      const timeoutMinutes = Number(process.env.RENDER_TIMEOUT_MINUTES) > 0 ? Number(process.env.RENDER_TIMEOUT_MINUTES) : 45;
+      const renderTimer = setTimeout(() => {
         remotion.kill();
-        reject(new Error('Video rendering timed out after 10 minutes'));
-      }, 10 * 60 * 1000);
+        reject(new Error(`Video rendering timed out after ${timeoutMinutes} minutes`));
+      }, timeoutMinutes * 60 * 1000);
     });
 
   } catch (error) {
