@@ -59,6 +59,7 @@ async function process(job, services) {
 }
 
 async function processWithRetry(jobId, auditId, snapshot, config) {
+  const startedAt = Date.now();
   let retryCount = 0;
   while (retryCount <= MAX_RETRIES) {
     try {
@@ -87,7 +88,7 @@ async function processWithRetry(jobId, auditId, snapshot, config) {
       const resultData = {
         videoUrl: `${config.backendUrl}/videos/${videoFileName}`,
         videoFileName,
-        processingTime: Date.now(),
+        processingTime: Date.now() - startedAt, // ms, retries included
         durationSeconds: summary.seconds,
         voiced: summary.voice.voiced,
         scenes: summary.beats,

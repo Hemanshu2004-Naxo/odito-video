@@ -57,7 +57,7 @@ class AudioService {
     }
     
     if (this.ELEVENLABS_API_KEY) {
-      console.log(`[AUDIO_SERVICE] ✅ ElevenLabs API key loaded: ${this.ELEVENLABS_API_KEY.substring(0, 8)}...`);
+      console.log(`[AUDIO_SERVICE] ✅ ElevenLabs API key loaded`);
     }
     
     if (this.OPENAI_API_KEY) {
@@ -89,7 +89,7 @@ class AudioService {
       
       // Additional validation for ElevenLabs
       if (this.ELEVENLABS_API_KEY) {
-        console.log(`[AUDIO_SERVICE] ✅ ElevenLabs API key configured: ${this.ELEVENLABS_API_KEY.substring(0, 8)}...`);
+        console.log(`[AUDIO_SERVICE] ✅ ElevenLabs API key configured`);
       } else {
         console.log(`[AUDIO_SERVICE] ⚠️ ElevenLabs API key not configured`);
       }
@@ -232,7 +232,7 @@ class AudioService {
 
     console.log(`[AUDIO_SERVICE] 🎙️ Calling ElevenLabs API with voice: ${this.VOICE_ID}`);
     console.log(`[AUDIO_SERVICE] 📝 Text preview: "${text.substring(0, 100)}${text.length > 100 ? '...' : ''}"`);
-    console.log(`[AUDIO_SERVICE] 🔑 API Key: ${this.ELEVENLABS_API_KEY.substring(0, 8)}...${this.ELEVENLABS_API_KEY.substring(-4)}`);
+    console.log(`[AUDIO_SERVICE] 🔑 API Key: loaded`);
     console.log(`[AUDIO_SERVICE] 🎛️ Model: eleven_flash_v2`);
     console.log(`[AUDIO_SERVICE] 📏 Text length: ${text.length} characters`);
 
@@ -248,7 +248,6 @@ class AudioService {
       };
 
       console.log(`[AUDIO_SERVICE] 📡 Request URL: https://api.elevenlabs.io/v1/text-to-speech/${this.VOICE_ID}`);
-      console.log(`[AUDIO_SERVICE] 📋 Request headers:`, JSON.stringify(requestConfig.headers, null, 2));
 
       const response = await axios.post(
         `https://api.elevenlabs.io/v1/text-to-speech/${this.VOICE_ID}`,
@@ -289,7 +288,7 @@ class AudioService {
             if (status === 401) {
               errorMessage = `ElevenLabs authentication failed (401). ${errorObj.detail?.message || 'Invalid API key or insufficient permissions.'}`;
               console.log(`[AUDIO_SERVICE] ❌ 401 AUTHENTICATION FAILURE:`);
-              console.log(`[AUDIO_SERVICE]    API Key Used: ${this.ELEVENLABS_API_KEY.substring(0, 8)}...${this.ELEVENLABS_API_KEY.substring(-4)}`);
+              console.log(`[AUDIO_SERVICE]    API Key: loaded`);
               console.log(`[AUDIO_SERVICE]    Voice ID: ${this.VOICE_ID}`);
               console.log(`[AUDIO_SERVICE]    Model: eleven_flash_v2`);
               console.log(`[AUDIO_SERVICE]    Error Message: ${errorObj.detail?.message || 'No details'}`);

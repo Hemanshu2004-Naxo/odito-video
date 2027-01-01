@@ -1,0 +1,824 @@
+{
+  "projectId": "6b291bed99a825f4be92bc22",
+  "slidesWithAudio": [
+    {
+      "id": 1,
+      "type": "cover",
+      "title": "Infiniiteglobal-Com",
+      "subtitle": "https://infiniiteglobal.com",
+      "narration": "Infiniiteglobal-Com scores 67 out of 100 — not because the business isn't good, but because the website isn't communicating that to search engines. Let's break down exactly why.",
+      "data": {
+        "projectName": "Infiniiteglobal-Com",
+        "url": "https://infiniiteglobal.com",
+        "pagesCrawled": 20,
+        "scores": {
+          "overall": 67,
+          "performance": 86,
+          "seo": 67,
+          "aiVisibility": 45,
+          "technicalHealth": 70
+        },
+        "issueDistribution": {
+          "high": 73,
+          "medium": 57,
+          "low": 2,
+          "total": 132
+        },
+        "auditDate": "December 2026",
+        "description": "A comprehensive AI visibility and SEO audit of Infiniiteglobal-Com."
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-1.mp3",
+      "duration": 9.926531,
+      "durationInFrames": 298
+    },
+    {
+      "id": 2,
+      "type": "scoreSummary",
+      "title": "Overall Score Analysis",
+      "subtitle": "Score: 67/100",
+      "narration": "Your overall score is 67 out of 100. Performance at 86 is performing strongly. Technical at 70 and SEO at 67 show moderate performance. AI Visibility at 45 is underperforming and needs attention. This gap represents an improvement opportunity that could boost your overall performance.",
+      "data": {
+        "scores": {
+          "overall": 67,
+          "performance": 86,
+          "seo": 67,
+          "aiVisibility": 45,
+          "technicalHealth": 70
+        },
+        "overall": 67
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-2.mp3",
+      "duration": 18.102857,
+      "durationInFrames": 543
+    },
+    {
+      "id": 3,
+      "type": "issueDistribution",
+      "title": "Issue Distribution",
+      "subtitle": "132 Total Issues",
+      "narration": "132 issues found — and 73 of them are high priority. That means 55% of your problems are actively costing you rankings right now, today.",
+      "data": {
+        "issueDistribution": {
+          "high": 73,
+          "medium": 57,
+          "low": 2,
+          "total": 132
+        },
+        "total": 132
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-3.mp3",
+      "duration": 9.456327,
+      "durationInFrames": 284
+    },
+    {
+      "id": 4,
+      "type": "highIssues",
+      "title": "High Priority Issues",
+      "subtitle": "Showing top 3 of 73 high-priority issues",
+      "narration": "These high priority issues are the ones bleeding your score the most. Every one of them fixed is a direct point gain — address them first and your overall score could jump significantly within 30 days.",
+      "data": {
+        "issues": [
+          {
+            "issue": "Missing focus indicators: 49 of 49 keyboard-focusable elements show no visible focus indicator",
+            "severity": "high",
+            "pages": 20,
+            "count": 20,
+            "recommendation": "Address within 7 days - high priority for SEO improvement"
+          },
+          {
+            "issue": "CSS removes focus indicators: 'outline:0' found in page source",
+            "severity": "high",
+            "pages": 20,
+            "count": 20,
+            "recommendation": "Address within 7 days - high priority for SEO improvement"
+          },
+          {
+            "issue": "Invalid schema type for Contact page: Article",
+            "severity": "high",
+            "pages": 9,
+            "count": 9,
+            "recommendation": "Replace the page-level Article schema with a type that fits a Contact page."
+          }
+        ],
+        "count": 3,
+        "totalHigh": 73,
+        "hasZeroIssues": false
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-4.mp3",
+      "duration": 11.284898,
+      "durationInFrames": 339
+    },
+    {
+      "id": 5,
+      "type": "mediumIssues",
+      "title": "Medium Priority Issues",
+      "subtitle": "Showing top 3 of 57 issues",
+      "narration": "Your medium priority issues aren't urgent, but they're adding up quietly. Resolve these and you're not just fixing problems — you're sending search engines a signal that this site is actively maintained and trustworthy.",
+      "data": {
+        "issues": [
+          {
+            "issue": "Small tap targets detected: 23 interactive elements smaller than 24×24px",
+            "severity": "medium",
+            "pages": 20,
+            "count": 20,
+            "recommendation": "Plan to fix within 30 days - moderate SEO impact"
+          },
+          {
+            "issue": "Heading hierarchy errors detected: from H1 → H4 (H3 missing), from H2 → H5 (H4 missing), from H3 → H5 (H4 missing), from H2 → H5 (H4 missing), from H2 → H5 (H4 missing), from H3 → H5 (H4 missing), from H3 → H5 (H4 missing), from H2 → H4 (H3 missing)",
+            "severity": "medium",
+            "pages": 14,
+            "count": 14,
+            "recommendation": "Fix heading hierarchy in the page content so no level is skipped: H1 for the title, H2 for main sections, H3 for subsections."
+          },
+          {
+            "issue": "Missing BreadcrumbList schema markup",
+            "severity": "medium",
+            "pages": 13,
+            "count": 13,
+            "recommendation": "Add BreadcrumbList schema markup that matches your visible breadcrumb navigation. Include proper ListItem structure with name and item fields."
+          }
+        ],
+        "count": 3,
+        "totalMedium": 57,
+        "hasZeroIssues": false
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-5.mp3",
+      "duration": 11.467755,
+      "durationInFrames": 344
+    },
+    {
+      "id": 6,
+      "type": "lowIssues",
+      "title": "Low Priority Issues",
+      "subtitle": "Showing top 0 of 2 issues",
+      "narration": "Even the low priority items matter. Small fixes, but each one removed is one less reason for search engines to rank someone else above you.",
+      "data": {
+        "issues": [],
+        "count": 0,
+        "totalLow": 2,
+        "hasZeroIssues": false
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-6.mp3",
+      "duration": 8.019592,
+      "durationInFrames": 241
+    },
+    {
+      "id": 7,
+      "type": "technicalHighlights",
+      "title": "Technical Highlights",
+      "subtitle": "Technical SEO Overview",
+      "narration": "70 is decent — but all 20 pages are missing security headers, which search engines flag as unsafe. Plus inconsistent H1 tags mean search engines can't identify what your pages are actually about.",
+      "data": {
+        "auditSnapshot": {
+          "technicalHighlights": {
+            "checks": [
+              {
+                "name": "SSL Certificate",
+                "status": "PASS",
+                "detail": "SSL certificate is valid (expires 2027-03-17)",
+                "affected_pages": 0
+              },
+              {
+                "name": "Security Headers",
+                "status": "FAIL",
+                "detail": "20 pages missing critical security headers",
+                "affected_pages": 20
+              },
+              {
+                "name": "Canonical Tags",
+                "status": "PASS",
+                "detail": "Canonical tags properly configured",
+                "affected_pages": 0
+              },
+              {
+                "name": "Robots.txt",
+                "status": "PASS",
+                "detail": "Robots.txt is accessible and properly configured",
+                "affected_pages": 0
+              },
+              {
+                "name": "Noindex on Key Pages",
+                "status": "PASS",
+                "detail": "All important pages are indexable",
+                "affected_pages": 0
+              },
+              {
+                "name": "H1 Tags",
+                "status": "WARN",
+                "detail": "1 pages missing H1, 4 with multiple H1s",
+                "affected_pages": 5
+              },
+              {
+                "name": "Structured Data / Schema",
+                "status": "PASS",
+                "detail": "20 pages with valid structured data",
+                "affected_pages": 0
+              },
+              {
+                "name": "Mobile Friendliness",
+                "status": "PASS",
+                "detail": "Mobile-friendly configuration detected",
+                "affected_pages": 0
+              },
+              {
+                "name": "XML Sitemap",
+                "status": "PASS",
+                "detail": "XML sitemap accessible with 53 URLs",
+                "affected_pages": 0
+              },
+              {
+                "name": "OG / Social Tags",
+                "status": "FAIL",
+                "detail": "20 pages missing Open Graph tags",
+                "affected_pages": 20
+              }
+            ],
+            "criticalIssues": [
+              {
+                "name": "Security Headers",
+                "status": "FAIL",
+                "detail": "20 pages missing critical security headers",
+                "affected_pages": 20
+              },
+              {
+                "name": "OG / Social Tags",
+                "status": "FAIL",
+                "detail": "20 pages missing Open Graph tags",
+                "affected_pages": 20
+              }
+            ],
+            "topRecommendations": [
+              {
+                "name": "SSL Certificate",
+                "status": "PASS",
+                "detail": "SSL certificate is valid (expires 2027-03-17)",
+                "affected_pages": 0
+              },
+              {
+                "name": "Security Headers",
+                "status": "FAIL",
+                "detail": "20 pages missing critical security headers",
+                "affected_pages": 20
+              },
+              {
+                "name": "Canonical Tags",
+                "status": "PASS",
+                "detail": "Canonical tags properly configured",
+                "affected_pages": 0
+              },
+              {
+                "name": "Robots.txt",
+                "status": "PASS",
+                "detail": "Robots.txt is accessible and properly configured",
+                "affected_pages": 0
+              },
+              {
+                "name": "Noindex on Key Pages",
+                "status": "PASS",
+                "detail": "All important pages are indexable",
+                "affected_pages": 0
+              }
+            ]
+          },
+          "scores": {
+            "overall": 67,
+            "performance": 86,
+            "seo": 67,
+            "aiVisibility": 45,
+            "technicalHealth": 70
+          },
+          "issueDistribution": {
+            "high": 73,
+            "medium": 57,
+            "low": 2,
+            "total": 132
+          }
+        }
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-7.mp3",
+      "duration": 12.564898,
+      "durationInFrames": 377
+    },
+    {
+      "id": 8,
+      "type": "aiVisibilityOverview",
+      "title": "AI Visibility Overview",
+      "subtitle": "AI Score: 45/100",
+      "narration": "Your AI Visibility score is 45 out of 100, analyzed across 20 pages. AEO at 46 and GEO at 4 are the primary areas needing improvement. There are 104 AI-specific issues to address, with 29 high-priority items requiring immediate attention.",
+      "data": {
+        "aiHubSnapshot": {
+          "overallScore": 45,
+          "pagesScored": 20,
+          "hubScores": {
+            "aiso": 84,
+            "aeo": 46,
+            "geo": 4
+          },
+          "issuesBySeverity": {
+            "critical": 1,
+            "high": 29,
+            "medium": 60,
+            "low": 15
+          },
+          "aiso": {
+            "score": 84,
+            "cards": {
+              "crawlability": {
+                "score": 83,
+                "rule_count": 6,
+                "pages_scored": 20,
+                "checks_executed": 120,
+                "total_passed": 100,
+                "total_failed": 20
+              },
+              "citability": {
+                "score": 100,
+                "rule_count": 3,
+                "pages_scored": 20,
+                "checks_executed": 60,
+                "total_passed": 60,
+                "total_failed": 0
+              },
+              "authority": {
+                "score": 72,
+                "rule_count": 1,
+                "pages_scored": 20,
+                "checks_executed": 29,
+                "total_passed": 21,
+                "total_failed": 8
+              },
+              "coverage": {
+                "score": 79,
+                "rule_count": 9,
+                "pages_scored": 20,
+                "checks_executed": 195,
+                "total_passed": 154,
+                "total_failed": 41
+              }
+            },
+            "bots": {
+              "gptbot_blocked": "pass",
+              "perplexitybot_blocked": "pass",
+              "claudebot_blocked": "pass",
+              "google_extended_blocked": "pass",
+              "bingbot_blocked": "pass",
+              "gptbot_explicit_allow": "pass",
+              "claudebot_explicit_allow": "pass",
+              "perplexitybot_explicit_allow": "pass",
+              "raw_rules_count": "fail",
+              "llms_txt": "fail"
+            },
+            "issueDistribution": {
+              "critical": 0,
+              "high": 0,
+              "medium": 50,
+              "low": 0,
+              "total": 50
+            }
+          },
+          "aeo": {
+            "score": 46,
+            "cards": {
+              "answer_readiness": {
+                "score": 100,
+                "rule_count": 0,
+                "pages_scored": 20,
+                "checks_executed": 14,
+                "total_passed": 14,
+                "total_failed": 0
+              },
+              "question_coverage": {
+                "score": 62,
+                "rule_count": 1,
+                "pages_scored": 20,
+                "checks_executed": 34,
+                "total_passed": 21,
+                "total_failed": 13
+              },
+              "faq_coverage": {
+                "score": 0,
+                "rule_count": 0,
+                "pages_scored": 20,
+                "checks_executed": 8,
+                "total_passed": 0,
+                "total_failed": 8
+              },
+              "snippet_score": {
+                "score": 68,
+                "rule_count": 1,
+                "pages_scored": 20,
+                "checks_executed": 34,
+                "total_passed": 23,
+                "total_failed": 11
+              },
+              "voice_search": {
+                "score": 0,
+                "rule_count": 0,
+                "pages_scored": 20,
+                "checks_executed": 14,
+                "total_passed": 0,
+                "total_failed": 14
+              }
+            },
+            "signals": [
+              {
+                "rule_id": "AEO-047",
+                "pages_failing": 13,
+                "applicable_pages": 14,
+                "score": 7,
+                "status": "fail"
+              },
+              {
+                "rule_id": "AEO-048",
+                "pages_failing": 8,
+                "applicable_pages": 8,
+                "score": 0,
+                "status": "fail"
+              },
+              {
+                "rule_id": "AEO-049",
+                "pages_failing": 0,
+                "applicable_pages": 20,
+                "score": 100,
+                "status": "pass"
+              },
+              {
+                "rule_id": "AEO-055",
+                "pages_failing": 14,
+                "applicable_pages": 14,
+                "score": 0,
+                "status": "fail"
+              }
+            ],
+            "issueDistribution": {
+              "critical": 0,
+              "high": 28,
+              "medium": 4,
+              "low": 14,
+              "total": 46
+            }
+          },
+          "geo": {
+            "score": 4,
+            "cards": {
+              "entity_authority": {
+                "score": 0,
+                "rule_count": 0,
+                "pages_scored": 20,
+                "checks_executed": 1,
+                "total_passed": 0,
+                "total_failed": 1
+              },
+              "knowledge_graph_score": {
+                "score": 0,
+                "rule_count": 0,
+                "pages_scored": 20,
+                "checks_executed": 2,
+                "total_passed": 0,
+                "total_failed": 2
+              },
+              "brand_corroboration": {
+                "score": 0,
+                "rule_count": 0,
+                "pages_scored": 20,
+                "checks_executed": 1,
+                "total_passed": 0,
+                "total_failed": 1
+              },
+              "schema_coverage": {
+                "score": 17,
+                "rule_count": 0,
+                "pages_scored": 20,
+                "checks_executed": 6,
+                "total_passed": 1,
+                "total_failed": 5
+              }
+            },
+            "entityTrustScore": "C",
+            "issueDistribution": {
+              "critical": 1,
+              "high": 1,
+              "medium": 6,
+              "low": 1,
+              "total": 9
+            }
+          }
+        }
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-8.mp3",
+      "duration": 18.337959,
+      "durationInFrames": 550
+    },
+    {
+      "id": 9,
+      "type": "aisoHub",
+      "title": "AI Search Optimization",
+      "subtitle": "AISO Score: 84/100",
+      "narration": "Your AI Search Optimization score is 84. Your site is well-positioned for AI crawler access and citation. ",
+      "data": {
+        "aiso": {
+          "score": 84,
+          "cards": {
+            "crawlability": {
+              "score": 83,
+              "rule_count": 6,
+              "pages_scored": 20,
+              "checks_executed": 120,
+              "total_passed": 100,
+              "total_failed": 20
+            },
+            "citability": {
+              "score": 100,
+              "rule_count": 3,
+              "pages_scored": 20,
+              "checks_executed": 60,
+              "total_passed": 60,
+              "total_failed": 0
+            },
+            "authority": {
+              "score": 72,
+              "rule_count": 1,
+              "pages_scored": 20,
+              "checks_executed": 29,
+              "total_passed": 21,
+              "total_failed": 8
+            },
+            "coverage": {
+              "score": 79,
+              "rule_count": 9,
+              "pages_scored": 20,
+              "checks_executed": 195,
+              "total_passed": 154,
+              "total_failed": 41
+            }
+          },
+          "bots": {
+            "gptbot_blocked": "pass",
+            "perplexitybot_blocked": "pass",
+            "claudebot_blocked": "pass",
+            "google_extended_blocked": "pass",
+            "bingbot_blocked": "pass",
+            "gptbot_explicit_allow": "pass",
+            "claudebot_explicit_allow": "pass",
+            "perplexitybot_explicit_allow": "pass",
+            "raw_rules_count": "fail",
+            "llms_txt": "fail"
+          },
+          "issueDistribution": {
+            "critical": 0,
+            "high": 0,
+            "medium": 50,
+            "low": 0,
+            "total": 50
+          }
+        }
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-9.mp3",
+      "duration": 6.870204,
+      "durationInFrames": 206
+    },
+    {
+      "id": 10,
+      "type": "aeoHub",
+      "title": "Answer Engine Optimization",
+      "subtitle": "AEO Score: 46/100",
+      "narration": "Your Answer Engine Optimization score is 46. Your content partially meets AEO standards but has structural gaps AI assistants struggle with. 1 of 4 AEO signals are passing. Address the 28 high-priority AEO issues to significantly boost your answer engine rankings.",
+      "data": {
+        "aeo": {
+          "score": 46,
+          "cards": {
+            "answer_readiness": {
+              "score": 100,
+              "rule_count": 0,
+              "pages_scored": 20,
+              "checks_executed": 14,
+              "total_passed": 14,
+              "total_failed": 0
+            },
+            "question_coverage": {
+              "score": 62,
+              "rule_count": 1,
+              "pages_scored": 20,
+              "checks_executed": 34,
+              "total_passed": 21,
+              "total_failed": 13
+            },
+            "faq_coverage": {
+              "score": 0,
+              "rule_count": 0,
+              "pages_scored": 20,
+              "checks_executed": 8,
+              "total_passed": 0,
+              "total_failed": 8
+            },
+            "snippet_score": {
+              "score": 68,
+              "rule_count": 1,
+              "pages_scored": 20,
+              "checks_executed": 34,
+              "total_passed": 23,
+              "total_failed": 11
+            },
+            "voice_search": {
+              "score": 0,
+              "rule_count": 0,
+              "pages_scored": 20,
+              "checks_executed": 14,
+              "total_passed": 0,
+              "total_failed": 14
+            }
+          },
+          "signals": [
+            {
+              "rule_id": "AEO-047",
+              "pages_failing": 13,
+              "applicable_pages": 14,
+              "score": 7,
+              "status": "fail"
+            },
+            {
+              "rule_id": "AEO-048",
+              "pages_failing": 8,
+              "applicable_pages": 8,
+              "score": 0,
+              "status": "fail"
+            },
+            {
+              "rule_id": "AEO-049",
+              "pages_failing": 0,
+              "applicable_pages": 20,
+              "score": 100,
+              "status": "pass"
+            },
+            {
+              "rule_id": "AEO-055",
+              "pages_failing": 14,
+              "applicable_pages": 14,
+              "score": 0,
+              "status": "fail"
+            }
+          ],
+          "issueDistribution": {
+            "critical": 0,
+            "high": 28,
+            "medium": 4,
+            "low": 14,
+            "total": 46
+          }
+        }
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-10.mp3",
+      "duration": 17.449796,
+      "durationInFrames": 523
+    },
+    {
+      "id": 11,
+      "type": "geoHub",
+      "title": "Generative Engine Optimization",
+      "subtitle": "GEO Score: 4/100",
+      "narration": "Your Generative Engine Optimization score is 4, giving you an entity trust grade of C. Your entity signals are weak, causing generative engines to overlook your content. Your strongest GEO area is Schema Coverage at 17. Fixing the 1 high-priority GEO issues will strengthen your entity trust signals.",
+      "data": {
+        "geo": {
+          "score": 4,
+          "cards": {
+            "entity_authority": {
+              "score": 0,
+              "rule_count": 0,
+              "pages_scored": 20,
+              "checks_executed": 1,
+              "total_passed": 0,
+              "total_failed": 1
+            },
+            "knowledge_graph_score": {
+              "score": 0,
+              "rule_count": 0,
+              "pages_scored": 20,
+              "checks_executed": 2,
+              "total_passed": 0,
+              "total_failed": 2
+            },
+            "brand_corroboration": {
+              "score": 0,
+              "rule_count": 0,
+              "pages_scored": 20,
+              "checks_executed": 1,
+              "total_passed": 0,
+              "total_failed": 1
+            },
+            "schema_coverage": {
+              "score": 17,
+              "rule_count": 0,
+              "pages_scored": 20,
+              "checks_executed": 6,
+              "total_passed": 1,
+              "total_failed": 5
+            }
+          },
+          "entityTrustScore": "C",
+          "issueDistribution": {
+            "critical": 1,
+            "high": 1,
+            "medium": 6,
+            "low": 1,
+            "total": 9
+          }
+        }
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-11.mp3",
+      "duration": 19.826939,
+      "durationInFrames": 595
+    },
+    {
+      "id": 12,
+      "type": "performanceSummary",
+      "title": "Performance Summary",
+      "subtitle": "Performance Score: 86",
+      "narration": "Your performance score is 86. Mobile performance is lagging at 84 compared to desktop at 92. This demonstrates strong performance across the board. Consider fine-tuning with caching strategies and minor optimizations for even better results.",
+      "data": {
+        "pageSpeed": 86,
+        "mobileScore": 84,
+        "desktopScore": 92
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-12.mp3",
+      "duration": 14.524082,
+      "durationInFrames": 436
+    },
+    {
+      "id": 13,
+      "type": "coreWebVitals",
+      "title": "Core Web Vitals",
+      "subtitle": "User Experience Metrics",
+      "narration": "Your main content takes 2.3 s seconds to appear on mobile — search engine guidelines recommend 2.5. That gap is where your visitors lose patience and leave. Desktop is better, but still problematic.",
+      "data": {
+        "mobile": {
+          "lcp": "2.3 s",
+          "tbt": "360 ms",
+          "fcp": "2.3 s",
+          "cls": "0.023",
+          "score": 84
+        },
+        "desktop": {
+          "lcp": "0.5 s",
+          "tbt": "180 ms",
+          "fcp": "0.5 s",
+          "cls": "0.008",
+          "score": 92
+        }
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-13.mp3",
+      "duration": 12.146939,
+      "durationInFrames": 364
+    },
+    {
+      "id": 14,
+      "type": "keywords",
+      "title": "Keyword Performance",
+      "subtitle": "1 Keywords Tracked",
+      "narration": "Currently, none of your 1 tracked keywords are ranking in the top 100 search results. This represents a significant opportunity, as each keyword optimized properly could unlock new streams of organic traffic and potential customers for your business.",
+      "data": {
+        "totalKeywords": 1,
+        "topRankings": [],
+        "opportunities": [],
+        "notRanking": [
+          {
+            "keyword": "local seo services near me",
+            "rank": null,
+            "status": "not_ranking"
+          }
+        ]
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-14.mp3",
+      "duration": 14.889796,
+      "durationInFrames": 447
+    },
+    {
+      "id": 15,
+      "type": "ctaClosure",
+      "title": "What's Next?",
+      "subtitle": "Take Action on Your SEO & AI Growth",
+      "narration": "Now you have two clear paths. You can use the AI-powered suggestions provided in this audit and implement them yourself. Or, if you'd prefer faster and expert-driven results, our team can handle everything for you. Let's take your SEO and AI visibility to the next level.",
+      "data": {
+        "cards": [
+          {
+            "title": "Use AI Suggestions",
+            "description": "Follow the AI recommendations provided in this audit to improve your SEO step by step."
+          },
+          {
+            "title": "Do It Yourself",
+            "description": "Apply the fixes on your own using the insights and improve your rankings gradually."
+          },
+          {
+            "title": "Let Us Handle It",
+            "description": "Our team can implement everything for you. Get in touch and scale your SEO faster."
+          }
+        ]
+      },
+      "audio": "cache/audio/6b291bed99a825f4be92bc22-slide-15.mp3",
+      "duration": 16.666122,
+      "durationInFrames": 500
+    }
+  ],
+  "fps": 24,
+  "durationInFrames": 4837,
+  "totalDuration": 201.534695
+}

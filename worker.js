@@ -38,10 +38,12 @@ class VideoWorker {
     if (fs.existsSync(dynamicBackendPublicPath)) {
       this.backendPublicPath = dynamicBackendPublicPath;
       console.log(`[VIDEO_WORKER] ✅ Dynamically resolved backend public path (sibling): ${this.backendPublicPath}`);
-    } else if (process.env.BACKEND_PUBLIC_PATH) {
+    } else if (process.env.BACKEND_PUBLIC_PATH && fs.existsSync(process.env.BACKEND_PUBLIC_PATH)) {
       this.backendPublicPath = process.env.BACKEND_PUBLIC_PATH;
       console.log(`[VIDEO_WORKER] Backend public path from ENV: ${this.backendPublicPath}`);
     } else {
+      // Rendering into a folder the backend does not serve "completes" the job but the video never plays (signed link -> 404).
+      if (process.env.BACKEND_PUBLIC_PATH) console.error('[VIDEO_WORKER] ❌ BACKEND_PUBLIC_PATH does not exist on this machine, ignoring it');
       const possibleBackendPaths = [
         path.resolve(__dirname, '../odito_backend/public'),
         path.resolve(__dirname, '../odito-backend/public'),

@@ -14,10 +14,6 @@ node scripts/review-showreel-video.mjs out/showreel/odito-showreel-1080p.mp4 <di
 node scripts/capture-odito-screens.mjs scripts/capture-odito-screens.plan.json  # refresh screens (app on :3000/:5000)
 ```
 
-## Backup of the original
-
-`backup/original-2026-11-03/` holds the full original `src/`, configs, `props.json` and `out/video.mp4`, plus the git HEAD it was taken from.
-
 ## Structure (`src/showreel/`)
 
 | File | Role |

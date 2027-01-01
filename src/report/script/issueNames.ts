@@ -2,7 +2,7 @@
  * Plain-English names for every issue the app can produce, so the top issues are always speakable.
  *
  * Sources (checked 2026-12-09):
- *  - live:    the 65 rules registered by register_all_seo_categories() in
+ *  - live:    the 63 rules registered by register_all_seo_categories() in
  *             python_workers/scraper/workers/seo/page_analysis/rules (the On-Page / site audit)
  *  - stored:  codes still in seo_page_issues from rules since removed or renamed (older scans still show them)
  *  - legacy:  extra keys in CANONICAL_ISSUE_TITLES (odito_backend/src/config/issueMetadata.js)
@@ -42,7 +42,7 @@ export const ISSUE_NAMES: Record<string, IssueName> = {
   image_file_size: L("compress large images", "Large image files"),
 
   // ── Links ──
-  broken_links: L("fix links that lead nowhere", "Broken links on your pages"),
+  broken_links: ST("fix links that lead nowhere", "Broken links on your pages"),
   links_to_redirecting_urls: L("point links straight at the final page", "Links via redirects"),
   rel_nofollow_internal: L("let Google follow your own internal links", "Internal links set to nofollow"),
   orphan_pages: L("link to pages nothing else links to", "Pages with no links to them"),
@@ -57,7 +57,7 @@ export const ISSUE_NAMES: Record<string, IssueName> = {
   custom_404_page: L("add a helpful page-not-found page", "No custom 404 page"),
   mixed_http_https: L("load every file over a secure connection", "Insecure files on HTTPS pages"),
   double_slash_urls: L("remove double slashes from web addresses", "Double slashes in URLs"),
-  long_urls: L("shorten very long web addresses", "Very long URLs"),
+  long_urls: ST("shorten very long web addresses", "Very long URLs"),
   non_seo_friendly_urls: L("use clean, readable web addresses", "Messy URLs"),
   navigation_visibility: L("add a visible menu to every page", "No visible menu"),
   faq_schema: L("mark up your FAQ sections for Google", "FAQ without markup"),
